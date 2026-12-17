@@ -25,6 +25,8 @@ website:
             href: projects/antihtn_cascades/index.qmd
           - text: "BP Telehealth"
             href: projects/bp_telehealth/index.qmd
+          - text: "BP Track"
+            href: https://bptrack.org/
           - text: "Minocycline Mechanisms in TRH"
             href: projects/mino_trh/index.qmd
           - text: "Personalized Hypertension Care"
