@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CVmedLab • A1 heart study</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102c48;--blue:#16469d;--orange:#e95126;--rule:#cedce5;--light:#f1f6fa;--serif:Georgia,"Times New Roman",serif}
+body{margin:0;font:16px/1.55 Arial,sans-serif;color:var(--ink)}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+button{cursor:pointer;font:inherit;color:inherit;background:none;border:0}
+.wrap{width:min(1160px,88%);margin:auto}
+.row,nav,.actions,.switch,.brand,.sectionTitle{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.switch{justify-content:center;background:#e6edf3;padding:7px;font:600 12px Arial;gap:5px}
+.switch span{margin-right:12px;color:#506477}
+.switch button{padding:8px 16px;border-radius:4px}
+.switch [aria-pressed=true]{background:white;box-shadow:0 1px 5px #132c4522;color:var(--blue)}
+header{border-bottom:1px solid var(--rule);position:relative;z-index:3}
+header .row{min-height:85px}
+.brand{gap:10px;font:bold 28px Arial;letter-spacing:-1.4px}
+.brand b{color:var(--blue)}
+.brand svg{width:49px}
+nav,.actions,.link,.button{font:600 15px/1.4 Arial}
+nav{gap:clamp(18px,2.6vw,40px)}
+nav a:last-child{border:1px solid;padding:10px 18px;border-radius:4px}
+#menu{display:none}
+.hero{background:linear-gradient(105deg,#f7fafc 26%,#e5f0fa);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:53% 47%;align-items:center;padding-block:76px;position:relative}
+.intro{position:relative;z-index:1}
+.kicker,small{font:700 12px/1.5 Arial;letter-spacing:1.65px;text-transform:uppercase;color:var(--blue)}
+.kicker:before{content:"";display:inline-block;vertical-align:middle;width:32px;height:3px;background:var(--orange);margin-right:13px}
+h1,h2,h3{font:400 42px/1.1 var(--serif);letter-spacing:-.038em;margin:0;text-wrap:balance}
+h1{font-size:clamp(45px,5.2vw,76px);line-height:1.02;margin:23px 0}
+em{color:var(--blue)}
+p{color:#45596c;margin:13px 0 0}
+.intro p{font-size:19px;max-width:520px}
+.actions{justify-content:flex-start;gap:29px;margin-top:32px}
+.button,.link{display:inline-flex;align-items:center;gap:14px;color:var(--blue)}
+.button{background:var(--blue);color:white;padding:15px 22px;border-radius:4px}
+.button:hover{background:#0b3169;text-decoration:none}
+.link:after,.button:after{content:"→";font:22px/1 Arial}
+.art{width:117%;margin:-7% 0 -7% -4%;display:block}
+section{padding:64px 0}
+.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:3.4%;margin-top:36px}
+.columns a{border-top:1px solid #aabfce;padding:25px 0 0;display:block;position:relative}
+.columns a:hover{text-decoration:none;color:var(--blue);border-color:var(--blue)}
+.columns svg{width:48px;height:48px;stroke:var(--blue);stroke-width:1.7;fill:none}
+.columns a:after{content:"↗";position:absolute;right:0;top:24px;color:var(--blue);font-size:22px}
+h3{font-size:28px;letter-spacing:-.025em;margin-top:18px}
+.feature{background:var(--light)}
+.feature .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:8%;align-items:center}
+.feature h2,.join h2{margin-top:16px}
+article{padding:22px 0;border-top:1px solid var(--rule)}
+article:last-child{border-bottom:1px solid var(--rule)}
+article h3{margin:8px 0 0;line-height:1.2}
+.feature .link,.join .link{margin-top:24px}
+.join{background:#102c48;color:white}
+.join p,.join .link,.join small{color:#d3edff}
+.join p{max-width:620px}
+.join .button{background:white;color:var(--ink);flex-shrink:0}
+footer{padding:34px 0;color:#526477;font-size:14px}
+footer a{font-weight:bold}
+@media(max-width:950px){
+#menu{display:block;font-weight:bold}
+nav{display:none;position:absolute;top:100%;left:0;right:0;padding:24px;background:white;color:var(--ink);box-shadow:0 15px 24px #102c481a}
+nav.open{display:flex;flex-direction:column}
+.hero .wrap{padding-block:50px}
+.intro p{font-size:17px}
+.actions{gap:15px;flex-wrap:wrap}
+.button,.link{font-size:14px;gap:8px}
+.button{padding:13px 15px}
+}
+@media(max-width:760px){
+.hero .wrap,.feature .wrap,.columns{grid-template-columns:1fr;gap:28px}
+.hero .wrap{padding-block:40px 26px}
+.art{max-width:460px;width:96%;margin:-6% auto -4%}
+h1{font-size:clamp(32px,9.5vw,55px);margin:16px 0}
+h2{font-size:34px}
+h3{font-size:25px}
+section{padding:40px 0}
+header .row{min-height:67px}
+.brand{font-size:24px}
+.kicker,small{font-size:10px;letter-spacing:1.2px}
+.kicker:before{width:20px;margin-right:8px}
+.switch span{display:none}
+.switch button{padding:8px 10px}
+.actions{margin-top:23px}
+.sectionTitle,.join .row,footer .row{flex-direction:column;align-items:start;gap:16px}
+.columns{margin-top:26px}
+.columns h3{margin-top:8px}
+figure{min-width:0}
+figcaption{font-size:12px}
+figure button{padding:5px 7px}
+}
+
+
+.switch{flex-wrap:wrap;padding:10px}
+.switch button{min-height:38px}
+.switch button:disabled{opacity:.5;cursor:default}
+@media(max-width:540px){.switch button{padding:7px 9px}}
+</style><body id="top">
+<div class="switch" role="group" aria-label="Heart illustration comparison">
+<button id="before" aria-pressed="false">A1 original</button>
+<button id="after" aria-pressed="true">A1 upright</button>
+<button id="play" aria-pressed="false">▶ Play ECG</button>
+</div>
+<template id="old"><svg><g><path d="M307 122 C170 -60 -54 135 310 442 C675 147 457 -65 307 122Z" opacity="0.960"/>
+<path d="M307.724 124.034 C172.879 -56.293 -48.172 135.69 310.224 439.31 C671.724 148.793 455.793 -60.655 307.724 124.034Z" opacity="0.951"/>
+<path d="M308.448 126.069 C175.759 -52.586 -42.345 136.379 310.448 436.621 C668.448 150.586 454.586 -56.31 308.448 126.069Z" opacity="0.941"/>
+<path d="M309.172 128.103 C178.638 -48.879 -36.517 137.069 310.672 433.931 C665.172 152.379 453.379 -51.966 309.172 128.103Z" opacity="0.932"/>
+<path d="M309.897 130.138 C181.517 -45.172 -30.69 137.759 310.897 431.241 C661.897 154.172 452.172 -47.621 309.897 130.138Z" opacity="0.923"/>
+<path d="M310.621 132.172 C184.397 -41.466 -24.862 138.448 311.121 428.552 C658.621 155.966 450.966 -43.276 310.621 132.172Z" opacity="0.913"/>
+<path d="M311.345 134.207 C187.276 -37.759 -19.034 139.138 311.345 425.862 C655.345 157.759 449.759 -38.931 311.345 134.207Z" opacity="0.904"/>
+<path d="M312.069 136.241 C190.155 -34.052 -13.207 139.828 311.569 423.172 C652.069 159.552 448.552 -34.586 312.069 136.241Z" opacity="0.895"/>
+<path d="M312.793 138.276 C193.034 -30.345 -7.379 140.517 311.793 420.483 C648.793 161.345 447.345 -30.241 312.793 138.276Z" opacity="0.886"/>
+<path d="M313.517 140.31 C195.914 -26.638 -1.552 141.207 312.017 417.793 C645.517 163.138 446.138 -25.897 313.517 140.31Z" opacity="0.876"/>
+<path d="M314.241 142.345 C198.793 -22.931 4.276 141.897 312.241 415.103 C642.241 164.931 444.931 -21.552 314.241 142.345Z" opacity="0.867"/>
+<path d="M314.966 144.379 C201.672 -19.224 10.103 142.586 312.466 412.414 C638.966 166.724 443.724 -17.207 314.966 144.379Z" opacity="0.858"/>
+<path d="M315.69 146.414 C204.552 -15.517 15.931 143.276 312.69 409.724 C635.69 168.517 442.517 -12.862 315.69 146.414Z" opacity="0.848"/>
+<path d="M316.414 148.448 C207.431 -11.81 21.759 143.966 312.914 407.034 C632.414 170.31 441.31 -8.517 316.414 148.448Z" opacity="0.839"/>
+<path d="M317.138 150.483 C210.31 -8.103 27.586 144.655 313.138 404.345 C629.138 172.103 440.103 -4.172 317.138 150.483Z" opacity="0.830"/>
+<path d="M317.862 152.517 C213.19 -4.397 33.414 145.345 313.362 401.655 C625.862 173.897 438.897 0.172 317.862 152.517Z" opacity="0.820"/>
+<path d="M318.586 154.552 C216.069 -0.69 39.241 146.034 313.586 398.966 C622.586 175.69 437.69 4.517 318.586 154.552Z" opacity="0.811"/>
+<path d="M319.31 156.586 C218.948 3.017 45.069 146.724 313.81 396.276 C619.31 177.483 436.483 8.862 319.31 156.586Z" opacity="0.802"/>
+<path d="M320.034 158.621 C221.828 6.724 50.897 147.414 314.034 393.586 C616.034 179.276 435.276 13.207 320.034 158.621Z" opacity="0.792"/>
+<path d="M320.759 160.655 C224.707 10.431 56.724 148.103 314.259 390.897 C612.759 181.069 434.069 17.552 320.759 160.655Z" opacity="0.783"/>
+<path d="M321.483 162.69 C227.586 14.138 62.552 148.793 314.483 388.207 C609.483 182.862 432.862 21.897 321.483 162.69Z" opacity="0.774"/>
+<path d="M322.207 164.724 C230.466 17.845 68.379 149.483 314.707 385.517 C606.207 184.655 431.655 26.241 322.207 164.724Z" opacity="0.764"/>
+<path d="M322.931 166.759 C233.345 21.552 74.207 150.172 314.931 382.828 C602.931 186.448 430.448 30.586 322.931 166.759Z" opacity="0.755"/>
+<path d="M323.655 168.793 C236.224 25.259 80.034 150.862 315.155 380.138 C599.655 188.241 429.241 34.931 323.655 168.793Z" opacity="0.746"/>
+<path d="M324.379 170.828 C239.103 28.966 85.862 151.552 315.379 377.448 C596.379 190.034 428.034 39.276 324.379 170.828Z" opacity="0.737"/>
+<path d="M325.103 172.862 C241.983 32.672 91.69 152.241 315.603 374.759 C593.103 191.828 426.828 43.621 325.103 172.862Z" opacity="0.727"/>
+<path d="M325.828 174.897 C244.862 36.379 97.517 152.931 315.828 372.069 C589.828 193.621 425.621 47.966 325.828 174.897Z" opacity="0.718"/>
+<path d="M326.552 176.931 C247.741 40.086 103.345 153.621 316.052 369.379 C586.552 195.414 424.414 52.31 326.552 176.931Z" opacity="0.709"/>
+<path d="M327.276 178.966 C250.621 43.793 109.172 154.31 316.276 366.69 C583.276 197.207 423.207 56.655 327.276 178.966Z" opacity="0.699"/>
+<path d="M328 181 C253.5 47.5 115 155 316.5 364 C580 199 422 61 328 181Z" opacity="0.690"/>
+<path d="M328.724 183.034 C256.379 51.207 120.828 155.69 316.724 361.31 C576.724 200.793 420.793 65.345 328.724 183.034Z" opacity="0.681"/>
+<path d="M329.448 185.069 C259.259 54.914 126.655 156.379 316.948 358.621 C573.448 202.586 419.586 69.69 329.448 185.069Z" opacity="0.671"/>
+<path d="M330.172 187.103 C262.138 58.621 132.483 157.069 317.172 355.931 C570.172 204.379 418.379 74.034 330.172 187.103Z" opacity="0.662"/>
+<path d="M330.897 189.138 C265.017 62.328 138.31 157.759 317.397 353.241 C566.897 206.172 417.172 78.379 330.897 189.138Z" opacity="0.653"/>
+<path d="M331.621 191.172 C267.897 66.034 144.138 158.448 317.621 350.552 C563.621 207.966 415.966 82.724 331.621 191.172Z" opacity="0.643"/>
+<path d="M332.345 193.207 C270.776 69.741 149.966 159.138 317.845 347.862 C560.345 209.759 414.759 87.069 332.345 193.207Z" opacity="0.634"/>
+<path d="M333.069 195.241 C273.655 73.448 155.793 159.828 318.069 345.172 C557.069 211.552 413.552 91.414 333.069 195.241Z" opacity="0.625"/>
+<path d="M333.793 197.276 C276.534 77.155 161.621 160.517 318.293 342.483 C553.793 213.345 412.345 95.759 333.793 197.276Z" opacity="0.616"/>
+<path d="M334.517 199.31 C279.414 80.862 167.448 161.207 318.517 339.793 C550.517 215.138 411.138 100.103 334.517 199.31Z" opacity="0.606"/>
+<path d="M335.241 201.345 C282.293 84.569 173.276 161.897 318.741 337.103 C547.241 216.931 409.931 104.448 335.241 201.345Z" opacity="0.597"/>
+<path d="M335.966 203.379 C285.172 88.276 179.103 162.586 318.966 334.414 C543.966 218.724 408.724 108.793 335.966 203.379Z" opacity="0.588"/>
+<path d="M336.69 205.414 C288.052 91.983 184.931 163.276 319.19 331.724 C540.69 220.517 407.517 113.138 336.69 205.414Z" opacity="0.578"/>
+<path d="M337.414 207.448 C290.931 95.69 190.759 163.966 319.414 329.034 C537.414 222.31 406.31 117.483 337.414 207.448Z" opacity="0.569"/>
+<path d="M338.138 209.483 C293.81 99.397 196.586 164.655 319.638 326.345 C534.138 224.103 405.103 121.828 338.138 209.483Z" opacity="0.560"/>
+<path d="M338.862 211.517 C296.69 103.103 202.414 165.345 319.862 323.655 C530.862 225.897 403.897 126.172 338.862 211.517Z" opacity="0.550"/>
+<path d="M339.586 213.552 C299.569 106.81 208.241 166.034 320.086 320.966 C527.586 227.69 402.69 130.517 339.586 213.552Z" opacity="0.541"/>
+<path d="M340.31 215.586 C302.448 110.517 214.069 166.724 320.31 318.276 C524.31 229.483 401.483 134.862 340.31 215.586Z" opacity="0.532"/>
+<path d="M341.034 217.621 C305.328 114.224 219.897 167.414 320.534 315.586 C521.034 231.276 400.276 139.207 341.034 217.621Z" opacity="0.522"/>
+<path d="M341.759 219.655 C308.207 117.931 225.724 168.103 320.759 312.897 C517.759 233.069 399.069 143.552 341.759 219.655Z" opacity="0.513"/>
+<path d="M342.483 221.69 C311.086 121.638 231.552 168.793 320.983 310.207 C514.483 234.862 397.862 147.897 342.483 221.69Z" opacity="0.504"/>
+<path d="M343.207 223.724 C313.966 125.345 237.379 169.483 321.207 307.517 C511.207 236.655 396.655 152.241 343.207 223.724Z" opacity="0.494"/>
+<path d="M343.931 225.759 C316.845 129.052 243.207 170.172 321.431 304.828 C507.931 238.448 395.448 156.586 343.931 225.759Z" opacity="0.485"/>
+<path d="M344.655 227.793 C319.724 132.759 249.034 170.862 321.655 302.138 C504.655 240.241 394.241 160.931 344.655 227.793Z" opacity="0.476"/>
+<path d="M345.379 229.828 C322.603 136.466 254.862 171.552 321.879 299.448 C501.379 242.034 393.034 165.276 345.379 229.828Z" opacity="0.467"/>
+<path d="M346.103 231.862 C325.483 140.172 260.69 172.241 322.103 296.759 C498.103 243.828 391.828 169.621 346.103 231.862Z" opacity="0.457"/>
+<path d="M346.828 233.897 C328.362 143.879 266.517 172.931 322.328 294.069 C494.828 245.621 390.621 173.966 346.828 233.897Z" opacity="0.448"/>
+<path d="M347.552 235.931 C331.241 147.586 272.345 173.621 322.552 291.379 C491.552 247.414 389.414 178.31 347.552 235.931Z" opacity="0.439"/>
+<path d="M348.276 237.966 C334.121 151.293 278.172 174.31 322.776 288.69 C488.276 249.207 388.207 182.655 348.276 237.966Z" opacity="0.429"/>
+</g></svg></template><header><div class="wrap row">
+<a href="#top" class="brand" aria-label="CVmedLab home"><svg viewBox="0 0 54 43" aria-hidden="true"><path d="M4 14V4h12M38 4h12v10M4 29v10h12m22 0h12V29" stroke="currentColor" fill="none" stroke-width="3"/><path d="M0 23H15L21 10L28 34L34 17L38 23H54" fill="none" stroke="#f05e30" stroke-width="3"/></svg><span>CV<b>med</b>Lab</span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav"><a href="#research">Research</a><a href="https://cvmedlab.org/people.html">People</a><a href="#papers">Publications</a><a href="#resources">Resources</a><a href="https://cvmedlab.org/news/">News</a><a href="#join">Join us ↗</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="intro"><div class="kicker">University of Florida · College of Pharmacy</div>
+<h1 class="academic">Cardiovascular<br>Medications <em>Lab</em></h1>
+<p class="academic">We study how cardiovascular medications are used in everyday care and how to improve outcomes for people with high blood pressure.</p>
+<div class="actions"><a class="button" href="#research">Explore research</a><a class="link" href="https://cvmedlab.org/people.html">Meet the team</a></div>
+</div>
+<svg class="art academic" id="art" viewBox="0 0 620 480" aria-hidden="true">
+<defs><linearGradient id="flow" x1="0" x2=".9" y1="0" y2=".42"><stop stop-color="#6caede"/><stop offset=".48" stop-color="#113a93"/><stop offset="1" stop-color="#137f90"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#326c9e" opacity=".26"/></pattern></defs>
+<circle cx="310" cy="235" r="231" fill="url(#dots)"/>
+<g id="lines" fill="none" stroke="url(#flow)" stroke-width="1.2"><path d="M307 122 C170 -60 -54 135 310 442 C675 147 457 -65 307 122Z" opacity="0.960"/>
+<path d="M307.053 123.456 C171.526 -56.596 -50.018 136.386 310 439.86 C671 148.175 455.351 -61.509 307.053 123.456Z" opacity="0.951"/>
+<path d="M307.105 124.912 C173.053 -53.193 -46.035 137.772 310 437.719 C667 149.351 453.702 -58.018 307.105 124.912Z" opacity="0.941"/>
+<path d="M307.158 126.368 C174.579 -49.789 -42.053 139.158 310 435.579 C663 150.526 452.053 -54.526 307.158 126.368Z" opacity="0.932"/>
+<path d="M307.211 127.825 C176.105 -46.386 -38.07 140.544 310 433.439 C659 151.702 450.404 -51.035 307.211 127.825Z" opacity="0.923"/>
+<path d="M307.263 129.281 C177.632 -42.982 -34.088 141.93 310 431.298 C655 152.877 448.754 -47.544 307.263 129.281Z" opacity="0.913"/>
+<path d="M307.316 130.737 C179.158 -39.579 -30.105 143.316 310 429.158 C651 154.053 447.105 -44.053 307.316 130.737Z" opacity="0.904"/>
+<path d="M307.368 132.193 C180.684 -36.175 -26.123 144.702 310 427.018 C647 155.228 445.456 -40.561 307.368 132.193Z" opacity="0.895"/>
+<path d="M307.421 133.649 C182.211 -32.772 -22.14 146.088 310 424.877 C643 156.404 443.807 -37.07 307.421 133.649Z" opacity="0.886"/>
+<path d="M307.474 135.105 C183.737 -29.368 -18.158 147.474 310 422.737 C639 157.579 442.158 -33.579 307.474 135.105Z" opacity="0.876"/>
+<path d="M307.526 136.561 C185.263 -25.965 -14.175 148.86 310 420.596 C635 158.754 440.509 -30.088 307.526 136.561Z" opacity="0.867"/>
+<path d="M307.579 138.018 C186.789 -22.561 -10.193 150.246 310 418.456 C631 159.93 438.86 -26.596 307.579 138.018Z" opacity="0.858"/>
+<path d="M307.632 139.474 C188.316 -19.158 -6.211 151.632 310 416.316 C627 161.105 437.211 -23.105 307.632 139.474Z" opacity="0.848"/>
+<path d="M307.684 140.93 C189.842 -15.754 -2.228 153.018 310 414.175 C623 162.281 435.561 -19.614 307.684 140.93Z" opacity="0.839"/>
+<path d="M307.737 142.386 C191.368 -12.351 1.754 154.404 310 412.035 C619 163.456 433.912 -16.123 307.737 142.386Z" opacity="0.830"/>
+<path d="M307.789 143.842 C192.895 -8.947 5.737 155.789 310 409.895 C615 164.632 432.263 -12.632 307.789 143.842Z" opacity="0.820"/>
+<path d="M307.842 145.298 C194.421 -5.544 9.719 157.175 310 407.754 C611 165.807 430.614 -9.14 307.842 145.298Z" opacity="0.811"/>
+<path d="M307.895 146.754 C195.947 -2.14 13.702 158.561 310 405.614 C607 166.982 428.965 -5.649 307.895 146.754Z" opacity="0.802"/>
+<path d="M307.947 148.211 C197.474 1.263 17.684 159.947 310 403.474 C603 168.158 427.316 -2.158 307.947 148.211Z" opacity="0.792"/>
+<path d="M308 149.667 C199 4.667 21.667 161.333 310 401.333 C599 169.333 425.667 1.333 308 149.667Z" opacity="0.783"/>
+<path d="M308.053 151.123 C200.526 8.07 25.649 162.719 310 399.193 C595 170.509 424.018 4.825 308.053 151.123Z" opacity="0.774"/>
+<path d="M308.105 152.579 C202.053 11.474 29.632 164.105 310 397.053 C591 171.684 422.368 8.316 308.105 152.579Z" opacity="0.764"/>
+<path d="M308.158 154.035 C203.579 14.877 33.614 165.491 310 394.912 C587 172.86 420.719 11.807 308.158 154.035Z" opacity="0.755"/>
+<path d="M308.211 155.491 C205.105 18.281 37.596 166.877 310 392.772 C583 174.035 419.07 15.298 308.211 155.491Z" opacity="0.746"/>
+<path d="M308.263 156.947 C206.632 21.684 41.579 168.263 310 390.632 C579 175.211 417.421 18.789 308.263 156.947Z" opacity="0.737"/>
+<path d="M308.316 158.404 C208.158 25.088 45.561 169.649 310 388.491 C575 176.386 415.772 22.281 308.316 158.404Z" opacity="0.727"/>
+<path d="M308.368 159.86 C209.684 28.491 49.544 171.035 310 386.351 C571 177.561 414.123 25.772 308.368 159.86Z" opacity="0.718"/>
+<path d="M308.421 161.316 C211.211 31.895 53.526 172.421 310 384.211 C567 178.737 412.474 29.263 308.421 161.316Z" opacity="0.709"/>
+<path d="M308.474 162.772 C212.737 35.298 57.509 173.807 310 382.07 C563 179.912 410.825 32.754 308.474 162.772Z" opacity="0.699"/>
+<path d="M308.526 164.228 C214.263 38.702 61.491 175.193 310 379.93 C559 181.088 409.175 36.246 308.526 164.228Z" opacity="0.690"/>
+<path d="M308.579 165.684 C215.789 42.105 65.474 176.579 310 377.789 C555 182.263 407.526 39.737 308.579 165.684Z" opacity="0.681"/>
+<path d="M308.632 167.14 C217.316 45.509 69.456 177.965 310 375.649 C551 183.439 405.877 43.228 308.632 167.14Z" opacity="0.671"/>
+<path d="M308.684 168.596 C218.842 48.912 73.439 179.351 310 373.509 C547 184.614 404.228 46.719 308.684 168.596Z" opacity="0.662"/>
+<path d="M308.737 170.053 C220.368 52.316 77.421 180.737 310 371.368 C543 185.789 402.579 50.211 308.737 170.053Z" opacity="0.653"/>
+<path d="M308.789 171.509 C221.895 55.719 81.404 182.123 310 369.228 C539 186.965 400.93 53.702 308.789 171.509Z" opacity="0.643"/>
+<path d="M308.842 172.965 C223.421 59.123 85.386 183.509 310 367.088 C535 188.14 399.281 57.193 308.842 172.965Z" opacity="0.634"/>
+<path d="M308.895 174.421 C224.947 62.526 89.368 184.895 310 364.947 C531 189.316 397.632 60.684 308.895 174.421Z" opacity="0.625"/>
+<path d="M308.947 175.877 C226.474 65.93 93.351 186.281 310 362.807 C527 190.491 395.982 64.175 308.947 175.877Z" opacity="0.616"/>
+<path d="M309 177.333 C228 69.333 97.333 187.667 310 360.667 C523 191.667 394.333 67.667 309 177.333Z" opacity="0.606"/>
+<path d="M309.053 178.789 C229.526 72.737 101.316 189.053 310 358.526 C519 192.842 392.684 71.158 309.053 178.789Z" opacity="0.597"/>
+<path d="M309.105 180.246 C231.053 76.14 105.298 190.439 310 356.386 C515 194.018 391.035 74.649 309.105 180.246Z" opacity="0.588"/>
+<path d="M309.158 181.702 C232.579 79.544 109.281 191.825 310 354.246 C511 195.193 389.386 78.14 309.158 181.702Z" opacity="0.578"/>
+<path d="M309.211 183.158 C234.105 82.947 113.263 193.211 310 352.105 C507 196.368 387.737 81.632 309.211 183.158Z" opacity="0.569"/>
+<path d="M309.263 184.614 C235.632 86.351 117.246 194.596 310 349.965 C503 197.544 386.088 85.123 309.263 184.614Z" opacity="0.560"/>
+<path d="M309.316 186.07 C237.158 89.754 121.228 195.982 310 347.825 C499 198.719 384.439 88.614 309.316 186.07Z" opacity="0.550"/>
+<path d="M309.368 187.526 C238.684 93.158 125.211 197.368 310 345.684 C495 199.895 382.789 92.105 309.368 187.526Z" opacity="0.541"/>
+<path d="M309.421 188.982 C240.211 96.561 129.193 198.754 310 343.544 C491 201.07 381.14 95.596 309.421 188.982Z" opacity="0.532"/>
+<path d="M309.474 190.439 C241.737 99.965 133.175 200.14 310 341.404 C487 202.246 379.491 99.088 309.474 190.439Z" opacity="0.522"/>
+<path d="M309.526 191.895 C243.263 103.368 137.158 201.526 310 339.263 C483 203.421 377.842 102.579 309.526 191.895Z" opacity="0.513"/>
+<path d="M309.579 193.351 C244.789 106.772 141.14 202.912 310 337.123 C479 204.596 376.193 106.07 309.579 193.351Z" opacity="0.504"/>
+<path d="M309.632 194.807 C246.316 110.175 145.123 204.298 310 334.982 C475 205.772 374.544 109.561 309.632 194.807Z" opacity="0.494"/>
+<path d="M309.684 196.263 C247.842 113.579 149.105 205.684 310 332.842 C471 206.947 372.895 113.053 309.684 196.263Z" opacity="0.485"/>
+<path d="M309.737 197.719 C249.368 116.982 153.088 207.07 310 330.702 C467 208.123 371.246 116.544 309.737 197.719Z" opacity="0.476"/>
+<path d="M309.789 199.175 C250.895 120.386 157.07 208.456 310 328.561 C463 209.298 369.596 120.035 309.789 199.175Z" opacity="0.467"/>
+<path d="M309.842 200.632 C252.421 123.789 161.053 209.842 310 326.421 C459 210.474 367.947 123.526 309.842 200.632Z" opacity="0.457"/>
+<path d="M309.895 202.088 C253.947 127.193 165.035 211.228 310 324.281 C455 211.649 366.298 127.018 309.895 202.088Z" opacity="0.448"/>
+<path d="M309.947 203.544 C255.474 130.596 169.018 212.614 310 322.14 C451 212.825 364.649 130.509 309.947 203.544Z" opacity="0.439"/>
+<path fill="#fff" stroke="none" d="M310 205 C257 134 173 214 310 320 C447 214 363 134 310 205Z"/><path d="M310 205 C257 134 173 214 310 320 C447 214 363 134 310 205Z" opacity="0.429"/>
+</g>
+<path d="M3 234H170Q188 234 202 214T231 214Q240 234 251 234H266L276 253L298 139L321 306L340 214L353 234H385Q400 234 418 202T454 203Q465 234 484 234H617" stroke="#f9fcff" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<path id="baseline" d="M3 234H170Q188 234 202 214T231 214Q240 234 251 234H266L276 253L298 139L321 306L340 214L353 234H385Q400 234 418 202T454 203Q465 234 484 234H617" stroke="#ef5426" stroke-width="3.5" fill="none" stroke-linejoin="round"/><g id="scan" opacity="0" fill="none" stroke-linejoin="round" stroke-linecap="round"><path id="ink" d="M3 234H170Q188 234 202 214T231 214Q240 234 251 234H266L276 253L298 139L321 306L340 214L353 234H385Q400 234 418 202T454 203Q465 234 484 234H617" stroke="#ef5426" stroke-width="3.5"/><path id="halo" d="M3 234H170Q188 234 202 214T231 214Q240 234 251 234H266L276 253L298 139L321 306L340 214L353 234H385Q400 234 418 202T454 203Q465 234 484 234H617" stroke="#ff7237" stroke-width="23" opacity=".23"/><path id="tip" d="M3 234H170Q188 234 202 214T231 214Q240 234 251 234H266L276 253L298 139L321 306L340 214L353 234H385Q400 234 418 202T454 203Q465 234 484 234H617" stroke="#f5480c" stroke-width="9"/></g><g fill="#ef5426"><circle cx="7" cy="234" r="6"/><circle cx="613" cy="234" r="6"/></g></svg></div></div>
+<section id="research"><div class="wrap">
+<div class="sectionTitle"><h2>Our research</h2><a class="link" href="https://cvmedlab.org/research.html">Research overview</a></div>
+<div class="columns">
+<a href="https://cvmedlab.org/projects/mino_trh/"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 28C-5 4 17 2 24 13C33 1 52 8 41 27L24 43L12 32"/><path stroke="#e95126" d="M1 25H15L20 16L26 33L31 22L34 25H47"/></svg>
+<h3>Resistant hypertension</h3><p>Could changes in the gut microbiome help explain how minocycline affects blood pressure?</p></a>
+<a href="https://cvmedlab.org/projects/antihtn_cascades/"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="1" width="20" height="46" rx="10" transform="rotate(42 23 24)"/><path d="M15 17L31 31M23 13L27 9" /><circle cx="37" cy="36" r="8" fill="white" stroke="#e95126"/><path d="M31 41L43 31" stroke="#e95126"/></svg>
+<h3>Medication safety</h3><p>When does a drug’s side effect lead to another prescription? We look for these cascades in health records.</p></a>
+<a href="https://cvmedlab.org/projects/bp_telehealth/"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 4V43H46M10 28L21 16L31 22L43 6M10 36L21 27L31 32L43 20"/><g fill="#e95126" stroke="none"><circle cx="21" cy="16" r="3"/><circle cx="31" cy="22" r="3"/><circle cx="43" cy="6" r="3"/></g></svg>
+<h3>Telehealth &amp; BP control</h3><p>How has the shift to virtual visits changed blood pressure control across US health systems?</p></a>
+</div></div></section>
+<section class="feature" id="papers"><div class="wrap">
+<div><small>Selected publications</small><h2>Measuring progress in blood pressure care</h2>
+<p>What counts as a controlled reading? And what happens when clinicians scale back treatment?</p>
+<a class="link" href="https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/">Browse the bibliography</a></div>
+<div><article><small>Research · November 2026</small><h3><a href="https://pubmed.ncbi.nlm.nih.gov/42762428/">The impact of antihypertensive de-escalation in SPRINT ↗</a></h3></article>
+<article><small>Commentary · June 2026</small><h3><a href="https://doi.org/10.1001/jamainternmed.2026.1645">Hazards of incentivizing repeating until normal as a strategy for blood pressure control ↗</a></h3></article></div></div></section>
+<section id="resources"><div class="wrap"><div class="sectionTitle"><h2>Tools &amp; teaching</h2><a class="link" href="https://github.com/cvmedlab">Lab GitHub</a></div>
+<div class="columns"><a href="https://bptrack.org/"><small>Surveillance</small><h3>BP Track</h3><p>Explore how health systems measure hypertension care.</p></a>
+<a href="https://cvmedlab.org/labdocs/forest_plot.html"><small>R tutorial</small><h3>Building a forest plot</h3><p>Visualize effect estimates and confidence intervals in R.</p></a>
+<a href="https://labmanual.cvmedlab.org/"><small>Training</small><h3>Lab manual</h3><p>Learn how we work together at CVmedLab.</p></a></div></div></section>
+<section class="join" id="join"><div class="wrap row"><div><small>Join the lab</small><h2>Bring your research question.</h2><p>Interested in cardiovascular medicine, epidemiology or computing? Learn about working with our team at the University of Florida.</p></div><a class="button" href="https://cvmedlab.org/about.html">Training opportunities</a></div></section>
+</main>
+<footer class="wrap row"><div><strong>CVmedLab · University of Florida</strong><br>Department of Pharmaceutical Outcomes &amp; Policy · Gainesville, FL</div><a href="mailto:steve@cvmedlab.org">steve@cvmedlab.org</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const pressed=(id,on)=>$(id).setAttribute('aria-pressed',String(on));
+function toggleMenu(open){
+ $('nav').classList.toggle('open',open);
+ $('menu').setAttribute('aria-expanded',String(open));
+ $('menu').textContent=open?'Close ×':'Menu ☰';
+}
+$('menu').onclick=()=>toggleMenu(!$('nav').classList.contains('open'));
+$('nav').onclick=()=>toggleMenu(false);
+document.onkeydown=e=>{if(e.key==='Escape')toggleMenu(false)};
+const upright=$('lines').innerHTML;
+const old=$('old').content.querySelector('g').innerHTML;
+function choose(current){
+ $('lines').innerHTML=current?upright:old;
+ pressed('before',!current);
+ pressed('after',current);
+}
+$('before').onclick=()=>choose(false);
+$('after').onclick=()=>choose(true);
+
+// Leave the ECG visible between sweeps. The highlight follows the path exactly.
+const lengthECG=$('ink').getTotalLength();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let frame=0,start=0;
+function draw(elapsed){
+ const phase=elapsed%4600;
+ const distance=lengthECG*Math.min(phase/2900,1);
+ const fade=Math.min(1,phase/160,(3100-phase)/200);
+ $('baseline').setAttribute('opacity',phase<2900?1-.78*Math.min(phase/200,1):1);
+ $('scan').setAttribute('opacity',Math.max(0,fade));
+ $('ink').setAttribute('stroke-dasharray',distance+' '+(lengthECG+1));
+ for(const id of ['tip','halo']){
+  $(id).setAttribute('stroke-dasharray','0 '+(lengthECG+1));
+  $(id).setAttribute('stroke-dashoffset',-distance);
+ }
+}
+function tick(time){
+ draw(time-start);
+ frame=requestAnimationFrame(tick);
+}
+function play(on){
+ cancelAnimationFrame(frame);
+ frame=0;
+ draw(3400);
+ pressed('play',on);
+ $('play').textContent=on?'■ Stop ECG':'▶ Play ECG';
+ if(on){start=performance.now();frame=requestAnimationFrame(tick);}
+}
+$('play').onclick=()=>play(!frame);
+reduced.addEventListener('change',()=>play(false));
+play(!reduced.matches);
+</script></body></html>
