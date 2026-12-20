@@ -10,7 +10,7 @@ Ok, this may be a complete bust, but I'm going to try to create an interactive F
 #| message: false
 #| warning: false
 
-statins <- readr::read_csv("/Users/stevensmith/Dropbox (UFL)/R Projects/cvmedlab.github.io/labdocs/data/C10AA_PSSA_2022_7_18_ADJ_TIME_WND.csv") |> 
+statins <- readr::read_csv("data/C10AA_PSSA_2022_7_18_ADJ_TIME_WND.csv") |> 
   janitor::clean_names()
 
 atc4_unique <- statins |> 

@@ -5,3 +5,9 @@
 .DS_Store
 
 /.quarto/
+
+# Local research inputs. Keep these filenames out of Git even if misplaced.
+/_local-data/*
+!/_local-data/README.md
+aim1cohort.rda
+tfu_visualization.csv

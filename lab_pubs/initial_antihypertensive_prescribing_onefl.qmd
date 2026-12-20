@@ -129,7 +129,7 @@ library(haven)
 library(labelled)
 library(flextable)
 
-load(file = "/Users/stevensmith/Dropbox (UFL)/R Projects/K01-Initial_Antihtn_Prescribing/data/aim1cohort.rda")
+load(file = "../_local-data/aim1cohort.rda")
 tab1 <- aim1cohort 
 tab1 <- aim1cohort %>%
   select(c("patid","source","age","age_cat", "hispanic","sex","race","index_year", 

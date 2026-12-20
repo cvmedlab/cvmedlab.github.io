@@ -27,7 +27,7 @@ library(survival)
 library(survminer)
 
 # data + a bit of cleaning/wrangling
-fu <- read_csv("/Users/ssmithm/UFL Dropbox/Steven Smith/Manuscripts/K01/Early Patterns of Care/data/tfu_visualization.csv",
+fu <- read_csv("../_local-data/tfu_visualization.csv",
                show_col_types = FALSE) |> 
   rename_with(tolower) #|> 
 #  replace_na(list(time_to_actual_sfu = 0))
