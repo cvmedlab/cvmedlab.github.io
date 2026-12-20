@@ -13,7 +13,7 @@ format:
 <div class="lab-pubs">
 <div class="pub-top">
 <div><small>CVmedLab · Research</small><h1>Publications</h1>
-<p>Search PubMed records from Steven Smith’s NCBI bibliography and recent author matches.</p></div>
+<p>Search papers by Steven Smith and colleagues, including selected articles outside PubMed.</p></div>
 <aside><a href="https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/">NCBI bibliography ↗</a>
 <a href="https://scholar.google.com/citations?user=3MKlN-EAAAAJ&amp;hl=en">Google Scholar ↗</a>
 <a href="https://orcid.org/0000-0002-0201-839X">ORCID ↗</a></aside>
