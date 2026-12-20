@@ -1,28 +1,57 @@
 ---
-format: 
-  html:
-    include-in-header: 
-      - include/icons.html
+title: Research
+toc: false
+editor: source
 ---
 
-## [Research]{style="color: #1E354B"}
+::: {.lead}
+How can we tell when blood pressure treatment is working, who needs a different approach, and when a medication may be causing harm?
+:::
 
-#### [Area of Focus]{style="color: #7f7f7f"}
+We study these questions through clinical trials and analyses of electronic health records and prescription claims. We also study how missing blood pressure readings and gaps in medication records affect what researchers can learn from those data.
 
-The CVmedLab is focused on studying cardiovascular effects of common chronic diseases (hypertension, type 2 diabetes, thromboembolic disorders) and optimizing drug therapy to minimize risks of these diseases.
+## Active projects
 
-A major focus is on adverse effects of chronic **uncontrolled blood pressure (hypertension)** and ways to optimize antihypertensive drug therapy to mitigate these adverse effects. We have particular expertise in the area of **treatment-resistant hypertension**.
+::: {.grid .research-list}
+::: {.g-col-12 .g-col-md-6}
+### [BP Track](projects/bp_track/index.qmd)
 
-#### [Methods]{style="color: #7f7f7f"}
+How are blood pressure control and hypertension treatment changing across US health systems? BP Track provides common definitions so researchers can compare trends across sites and over time.
+:::
 
-Our research spans population and clinical sciences related to cardiovascular disease and its treatment. This includes both observational research, as well as clinical trial work, primarily through my collaboration with colleagues in the [Division of Cardiovascular Medicine](https://cardiology.medicine.ufl.edu/).
+::: {.g-col-12 .g-col-md-6}
+### [BP Telehealth](projects/bp_telehealth/index.qmd)
 
-We are also interested in methodologic research for using electronic health record (EHR) data, including how to minimize misclassification when measuring longitudinal drug exposure from EHR prescribing data, and methods for dealing with missingness in EHR data and biases associated with missing data.
+Who uses telehealth and home blood pressure monitoring? We study how clinics adopted these approaches and whether blood pressure control changed as a result.
+:::
 
-#### [Funding]{style="color: #7f7f7f"}
+::: {.g-col-12 .g-col-md-6}
+### [Antihypertensive Prescribing Cascades](projects/antihtn_cascades/index.qmd)
 
-Current funding for the lab is through the [National Heart, Lung and Blood Institute (NHLBI)](https://www.nhlbi.nih.gov/) via our work on optimizing antihypertensive drug selection ([K01 HL138172](https://projectreporter.nih.gov/project_info_description.cfm?aid=9744791&icde=49548436)), high-throughput screening for antihypertensive prescribing cascades ([R21 HL159576](https://reporter.nih.gov/search/aVEJuvDVJU--RrP-s2UzIQ/project-details/10516334)), and our recently-funded study evaluating blood pressure-lowering mechanisms of minocycline in resistant hypertension ([2R01 HL132448-05](https://reporter.nih.gov/search/mzMxvRahg0uAVAQBSjXSrg/project-details/10801613)). Dr. Smith is also the pharmacy lead for the [Women's IschemiA TRial to Reduce Events In Non-ObstRuctive CAD (WARRIOR)](https://clinicaltrials.gov/ct2/show/NCT03417388) trial.
+A side effect can be mistaken for a new condition. We look for patterns in which patients start another medication soon after starting a blood pressure drug.
+:::
 
-#### [Publications]{style="color: #7f7f7f"}
+::: {.g-col-12 .g-col-md-6}
+### [Minocycline and resistant hypertension](projects/mino_trh/index.qmd)
 
-A complete list of my lab's journal publications can be found on [PubMed](https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/) or [Google Scholar](https://scholar.google.com/citations?user=3MKlN-EAAAAJ&hl=en). Newer publications are also available via [ORCID](https://orcid.org/0000-0002-0201-839X). We provide pdfs of most of our pubs, but if for some reason you cannot access the link, or a particular journal, please [email me](mailto:ssmith@cop.ufl.edu) for an author's print.
+Could changes in gut microbes help explain how minocycline affects blood pressure? This clinical trial studies people whose blood pressure remains high despite treatment.
+:::
+:::
+
+## Collaborations and other studies
+
+### [Hypertension in All of Us](projects/all_of_us/index.qmd)
+
+We work with Caitrin McDonough’s team to identify people with apparent treatment-resistant hypertension in electronic health records and study who may develop hypertension.
+
+### [Personalized Hypertension Care](projects/personal_htn_care/index.qmd)
+
+Can a patient’s clinical history help predict which blood pressure medication will work best for them?
+
+### [WARRIOR trial](https://warrior.medicine.ufl.edu/)
+
+The WARRIOR trial studied intensive medical therapy for women with suspected ischemia and no obstructive coronary artery disease. Steven Smith served as the trial’s pharmacy lead.
+
+## Publications
+
+[Browse the lab’s bibliography on PubMed](https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/) · [Google Scholar](https://scholar.google.com/citations?user=3MKlN-EAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0201-839X)

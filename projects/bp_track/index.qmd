@@ -1,0 +1,21 @@
+---
+title: BP Track
+subtitle: Tracking hypertension treatment and blood pressure control across US health systems
+toc: false
+---
+
+BP Track gives researchers a common way to measure blood pressure care using electronic health records. Visit the project site for the full metric definitions, code lists and calculation methods.
+
+[Visit bptrack.org →](https://bptrack.org/){.btn .btn-primary .btn-lg}
+
+## What counts as blood pressure control?
+
+Imagine two clinics with the same blood pressure readings. One reports control only among patients with a recent measurement. The other includes everyone with hypertension, even those without a recent reading. Their reported control rates can differ because they count different groups of patients.
+
+BP Track makes those choices explicit. For each measure, researchers can check who qualifies, which observations count and how the result is calculated.
+
+## How we use the measures
+
+At CVmedLab, we study how treatment and control change over time and where differences emerge between patient groups. Our [BP Telehealth study](../bp_telehealth/index.qmd) asks how changes in the way clinics deliver care affect blood pressure control.
+
+[Explore all research](../../research.qmd)

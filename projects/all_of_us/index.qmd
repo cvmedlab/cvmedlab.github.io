@@ -1,0 +1,23 @@
+---
+title: Hypertension in All of Us
+subtitle: Predicting hypertension and identifying apparent treatment resistance
+toc: false
+---
+
+Which patients are likely to develop hypertension? Among those already taking medication, whose blood pressure appears difficult to control?
+
+We work with Caitrin McDonough’s team to develop and validate ways to answer these questions using electronic health records from the [All of Us Research Program](https://allofus.nih.gov/).
+
+## Why “apparent” resistance?
+
+Blood pressure readings and medication records can suggest that treatment is falling short. A prescription alone cannot tell us whether a patient took the medication as prescribed. The word *apparent* reflects that uncertainty.
+
+## Related publication
+
+Alshahawey M, Jafari E, Smith SM, McDonough CW. [Characterizing apparent treatment resistant hypertension in the United States: insights from the All of Us Research Program](https://pubmed.ncbi.nlm.nih.gov/39181122/). *Journal of the American Medical Informatics Association*. 2024.
+
+## Project team and funding
+
+Caitrin McDonough leads the project, with Steven Smith as co-investigator. The National Heart, Lung, and Blood Institute supported the work through award R03 HL172123.
+
+[Explore all research](../../research.qmd)

@@ -22,12 +22,14 @@ website:
         menu:
           - text: Research overview
             href: research.qmd
+          - text: "Hypertension in All of Us"
+            href: projects/all_of_us/index.qmd
           - text: "Antihypertensive Prescribing Cascades"
             href: projects/antihtn_cascades/index.qmd
           - text: "BP Telehealth"
             href: projects/bp_telehealth/index.qmd
           - text: "BP Track"
-            href: https://bptrack.org/
+            href: projects/bp_track/index.qmd
           - text: "Minocycline Mechanisms in TRH"
             href: projects/mino_trh/index.qmd
           - text: "Personalized Hypertension Care"

@@ -23,7 +23,7 @@ format:
 <section id="research"><div class="wrap">
 <div class="sectionTitle"><h2>Our research</h2><a class="link" href="research.html">Research overview</a></div>
 <div class="lab-grid">
-<a href="https://bptrack.org/"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="5" width="42" height="32" rx="4"/><path d="M17 43h14M24 37v6M10 29v-8m8 8V13m8 16V18m8 11V10"/><path d="M7 17l11-8 8 5 12-8" stroke="#e95126"/><circle cx="38" cy="6" r="2.5" stroke="none" fill="#e95126"/></svg>
+<a href="projects/bp_track/index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="5" width="42" height="32" rx="4"/><path d="M17 43h14M24 37v6M10 29v-8m8 8V13m8 16V18m8 11V10"/><path d="M7 17l11-8 8 5 12-8" stroke="#e95126"/><circle cx="38" cy="6" r="2.5" stroke="none" fill="#e95126"/></svg>
 <h3>BP Track</h3>
 <p>How are hypertension treatment and blood pressure control changing over time across US health systems?</p>
 </a>
