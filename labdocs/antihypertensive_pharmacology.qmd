@@ -13,6 +13,8 @@ page-layout: full
 bibliography: antihypertensive_pharmacology.bib
 ---
 
+[← All resources](../resources.qmd)
+
 *Note: This is a pre-peer-reviewed version of a chapter in the [AHA Comprehensive Guide on Hypertension](https://learn.heart.org/lms/activity?@curriculum.id=-1&@activity.id=7086643&@activity.bundleActivityId=-1).*
 
 Pharmacologic treatment is the mainstay of hypertension management and a wide variety of agents have proven effective in lowering blood pressure and reducing adverse sequelae of hypertension. Antihypertensive agents are typically grouped into classes according to their putative primary mechanism of antihypertensive action. Classes may be further grouped according to the pathophysiologic pathway or system being targeted, including volume reduction (various diuretics), renin-angiotensin-aldosterone system inhibition (angiotensin-converting enzyme \[ACE\] inhibitors, angiotensin-receptor blockers \[ARBs\], direct renin inhibitors), sympathetic nervous system inhibition (α-blockers, β-blockers, sympatholytics), or vasodilation (calcium channel blockers, direct arterial vasodilators).
@@ -503,3 +505,5 @@ Because reserpine affects brain tissue sympathetic nerve endings as well, centra
 
 
 # References
+
+[← All resources](../resources.qmd)

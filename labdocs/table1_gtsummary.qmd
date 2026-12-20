@@ -6,7 +6,13 @@ format:
 author: Steven M. Smith
 date: last-modified
 editor: visual
+code-copy: true
+code-overflow: scroll
 ---
+
+[← All resources](../resources.qmd)
+
+*This tutorial uses local study data. To run the code, substitute your own dataset and adjust the variable names.*
 
 A common task for us is putting together a baseline characteristics table, or "Table 1." This is usually painful to do by hand, particularly when you often have to do it multiple times whenever a small change is made to a cohort. The following describes one way of automating much of this, using R and the `tbl_summary()` function in the gtsummary package.
 
@@ -265,3 +271,5 @@ tab1 |>
 ```
 
 Voila! [This output](labdocs/output/table1_output_alt.docx) is pretty darn close to final output! Just needs a bit of freshening up, e.g., with bolding of column headers.
+
+[← All resources](../resources.qmd)

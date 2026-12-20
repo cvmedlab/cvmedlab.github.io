@@ -1,0 +1,52 @@
+---
+pagetitle: Resources
+description: "Explore rxref, BP Track, R tutorials, teaching materials and the CVmedLab manual."
+page-layout: full
+toc: false
+editor: source
+format:
+  html:
+    css: resources.css
+---
+
+```{=html}
+<div class="lab-res">
+<header class="res-intro">
+<small>CVmedLab · Tools &amp; teaching</small>
+<h1>Resources</h1>
+<p>Find tools for medication research, work through an analysis in R, or explore the methods we teach in the lab.</p>
+</header>
+<section id="tools">
+<h2>Software &amp; research tools</h2>
+<div class="res-pair">
+<article>
+<svg aria-hidden="true" viewBox="0 0 64 64"><g transform="rotate(-42 32 32)"><rect x="5" y="19" width="54" height="26" rx="13"/><path d="M32 19v26"/><path stroke="#e95126" d="M12 32q0-6 7-6h5"/></g></svg>
+<small>R package</small><h3>rxref</h3>
+<p>Start with a drug name, RxNorm identifier or National Drug Code. Map it to related products, ingredients and drug classes in R.</p>
+<div><a href="https://www.stevenmsmith.org/rxref/">Documentation ↗</a><a href="https://www.stevenmsmith.org/rxref/articles/rxref_intro.html">Getting started ↗</a><a href="https://github.com/ssmithm/rxref">GitHub ↗</a></div>
+</article>
+<article>
+<svg aria-hidden="true" viewBox="0 0 64 64"><rect x="5" y="8" width="54" height="46" rx="4"/><path d="M15 44V33m11 11V24m11 20V31m11 13V20"/><path stroke="#e95126" d="m13 25 13-9 11 7 13-10"/></svg>
+<small>Hypertension surveillance</small><h3>BP Track</h3>
+<p>See how we measure blood pressure control, medication use, follow-up care, telehealth and home monitoring across health systems.</p>
+<div><a href="https://bptrack.org/metrics/index.html">Browse metrics ↗</a><a href="https://bptrack.org/code-lists/index.html">Code lists ↗</a><a href="projects/bp_track/index.html">Lab project →</a></div>
+</article>
+</div>
+</section>
+<section class="res-row" id="programming"><h2>Statistical programming</h2><div>
+<a href="labdocs/table1_gtsummary.html"><h3>Build a Table 1 in R</h3><p>Use gtsummary to summarize a cohort’s baseline characteristics and label the results for a manuscript.</p></a>
+<a href="labdocs/cumulative_incidence.html"><h3>Plot cumulative incidence curves</h3><p>Compare time to first and second follow-up visits using survival and survminer.</p></a>
+<a href="labdocs/forest_plot.html"><h3>Create a forest plot</h3><p>Align subgroup estimates and confidence intervals with a results table using forestploter.</p></a>
+</div></section>
+<section class="res-row" id="teaching"><h2>Methods &amp; teaching</h2><div>
+<a href="labdocs/misclassification.html"><h3>Explore misclassification</h3><p>Change sensitivity and specificity to see how measurement errors affect risk differences, risk ratios and odds ratios.</p></a>
+<a href="labdocs/writing.html"><h3>Write a scientific manuscript</h3><p>Work through examples of clarity, continuity and coherence, then practice opening a research article.</p></a>
+<a href="labdocs/antihypertensive_pharmacology.html"><h3>Antihypertensive pharmacology</h3><p>Review how blood pressure medications work, how response varies with dose and why therapies are combined.</p></a>
+</div></section>
+<section class="res-row" id="lab"><h2>Lab resources</h2><div>
+<a href="https://labmanual.cvmedlab.org/"><h3>CVmedLab manual</h3><p>Get to know our research culture, expectations and day-to-day practices.</p></a>
+<a href="https://labmanual.cvmedlab.org/onboarding.html"><h3>Onboarding</h3><p>Start here if you’re joining the lab.</p></a>
+<a href="https://github.com/cvmedlab"><h3>CVmedLab on GitHub</h3><p>Browse the lab’s public repositories.</p></a>
+</div></section>
+</div>
+```

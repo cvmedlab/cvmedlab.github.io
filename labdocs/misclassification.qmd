@@ -1,12 +1,73 @@
 ---
-title: "Misclassification Demos"
+title: "Misclassification demos"
 author: Steven M. Smith
 date: last-modified
 format: html
 ---
 
-The following two Shiny apps demonstrate the effect of imperfect sensitivity and/or specificity of exposure and outcome measurements on risk differences, relative risk, and odds ratios.
+[← All resources](../resources.qmd)
 
-- [Exposure Misclassification](https://cvmedlab.shinyapps.io/exposure_misclassification/)
+Measurement errors can change the association we observe between an exposure and an outcome. These examples let you vary sensitivity and specificity and compare the resulting estimates.
 
-- [Outcome Misclassification](https://cvmedlab.shinyapps.io/outcome_misclassification/)
+## Exposure misclassification
+
+[Open the exposure misclassification app ↗](https://cvmedlab.shinyapps.io/exposure_misclassification/)
+
+Explore how classifying exposure incorrectly affects estimates in cohort and case-control studies.
+
+## Outcome misclassification
+
+Imagine a cohort in which 20% of exposed people and 10% of unexposed people experience the outcome. Both groups use the same outcome assessment. **Sensitivity** is the proportion of true cases detected. **Specificity** is the proportion of true noncases correctly classified.
+
+Try increasing specificity to 100% while keeping sensitivity at 90%. Which estimate stays the same as its true value?
+
+```{=html}
+<div id="outcome-demo">
+<style>
+#outcome-demo { background:#f1f6fa; padding:1.2rem; border-top:3px solid #16469d; }
+#outcome-demo label { display:block; font-weight:bold; margin-bottom:1rem; }
+#outcome-demo input { display:block; width:100%; accent-color:#16469d; }
+#outcome-demo table { width:100%; font-size:.92rem; margin-bottom:1rem; }
+#outcome-demo :is(td,th) { padding:.5rem .2rem; border-bottom:1px solid #cedce5; text-align:right; }
+#outcome-demo th:first-child { text-align:left; }
+</style>
+<label>Sensitivity <output for="sensitivity">90%</output>
+<input type="range" min="0" max="100" value="90" id="sensitivity"></label>
+<label>Specificity <output for="specificity">95%</output>
+<input type="range" min="0" max="100" value="95" id="specificity"></label>
+<table aria-label="True and observed outcome measures">
+<thead><tr><th scope="col">Measure</th><th scope="col">True</th><th scope="col">Observed</th></tr></thead>
+<tbody aria-live="polite">
+<tr><th scope="row">Exposed risk</th><td>20%</td><td>22.0%</td></tr>
+<tr><th scope="row">Unexposed risk</th><td>10%</td><td>13.5%</td></tr>
+<tr><th scope="row">Risk difference (percentage points)</th><td>10</td><td>8.5</td></tr>
+<tr><th scope="row">Risk ratio</th><td>2.00</td><td>1.63</td></tr>
+<tr><th scope="row">Odds ratio</th><td>2.25</td><td>1.81</td></tr>
+</tbody></table>
+<button class="btn btn-outline-primary" type="button">Reset example</button>
+</div>
+<script>
+(() => {
+  const panel = document.getElementById('outcome-demo');
+  const [se, sp] = panel.querySelectorAll('input');
+  const cells = panel.querySelectorAll('tbody td:last-child');
+  function update() {
+    panel.querySelectorAll('output').forEach((el,i) => el.value = [se,sp][i].value + '%');
+    // Expected observed cases per 1,000 people in each group.
+    const a = 2 * se.value + 8 * (100 - sp.value);
+    const b = 1 * se.value + 9 * (100 - sp.value);
+    const ratio = (n,d) => d ? (n/d).toFixed(2) : 'Undefined';
+    const values = [(a/10).toFixed(1)+'%', (b/10).toFixed(1)+'%', ((a-b)/10).toFixed(1),
+                    ratio(a,b), ratio(a*(1000-b),b*(1000-a))];
+    cells.forEach((cell,i) => cell.textContent = values[i]);
+  }
+  panel.oninput = update;
+  panel.querySelector('button').onclick = () => { se.value = 90; sp.value = 95; update(); };
+  update();
+})();
+</script>
+```
+
+The observed risk equals the proportion of people correctly identified as cases plus the proportion incorrectly classified as cases. With perfect specificity and 90% sensitivity, the measured risks fall to 18% and 9%. Their ratio remains 2.00, while the difference falls to 9 percentage points.
+
+[← All resources](../resources.qmd)

@@ -4,11 +4,16 @@ format:
   html:
     include-in-header: 
       - ../include/icons.html
-      - ../include/analytics.html
     fig-width: 7
     fig-asp: 0.618
 page-layout: full
+code-copy: true
+code-overflow: scroll
 ---
+
+[← All resources](../resources.qmd)
+
+*This tutorial uses local study data. To run the code, substitute your own dataset and adjust the variable names.*
 
 This is an example of creating cumulative incidence curves for a time-to-event outcome. Here, we're using our Personal Hypertension Care project data from the OneFlorida research consortium.
 
@@ -113,3 +118,5 @@ ggsurvplot(fut2,
 ```
 
 *These curves look surprisingly similar!* Particularly since there was a fairly stark difference in time-to-first follow-up. What to make of this?
+
+[← All resources](../resources.qmd)

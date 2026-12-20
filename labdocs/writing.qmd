@@ -3,7 +3,12 @@ title: "Manuscript Writing"
 author: Steven M. Smith
 date: last-modified
 format: html
+toc: true
+toc-depth: 1
+toc-title: Sections
 ---
+
+[← All resources](../resources.qmd)
 
 Whether writing for medical journals, patient notes, or any other professional reason, you should strive to effectively and efficiently communicate your ideas to the reader. Developing good writing skills requires effort, patience, and practice, but can dramatically improve the amount of information that a reader takes away. Moreover, in the professional realm, inefficient communication skills can lead others to infer that you are less competent as a professional.
 
@@ -435,3 +440,5 @@ Notice that the most gambits rely on a contrast, usually a counter-intuitive con
 **Risk of Respiratory Complications and Wound Infection in Patients Undergoing Ambulatory Surgery** [Anesthesiology 2002 Oct;97(4):842-7](https://pubs.asahq.org/anesthesiology/article/97/4/842/40507/Risk-of-Respiratory-Complications-and-Wound)
 
 > Smoking is a major health risk, with just under 12% of all deaths in developed countries attributed to tobacco. It is also generally accepted that smoking increases the risk of complications in patients undergoing anesthesia and surgery. Despite this, it is our experience, and that of others, that recommendations to stop smoking before elective surgery are rarely heeded. Most previous studies of perioperative risk associated with smoking were based on self-reporting and did not control for additional risk factors. Also, they may not represent current surgical and anesthetic practice. For example, there has been a marked increase in the proportion of surgery performed on an ambulatory (day-stay) basis, and these important groups have not been previously studied. We therefore studied a broad range of patients undergoing ambulatory surgery and con-firmed their smoking status with end-expired carbon monoxide analysis.
+
+[← All resources](../resources.qmd)

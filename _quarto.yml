@@ -42,8 +42,12 @@ website:
         href: publications.qmd
       - text: Resources
         menu:
-          - text: Tools and teaching
-            href: index.qmd#resources
+          - text: Resources overview
+            href: resources.qmd
+          - text: rxref
+            href: https://www.stevenmsmith.org/rxref/
+          - text: BP Track metrics
+            href: https://bptrack.org/metrics/index.html
           - text: Software on GitHub
             href: https://github.com/ssmithm?tab=repositories
           - text: Lab manual

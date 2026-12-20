@@ -62,8 +62,12 @@ format:
 </div></div></section>
 
 
-<section id="resources"><div class="wrap"><div class="sectionTitle"><h2>Tools &amp; teaching</h2><a class="link" href="https://github.com/cvmedlab">Lab GitHub</a></div>
+<section id="resources"><div class="wrap"><div class="sectionTitle"><h2>Tools &amp; teaching</h2><a class="link" href="resources.html">All resources</a></div>
 <div class="lab-grid">
+<a href="https://www.stevenmsmith.org/rxref/"><small>R package</small><h3>rxref</h3>
+<p>Connect medication names, RxNorm identifiers and National Drug Codes.</p></a>
+<a href="https://bptrack.org/metrics/index.html"><small>Measurement</small><h3>BP Track metrics</h3>
+<p>Explore definitions for hypertension care and blood pressure outcomes.</p></a>
 <a href="labdocs/forest_plot.html"><small>R tutorial</small><h3>Building a forest plot</h3>
 <p>Visualize effect estimates and confidence intervals in R.</p>
 </a>

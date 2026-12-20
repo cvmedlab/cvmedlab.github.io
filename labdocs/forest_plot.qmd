@@ -1,6 +1,10 @@
 ---
 title: "Forest Plot"
+code-copy: true
+code-overflow: scroll
 ---
+
+[← All resources](../resources.qmd)
 
 We often do stratified analyses, in which we wish to show hazard ratios, or odds ratios, and their confidence intervals graphically, stratified across levels of a variable. For example, we might be interested in whether Drug A is better than Drug B at preventing some outcome, and whether the *magnitude of that effect* differs across sexes, race groups, or patients who have/do not have some comorbidity.
 
@@ -169,3 +173,5 @@ ggsave(file = "path_to_location/filename.svg",
        height = 8.5,
        units = "in")
 ```
+
+[← All resources](../resources.qmd)
