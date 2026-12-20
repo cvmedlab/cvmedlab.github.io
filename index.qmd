@@ -1,25 +1,79 @@
 ---
-format: 
+pagetitle: Cardiovascular Medications Lab
+description: "The University of Florida Cardiovascular Medications Lab studies medication safety, hypertension treatment and blood pressure control."
+page-layout: full
+toc: false
+editor: source
+format:
   html:
-    include-in-header: 
-      - include/icons.html
+    css: homepage.css
 ---
 
-![](./assets/CVmedLab_Logo-01.svg){fig-align="center"}
+```{=html}
+<div class="lab-home">
+<div class="hero"><div class="wrap">
+<div class="intro"><div class="kicker">University of Florida · College of Pharmacy</div>
+<h1>Cardiovascular<br>Medications <em>Lab</em></h1>
+<p>We study how cardiovascular medications are used in everyday care and how to improve outcomes for people with high blood pressure.</p>
+<div class="actions"><a class="button" href="#research">Explore research</a><a class="link" href="people.html">Meet the team</a></div>
+</div>
+<img class="art" src="assets/cvmedlab/heart.svg" width="1536" height="1024" alt="A tablet and capsule connected to an anatomical heart by three plotted lines">
+</div></div>
 
-The Cardiovascular Medications Lab (CVmedLab) at the University of Florida investigates real world safety and effectiveness of cardiovascular medications. We ask questions like how are cardiovascular diseases treated in the real world and how do these treatment regimens evolve over time? Are certain medications more effective than others for a particular cardiovascular disease? To what extent are well-known disparities in cardiovascular disease outcomes explained by differences in treatment approaches? These kinds of questions are investigated using observational data (e.g., electronic health records, insurance claims data) and epidemiologic methods, as well as with prospective clinical trials. The CVmedLab uses a variety of computational methods and tools to conduct and communicate research.
+<section id="research"><div class="wrap">
+<div class="sectionTitle"><h2>Our research</h2><a class="link" href="research.html">Research overview</a></div>
+<div class="lab-grid">
+<a href="https://bptrack.org/"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="5" width="42" height="32" rx="4"/><path d="M17 43h14M24 37v6M10 29v-8m8 8V13m8 16V18m8 11V10"/><path d="M7 17l11-8 8 5 12-8" stroke="#e95126"/><circle cx="38" cy="6" r="2.5" stroke="none" fill="#e95126"/></svg>
+<h3>BP Track</h3>
+<p>How are hypertension treatment and blood pressure control changing over time across US health systems?</p>
+</a>
 
-[Current and previous lab members](people.qmd) include graduate students pursuing master's or doctoral degrees, postdoctoral researcher associates, and Doctor of Pharmacy (PharmD) students. If you are interested in cardiovascular disease treatment and using computational techniques for designing and executing studies, analyzing data, and developing new technologies, then you may be interested in joining the team.
+<a href="projects/mino_trh/index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 28C-5 4 17 2 24 13C33 1 52 8 41 27L24 43L12 32"/><path stroke="#e95126" d="M1 25H15L20 16L26 33L31 22L34 25H47"/></svg>
+<h3>Resistant hypertension</h3>
+<p>Could changes in the gut microbiome help explain how minocycline affects blood pressure?</p>
+</a>
 
-The lab is located in the [Department of Pharmaceutical Outcomes & Policy](https://pop.pharmacy.ufl.edu) in the [College of Pharmacy](https://pharmacy.ufl.edu/) at [UF](https://www.ufl.edu/), and affiliated with the [Center for Drug Evaluation and Safety](https://codes.pharmacy.ufl.edu/) and the [Center for Integrative Cardiovascular and Metabolic Disease](https://cicmd.center.ufl.edu).
+<a href="projects/antihtn_cascades/index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="1" width="20" height="46" rx="10" transform="rotate(42 23 24)"/><path d="M15 17L31 31M23 13L27 9" /><circle cx="37" cy="36" r="8" fill="white" stroke="#e95126"/><path d="M31 41L43 31" stroke="#e95126"/></svg>
+<h3>Medication safety</h3>
+<p>When does a drug’s side effect lead to another prescription? We look for these cascades in health records.</p>
+</a>
 
-## Contact
+<a href="projects/bp_telehealth/index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 4V43H46M10 28L21 16L31 22L43 6M10 36L21 27L31 32L43 20"/><g fill="#e95126" stroke="none"><circle cx="21" cy="16" r="3"/><circle cx="31" cy="22" r="3"/><circle cx="43" cy="6" r="3"/></g></svg>
+<h3>Telehealth &amp; BP control</h3>
+<p>How has the shift to virtual visits changed blood pressure control across US health systems?</p>
+</a>
 
-**Steven Smith, PharmD, MPH, FCCP, FAHA**
+</div></div></section>
 
--   Chair & Associate Professor
--   Department of Pharmaceutical Outcomes & Policy
--   UF College of Pharmacy
--   PO Box 100496, Gainesville, FL 32610
--   Phone: 352-273-5134
--   email: [ssmith\@cop.ufl.edu](mailto:ssmith@cop.ufl.edu) or [steve\@cvmedlab.org](mailto:steve@cvmedlab.org)
+
+<section class="feature" id="papers"><div class="wrap">
+<div><small>Selected publications</small><h2>Measuring progress in blood pressure care</h2>
+<p>What counts as a controlled reading? And what happens when clinicians scale back treatment?</p>
+<a class="link" href="https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/">Browse the bibliography</a></div>
+<div>
+<article>
+<small>Research · November 2026</small><h3><a href="https://pubmed.ncbi.nlm.nih.gov/42762428/">The impact of antihypertensive de-escalation in SPRINT ↗</a></h3>
+</article>
+
+
+<article>
+<small>Commentary · June 2026</small><h3><a href="https://doi.org/10.1001/jamainternmed.2026.1645">Hazards of incentivizing repeating until normal as a strategy for blood pressure control ↗</a></h3>
+</article>
+</div></div></section>
+
+
+<section id="resources"><div class="wrap"><div class="sectionTitle"><h2>Tools &amp; teaching</h2><a class="link" href="https://github.com/cvmedlab">Lab GitHub</a></div>
+<div class="lab-grid">
+<a href="labdocs/forest_plot.html"><small>R tutorial</small><h3>Building a forest plot</h3>
+<p>Visualize effect estimates and confidence intervals in R.</p>
+</a>
+
+<a href="https://labmanual.cvmedlab.org/"><small>Training</small><h3>Lab manual</h3>
+<p>Learn how we work together at CVmedLab.</p>
+</a>
+</div></div></section>
+
+
+<section class="join" id="join"><div class="wrap lab-row"><div><small>Join the lab</small><h2>Bring your research question.</h2><p>Interested in cardiovascular medicine, epidemiology or computing? Learn about working with our team at the University of Florida.</p></div><a class="button" href="about.html">Training opportunities</a></div></section>
+</div>
+```

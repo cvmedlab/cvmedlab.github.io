@@ -1,9 +1,48 @@
 /*-- scss:defaults --*/
-$body-bg: #ffffff;
-$navbar-bg: #edeff0;
-$navbar-fg: #1E354B;
-$link-color: #4D7988;
+$body-bg: #fff;
+$body-color: #102c48;
+$primary: #16469d;
+$link-color: #16469d;
+$font-family-sans-serif: Arial, sans-serif;
+$headings-font-family: Georgia, "Times New Roman", serif;
+$headings-font-weight: 400;
+$navbar-bg: #fff;
+$navbar-fg: #102c48;
+$navbar-hl: #16469d;
 
+/*-- scss:rules --*/
+:root {
+  --lab-ink: #102c48;
+  --lab-blue: #16469d;
+  --lab-accent: #e95126;
+  --lab-rule: #cedce5;
+  --lab-paper: #f1f6fa;
+  --lab-muted: #45596c;
+  --lab-width: 1160px;
+}
+.navbar {
+  border-bottom: 1px solid var(--lab-rule);
+  .navbar-container { max-width: 1220px; margin-inline: auto; width: 100%; }
+  .navbar-logo { max-height: 40px; height: 40px; width: auto; }
+  .navbar-title { font: bold 28px Arial, sans-serif; letter-spacing: -.05em; }
+  .nav-link { font-size: .91rem; font-weight: 600; }
+  .dropdown-item { font-size: .93rem; }
+}
+@media (min-width: 992px) {
+  .navbar { min-height: 85px; }
+  .navbar-nav { gap: .55rem; align-items: center; }
+  .navbar .nav-link[href$="about.html"] {
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    padding-inline: 1rem;
+  }
+}
+.nav-footer { border-top: 1px solid var(--lab-rule); color: var(--lab-muted); }
+.nav-footer a { color: var(--lab-blue); }
+:focus-visible { outline: 3px solid var(--lab-accent); outline-offset: 4px; }
+[id] { scroll-margin-top: 6rem; }
+
+// Retain utilities used by existing tutorials and biographies.
 .wrap-columns {
   display: flex;
   padding: 0 0pt;
@@ -23,23 +62,4 @@ $link-color: #4D7988;
   'wght' 400,
   'GRAD' 0,
   'opsz' 48
-}
-
-svg {
-  width: 500px;
-  height: 500px;
-}
-
-.navbar-brand {
-    padding: 0;
-}
-
-.logo {
-    margin: 0;
-    min-height: 50px;
-}
-
-ul, li { 
-  margin: 0;
-  padding: 0;
 }

@@ -1,0 +1,29 @@
+name: Check Quarto homepage
+on:
+  push:
+    branches: [design/homepage-concepts]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render the homepage and representative internal pages
+        run: |
+          quarto render index.qmd --no-execute
+          quarto render about.qmd --no-execute
+          quarto render research.qmd --no-execute
+          quarto render people.qmd --no-execute
+          test -s docs/assets/cvmedlab/heart.svg
+          grep -q 'lab-home' docs/index.html
+          grep -q 'nav-footer' docs/people.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cvmedlab-preview
+          path: docs/
+          retention-days: 7

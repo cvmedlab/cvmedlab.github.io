@@ -1,26 +1,26 @@
 project:
   type: website
   output-dir: docs
-  resources: CNAME
+  resources:
+    - CNAME
+    - assets/cvmedlab/
 
 website:
-  title: "CV med Lab"
+  title: CVmedLab
   site-url: https://cvmedlab.org/
   repo-url: https://github.com/cvmedlab/cvmedlab.github.io/
   google-analytics: G-K32ECMZR0R
+  favicon: assets/cvmedlab/mark.svg
+  back-to-top-navigation: true
   navbar:
-    title: "{CVmedLab}"
-    left:
-      - text: "about"
-        href: about.qmd
-      - text: "people"
-        href: people.qmd
-      - text: "research"
-        href: research.qmd
-      # - text: "papers"
-      #   href: papers.qmd
-      - text: "projects"
-        menu: 
+    logo: assets/cvmedlab/mark.svg
+    logo-alt: CVmedLab home
+    collapse-below: lg
+    right:
+      - text: Research
+        menu:
+          - text: Research overview
+            href: research.qmd
           - text: "Antihypertensive Prescribing Cascades"
             href: projects/antihtn_cascades/index.qmd
           - text: "BP Telehealth"
@@ -33,38 +33,46 @@ website:
             href: projects/personal_htn_care/index.qmd
           - text: "WARRIOR Trial"
             href: https://warrior.medicine.ufl.edu/
-      - text: "tools"
-        href: https://github.com/ssmithm?tab=repositories
-      - text: "lab docs"
+      - text: People
+        href: people.qmd
+      - text: Publications
+        href: index.qmd#papers
+      - text: Resources
         menu:
+          - text: Tools and teaching
+            href: index.qmd#resources
+          - text: Software on GitHub
+            href: https://github.com/ssmithm?tab=repositories
+          - text: Lab manual
+            href: https://labmanual.cvmedlab.org/
+          - "---"
           - text: "Table 1 {R}"
             href: labdocs/table1_gtsummary.qmd
           - text: "Cumulative Incidence Curves {R}"
             href: labdocs/cumulative_incidence.qmd
           - text: "Forest Plot {R}"
             href: labdocs/forest_plot.qmd
-          - text: "Scientific Writing" 
+          - text: "Scientific Writing"
             href: labdocs/writing.qmd
           - text: "Antihypertensive Pharmacology"
             href: labdocs/antihypertensive_pharmacology.qmd
           - text: "Misclassification"
             href: labdocs/misclassification.qmd
-      - text: "lab manual"
-        href: https://labmanual.cvmedlab.org/
-      - text: "news"
+      - text: News
         href: news/index.qmd
-
+      - text: Join us
+        href: about.qmd
+  page-footer:
+    left: |
+      **CVmedLab · University of Florida**<br>
+      [Department of Pharmaceutical Outcomes & Policy](https://pop.pharmacy.ufl.edu/) · Gainesville, FL
     right:
       - icon: github
         href: https://github.com/cvmedlab
-      - icon: twitter
-        href: https://twitter.com/CVmedLab
+        aria-label: CVmedLab on GitHub
 
-  #page-footer: "Copyright 2022, Steven M. Smith" 
-  
 format:
   html:
-    theme: [default, custom.scss] 
+    theme: [default, custom.scss]
 
 editor: visual
-
