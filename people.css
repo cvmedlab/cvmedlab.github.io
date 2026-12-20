@@ -1,0 +1,74 @@
+main.content:has(> .lab-people) {
+  grid-column: screen-start / screen-end;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.lab-people {
+  width: min(1160px, 89%);
+  margin-inline: auto;
+  color: #102c48;
+  font: 16px/1.55 Arial, sans-serif;
+  --blue: #16469d;
+  --line: #cedce5;
+  --paper: #f1f6fa;
+  --orange: #e95126;
+}
+.lab-people a { color: var(--blue); font-weight: bold; text-underline-offset: 4px; font-size: .9rem; }
+.lab-people a:hover { text-decoration-thickness: 2px; }
+.lab-people :is(.intro,.jump,.join) { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.lab-people :is(h1,h2,h3) { margin: 0; padding: 0; border: 0; font: normal 2.2rem/1.12 Georgia,serif; text-wrap: balance; }
+.lab-people h1 { font-size: clamp(3.4rem,6vw,5rem); margin-top: 10px; letter-spacing: -.04em; }
+.lab-people h2 { margin-bottom: 26px; }
+.lab-people h3 { font-size: 1.6rem; margin-top: 6px; }
+.lab-people small { font: bold .73rem/1.4 Arial,sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
+.lab-people .intro { padding: 54px 0 32px; align-items: end; }
+.lab-people .intro small::before { content: ""; display: inline-block; width: 28px; height: 3px; background: var(--orange); vertical-align: middle; margin-right: 10px; }
+.lab-people .jump { padding-bottom: 10px; flex-wrap: wrap; }
+.lab-people section, .lab-people .join { scroll-margin-top: 100px; border-top: 1px solid var(--line); padding: 32px 0 52px; }
+.lab-people .group { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 36px; }
+.lab-people article { display: flex; gap: 22px; align-items: start; min-width: 0; }
+.lab-people .info { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.lab-people .degree { font-size: 14px; color: #45596c; margin-top: 4px; }
+.lab-people .degree:empty { display: none; }
+.lab-people p { margin: 11px 0; color: #384e62; font-size: 15px; line-height: 1.55; }
+.lab-people .pic { width: 30%; aspect-ratio: 1; flex: none; border-radius: 5px; overflow: hidden; background: #e2edf6; }
+.lab-people .pic img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; display: block; }
+.lab-people :is(.p0,.p3) img { object-position: 50% 36%; }
+.lab-people .p6 img { object-position: center top; }
+.lab-people #leaders .group { background: var(--paper); padding: 32px; border-top: 3px solid var(--blue); }
+.lab-people #leaders .pic { width: 32%; }
+.lab-people #students .group { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 28px; }
+.lab-people #students article { display: block; }
+.lab-people #students .pic { width: 100%; margin-bottom: 18px; }
+.lab-people #alumni article { border-top: 1px solid var(--line); padding-top: 20px; }
+.lab-people #alumni .pic { width: 84px; border-radius: 50%; }
+.lab-people #alumni h3 { font-size: 1.34rem; }
+.lab-people #alumni .group { row-gap: 14px; }
+.lab-people .join { background: var(--paper); padding: 36px; }
+.lab-people .join h2 { margin: 0; }
+@media (max-width:1040px) {
+  .lab-people :is(#leaders,#staff) .group { grid-template-columns: 1fr; }
+  .lab-people :is(#leaders,#staff) .pic { max-width: 170px; }
+  .lab-people #students .group { grid-template-columns: 1fr 1fr; }
+  .lab-people .intro { flex-direction: column; align-items: start; }
+}
+@media (max-width:800px) {
+  .lab-people .intro { padding: 30px 0 16px; }
+  .lab-people .jump { gap: 14px; }
+  .lab-people #alumni .group { grid-template-columns: 1fr; }
+  .lab-people #leaders .group { padding: 20px; }
+  .lab-people h2 { font-size: 1.9rem; }
+}
+@media (max-width:620px) {
+  .lab-people #students .group { grid-template-columns: 1fr; }
+  .lab-people section:not(#alumni) article { display: block; }
+  .lab-people section:not(#alumni) .pic { width: 132px; margin-bottom: 14px; }
+  .lab-people #alumni article { gap: 14px; }
+  .lab-people #alumni .pic { width: 66px; }
+  .lab-people h3 { font-size: 1.42rem; }
+  .lab-people .jump { gap: 10px; }
+  .lab-people .jump a { font-size: .83rem; }
+  .lab-people .join { display: block; padding: 20px; }
+  .lab-people .join h2 { margin-bottom: 14px; }
+}

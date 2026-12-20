@@ -1,168 +1,149 @@
 ---
-format: 
+pagetitle: People
+description: "Meet the lab directors, graduate students, staff and alumni of the University of Florida Cardiovascular Medications Lab."
+page-layout: full
+toc: false
+editor: source
+format:
   html:
-    include-in-header: 
-      - include/icons.html
+    css: people.css
 ---
 
-:::::::::::::::::::::::::::::::::::::::: grid
-::: g-col-12
-## [People]{style="color: #1E354B"}
+```{=html}
+<div class="lab-people">
+<div class="intro">
+<div>
+<small>University of Florida · College of Pharmacy</small><h1>People</h1>
+</div>
+<div class="jump">
+<a href="#leaders">Leadership</a><a href="#students">Students</a><a href="#staff">Staff</a><a href="#alumni">Alumni</a>
+</div>
+</div>
+<section id="leaders"><h2>Lab leadership</h2>
+<div class="group">
+<article class="p0"><div class="pic"><img alt="" src="assets/steve_profile.jpg"></div>
+<div class="info">
+<small>Lab Director</small><h3>Steven Smith</h3>
+<div class="degree">PharmD, MPH</div>
+<p>Steven leads CVmedLab and chairs UF’s Department of Pharmaceutical Outcomes &amp; Policy. He uses clinical trials and health records to study how blood pressure medications work in everyday care.</p>
+<a href="https://pop.pharmacy.ufl.edu/profile/smith-steven-1/">UF faculty profile ↗</a>
+</div></article><article class="p1"><div class="pic"><img alt="" src="assets/shailina_keshwani.jpg"></div>
+<div class="info">
+<small>Assistant Director</small><h3>Shailina Keshwani</h3>
+<div class="degree">PhD</div>
+<p>Shailina oversees day-to-day work in the lab. A research assistant professor in Pharmaceutical Outcomes &amp; Policy, she studies how people with cardiovascular disease use pain medications.</p>
+<a href="https://directory.ufhealth.org/keshwani-shailina/">UF faculty profile ↗</a>
+</div></article>
+</div></section><section id="students"><h2>Graduate students</h2>
+<div class="group">
+<article class="p3"><div class="pic"><img alt="" src="assets/kayla_smith.jpg" loading="lazy"></div>
+<div class="info">
+<small>PhD student</small><h3>Kayla Smith</h3>
+<div class="degree">PharmD</div>
+<p>Kayla combines health records, insurance claims and pharmacy data to study how people use GLP-1 receptor agonists.</p>
+<a href="https://pharmacy.ufl.edu/2026/09/23/kayla-smith-awarded-prestigious-nih-predoctoral-fellowship/">NIH F31 fellowship ↗</a>
+</div></article><article class="p4"><div class="pic"><img alt="" src="assets/shu-niu.png" loading="lazy"></div>
+<div class="info">
+<small>PhD student</small><h3>Shu Niu</h3>
+<div class="degree">MS</div>
+<p>Shu studies cardiovascular risks associated with cancer immunotherapy and ways to protect heart health in cancer survivors.</p>
+<a href="https://pharmacy.ufl.edu/2026/01/16/shu-niu-wins-an-american-heart-association-predoctoral-fellowship/">AHA predoctoral fellowship ↗</a>
+</div></article><article class="p5"><div class="pic"><img alt="" src="assets/tram_nguyen.jpg" loading="lazy"></div>
+<div class="info">
+<small>PhD student</small><h3>Ngoc Thuy Tram (Tram) Nguyen</h3>
+<div class="degree">BPharm, MS</div>
+<p>Tram studies the use, effectiveness and safety of medications for cardiometabolic diseases.</p>
+</div></article><article class="p17"><div class="pic"><img alt="" src="assets/cvmedlab/pareeta-kotecha.jpg" loading="lazy"></div>
+<div class="info">
+<small>PhD candidate</small><h3>Pareeta Kotecha</h3>
+<div class="degree">PharmD, MS</div>
+<p>Pareeta uses real-world data to study diabetes, obesity and medical devices. Serena Guo and Steven Smith jointly supervise her research.</p>
+</div></article>
+</div></section><section id="staff"><h2>Staff</h2>
+<div class="group">
+<article class="p6"><div class="pic"><img alt="" src="assets/veronica-profile.jpg" loading="lazy"></div>
+<div class="info">
+<small>Research coordination</small><h3>Hipatia (Veronica) Donoso</h3>
+<div class="degree"></div>
+<p>Veronica supports study coordination in the lab and serves as assistant director of the UF Center for Integrative Cardiovascular and Metabolic Disease.</p>
+<a href="https://cicmd.center.ufl.edu/">Visit the center ↗</a>
+</div></article><article class="p7"><div class="pic"><img alt="" src="assets/david-smith.jpg" loading="lazy"></div>
+<div class="info">
+<small>Research coordinator</small><h3>David Smith</h3>
+<div class="degree"></div>
+<p>David is a coordinator for the Mino-TRH trial. He also works closely with the UF Pharmacogenomics Center and Department of Pharmacotherapy &amp; Translational Research.</p>
+<a href="https://ufhealth.org/clinical-trials/mino-trh">Mino-TRH trial ↗</a>
+</div></article>
+</div></section><section id="alumni"><h2>Alumni</h2>
+<div class="group">
+<article class="p18"><div class="pic"><img alt="" loading="lazy" src="assets/cvmedlab/wenxi-huang.webp"></div>
+<div class="info">
+<small>Doctoral student</small><h3>Wenxi Huang</h3>
+<div class="degree">PhD</div>
+<p><em>The Impact of Glucagon-Like Peptide-1 Receptor Agonists in Real-World Populations</em></p>
+<p>Co-supervised by Serena Guo and Steven Smith.</p>
+<a href="https://pharmacy.ufl.edu/2025/07/08/wenxi-huang-selected-to-afpes-pre-doctoral-fellowship-in-health-outcome-disparities/">AFPE Pre-Doctoral Fellowship in Health Outcome Disparities ↗</a>
+</div></article><article class="p19"><div class="pic"><img alt="" loading="lazy" src="assets/cvmedlab/william-chen.webp"></div>
+<div class="info">
+<small>Doctoral student</small><h3>Wei-Han (William) Chen</h3>
+<div class="degree">PhD, MS</div>
+<p><em>Towards Better Care for Alzheimer’s Disease and Related Dementia: A Dual Lens on Outcome Predictions and Control</em></p>
+<p>Co-supervised by Serena Guo and Steven Smith.</p>
+</div></article><article class="p2"><div class="pic"><img alt="" src="assets/asinamai_ndai.jpg" loading="lazy"></div>
+<div class="info">
+<small>Doctoral student · 2026</small><h3>Asinamai Ndai</h3>
+<div class="degree">MS, PhD</div>
+<p>Hypertension and HIV.</p>
+</div></article><article class="p8"><div class="pic"><img alt="" src="assets/earl_morris.jpg" loading="lazy"></div>
+<div class="info">
+<small>Doctoral student</small><h3>Earl Morris</h3>
+<div class="degree">PharmD, MPH, PhD</div>
+<p>AHA predoctoral fellow studying xanthine oxidase inhibitors and cardiovascular outcomes.</p>
+</div></article><article class="p9"><div class="pic"><img alt="" src="assets/marta-profile-photo.jpg" loading="lazy"></div>
+<div class="info">
+<small>Data analyst · 2021–2023</small><h3>Marta Walsh</h3>
+<div class="degree">MS</div>
+<p>Worked on lab data analyses before joining Mayo Clinic.</p>
+</div></article><article class="p10"><div class="pic"><img alt="" src="assets/Mirian-Hay-Roe.jpg" loading="lazy"></div>
+<div class="info">
+<small>Research coordinator</small><h3>Mirian Hay-Roe</h3>
+<div class="degree">PhD</div>
+<p>Coordinated research at UF’s Center for Integrative Cardiovascular and Metabolic Disease.</p>
+</div></article><article class="p11"><div class="pic"><img alt="" src="assets/christie_monahan.jpg" loading="lazy"></div>
+<div class="info">
+<small>Clinical postdoc · 2021–2023</small><h3>Christie Monahan</h3>
+<div class="degree">PharmD</div>
+<p>Pharmacist-led transitions of care and continuous glucose monitoring.</p>
+</div></article><article class="p12"><div class="pic"><img alt="" src="assets/raj_desai.jpg" loading="lazy"></div>
+<div class="info">
+<small>Doctoral student</small><h3>Raj Desai</h3>
+<div class="degree">PhD</div>
+<p>Compared cardiovascular outcomes among people taking complex blood pressure regimens.</p>
+</div></article><article class="p13"><div class="pic"><img alt="" src="assets/chris-piszczatoski.jpg" loading="lazy"></div>
+<div class="info">
+<small>Postdoc · 2019–2021</small><h3>Chris Piszczatoski</h3>
+<div class="degree">PharmD</div>
+<p>Pharmacotherapy and community health and family medicine at UF.</p>
+</div></article><article class="p14"><div class="pic"><img alt="" src="assets/G_Dawwas-CROP.jpg" loading="lazy"></div>
+<div class="info">
+<small>Postdoc · 2019–2020</small><h3>Ghadeer Dawwas</h3>
+<div class="degree">PhD</div>
+<p>Cardiometabolic outcomes of newer diabetes medications.</p>
+</div></article><article class="p15"><div class="pic"><img alt="" src="assets/scott_garland.jpg" loading="lazy"></div>
+<div class="info">
+<small>Postdoc · 2017–2019</small><h3>Scott Garland</h3>
+<div class="degree">PharmD</div>
+<p>Pharmacotherapy and community health and family medicine at UF.</p>
+</div></article><article class="p16"><div class="pic"><img alt="" src="assets/andrew_hwang.jpg" loading="lazy"></div>
+<div class="info">
+<small>Postdoc · 2015–2017</small><h3>Andrew Hwang</h3>
+<div class="degree">PharmD</div>
+<p>Pharmacotherapy and community health and family medicine at UF.</p>
+</div></article>
+</div></section><div class="join" id="join">
+<h2>Interested in joining the lab?</h2>
+<a href="about.html">Join us →</a>
+</div>
+</div>
 
-##### Faculty {style="color: #7f7f7f"}
-:::
-
-::: g-col-2
-![](assets/steve_profile.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Steven Smith, PharmD, MPH**]{style="color: #1E354B"} is Chair & Associate Professor in the [Department of Pharmaceutical Outcomes & Policy](https://pop.pharmacy.ufl.edu/) ([College of Pharmacy](https://pharmacy.ufl.edu/)) and PI of the [CVmedLab](https://cvmedlab.org/) at the [University of Florida](https://www.ufl.edu/). He has a secondary (courtesy) appointment in the [Division of Cardiovascular Medicine](https://cardiology.medicine.ufl.edu/) ([College of Medicine](https://med.ufl.edu)). He also serve as Co-Director for the [UF Center for Integrative Cardiovascular and Metabolic Disease](https://cicmd.center.ufl.edu/). His research methodology is fairly wide-ranging, encompassing clinical trial work and observational methods (e.g., with claims and electronic health record data), though the therapeutic focus is primarily in the field of hypertension and related cardiometabolic disease.
-:::
-
-::: g-col-2
-![](assets/shailina_keshwani.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Shailina Keshwani, PhD**]{style="color: #1E354B"} is a Research Assistant Professor in the Department of Pharmaceutical Outcomes and Policy. Her research is focused on the intersection of pain and cardiovascular disease and specifically use of analgesics in patients with cardiovascular disease. She is also very involved in a variety of broader cardiovascular research across the lab.
-:::
-
-::: g-col-12
-##### Current Grad Students {style="color: #7f7f7f"}
-:::
-
-::: g-col-2
-![](assets/asinamai_ndai.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Asinamai Ndai, MS**]{style="color: #1E354B"} is a PhD student in the Department of Pharmaceutical Outcomes and Policy. His research is focused on the intersection of hypertension and HIV.
-:::
-
-::: g-col-2
-![](assets/kayla_smith.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Kayla Smith, PharmD**]{style="color: #1E354B"} is a PhD student in the Department of Pharmaceutical Outcomes and Policy. She previously worked with me on several project characterizing antihypertensive use patterns during her Doctor of Pharmacy degree program.
-:::
-
-::: g-col-2
-![](assets/shu-niu.png){fig-align="center"}
-:::
-
-::: g-col-10
-[**Shu Niu, MS**]{style="color: #1E354B"} is a PhD student in the Department of Pharmaceutical Outcomes and Policy. She is interested in the intersection of oncology drugs and cardiovascular outcomes.
-:::
-
-::: g-col-2
-![](assets/tram_nguyen.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Ngoc Thuy Tram (Tram) Nguyen, MS**]{style="color: #1E354B"} is a PhD student in the Department of Pharmaceutical Outcomes and Policy.
-:::
-
-::: g-col-12
-##### Research Coordinator(s) {style="color: #7f7f7f"}
-:::
-
-::: g-col-2
-![](assets/veronica-profile.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Hipatia (Veronica) Donoso**]{style="color: #1E354B"} is the Assistant Director for the [UF Center for Integrative Cardiovascular and Metabolic Disease](https://cicmd.center.ufl.edu/). She most recently was Project Coordinator for the [Project ENFERMERÍA at UCF](https://access.ucf.edu/hispanic-serving-institution/enfermeria/), and prior to that, served as research coordinator for the [CICMD](https://cicmd.center.ufl.edu/). From time-to-time, she also helps us in a pinch as a research coordinator in the CVmedLab.
-:::
-
-::: g-col-2
-![](assets/david-smith.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**David Smith**]{style="color: #1E354B"} is a Research Coordinator in the Department of Pharmacotherapy & Translational Research. He serves as our primary coordinator on the [Mino-TRH trial](https://ufhealth.org/clinical-trials/mino-trh).
-:::
-
-::: g-col-12
-##### Former Lab Members {style="color: #7f7f7f"}
-:::
-
-::: g-col-2
-![](assets/earl_morris.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Earl Morris, PharmD, MPH, PhD**]{style="color: #1E354B"} earned his PhD in the CVmedLab (and Scott Vouri's lab) in the Department of Pharmaceutical Outcomes and Policy. His dissertation focused on xanthine oxidase inhibitor utilization and their comparative effects on cardiovascular and related outcomes, funded by an [American Heart Association](https://www.heart.org/) Predoctoral Fellowship award. Earl is now on Faculty in the POP Department.
-:::
-
-::: g-col-2
-![](assets/marta-profile-photo.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Marta Walsh, MS**]{style="color: #1E354B"} was our data analyst from from 2021 through early 2023. She now works as a business analyst for the Mayo Clinic in Rochester, MN.
-:::
-
-::: g-col-2
-![](assets/Mirian-Hay-Roe.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Mirian Hay-Roe, PhD**]{style="color: #1E354B"} is a former Research Coordinator for the [UF Center for Integrative Cardiovascular and Metabolic Disease](https://cicmd.center.ufl.edu/).
-:::
-
-::: g-col-2
-![](assets/christie_monahan.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Christie Monahan, PharmD**]{style="color: #1E354B"} was the 2021-2023 clinical postdoctoral fellow in the Departments of Pharmacotherapy and Translational Research and Community Health and Family Medicine. Her work was primarily centered on pharmacist-managed transitions of care as well as continuous glucose monitoring in patients with diabetes.
-:::
-
-::: g-col-2
-![](assets/raj_desai.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Raj Desai, PhD**]{style="color: #1E354B"} was my first PhD student in the Department of Pharmaceutical Outcomes and Policy. His work was primarily centered on use of secondary datasets (administrative claims, EHR) for studying cardiovascular outcomes and performing comparative effectiveness research in patients with complicated antihypertensive regimens. He is now an Associate - Health Economics and Outcomes Research at the Analysis Group in Boston, MA.
-:::
-
-::: g-col-2
-![](assets/chris-piszczatoski.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Chris Piszczatoski, PharmD**]{style="color: #1E354B"} was our 2019-2021 postdoctoral fellow in the Departments of Pharmacotherapy and Translational Research and Community Health and Family Medicine. He is now on staff in the UF Community Health and Family Medicine.
-:::
-
-::: g-col-2
-![](assets/G_Dawwas-CROP.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Ghadeer Dawwas, PhD**]{style="color: #1E354B"} was a postdoctoral fellow (2019-2020) in pharmacoepidemiology, with a focus on cardiometabolic outcomes of novel antidiabetic agents. She is now on faculty at Vanderbilt University.
-:::
-
-::: g-col-2
-![](assets/scott_garland.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Scott Garland, PharmD**]{style="color: #1E354B"} was our 2017-2019 postdoctoral fellow in the Departments of Pharmacotherapy and Translational Research and Community Health and Family Medicine. He is now on faculty of the FSU College of Medicine.
-:::
-
-::: g-col-2
-![](assets/andrew_hwang.jpg){fig-align="center"}
-:::
-
-::: g-col-10
-[**Andrew Hwang, PharmD**]{style="color: #1E354B"} was our 2015-2017 postdoctoral fellow in the Departments of Pharmacotherapy and Translational Research and Community Health and Family Medicine. He is now on faculty at the Massachusetts College of Pharmacy and Health Sciences.
-:::
-
-::: g-col-12
-## [Join the Group]{style="color: #1E354B"}
-
-See the [about page](about.qmd) for information on joining the group.
-:::
-::::::::::::::::::::::::::::::::::::::::
+```
