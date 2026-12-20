@@ -57,7 +57,8 @@ format:
 <div class="info">
 <small>PhD candidate</small><h3>Pareeta Kotecha</h3>
 <div class="degree">PharmD, MS</div>
-<p>Pareeta uses real-world data to study diabetes, obesity and medical devices. Serena Guo and Steven Smith jointly supervise her research.</p>
+<p>Pareeta studies how children and adolescents with obesity or type 2 diabetes use GLP-1 receptor agonists and how treatment affects their health. Serena Guo and Steven Smith jointly supervise her research.</p>
+<a href="https://pharmacy.ufl.edu/2026/04/08/pareeta-kotecha-wins-a-phrma-foundation-award/">PhRMA Foundation predoctoral fellowship ↗</a>
 </div></article>
 </div></section><section id="staff"><h2>Staff</h2>
 <div class="group">
