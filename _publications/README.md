@@ -1,6 +1,6 @@
 # Publication updates
 
-The initial list uses the 157 PubMed IDs linked from Steven Smith’s public [NCBI bibliography](https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/) in December 2026. It includes collaborative work. Non-indexed items are available via the external bibliography links.
+The December 2026 review covered 157 PubMed IDs from the [NCBI bibliography](https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/) and eight search additions. The 140 approved PMIDs in `baseline.txt` include collaborative work and remain eligible regardless of author matching. The 25 PMIDs in `excluded.txt` take precedence over both the baseline and future searches. Only explicit exclusions bypass the missing-record check. Each file contains one PMID per line.
 
 Every Monday at 05:37 UTC, the main-branch workflow searches PubMed for additional papers. It checks ORCID or the author’s own name and University of Florida affiliation. Results depend on indexing and author metadata. A project paper without Smith on the author list may appear only on its project page. Those pages retain their curated selections.
 

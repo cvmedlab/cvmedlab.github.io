@@ -70,12 +70,12 @@ def parse(record, baseline):
     return row
 
 
-def build():
+def build(excluded):
     baseline = set(BASE.read_text().split())
     results = json.loads(request("esearch", term=QUERY, retmode="json", retmax=2000))["esearchresult"]
     if len(results["idlist"]) != int(results["count"]) or len(results["idlist"]) < 100:
         raise ValueError("Incomplete PubMed search")
-    ids = sorted(baseline | set(results["idlist"]), key=int, reverse=True)
+    ids = sorted((baseline | set(results["idlist"])) - excluded, key=int, reverse=True)
     rows = []
     for start in range(0, len(ids), 40):
         batch = ids[start:start + 40]
@@ -96,8 +96,10 @@ def build():
 if __name__ == "__main__":
     target = Path(sys.argv[1])
     previous = json.loads(target.read_text()) if target.exists() else {"papers": []}
-    rows = build()
-    if not {r["id"] for r in previous["papers"]} <= {r["id"] for r in rows}:
+    excluded = set(BASE.with_name("excluded.txt").read_text().split())
+    rows = build(excluded)
+    expected = {r["id"] for r in previous["papers"]} - excluded
+    if not expected <= {r["id"] for r in rows}:
         raise ValueError("Records disappeared. Review before replacing the last complete list.")
     if rows != previous["papers"]:
         target.write_text(json.dumps(dict(updated=str(date.today()), papers=rows),

@@ -1174,20 +1174,6 @@
    "doi": "10.1161/CIRCULATIONAHA.121.058068"
   },
   {
-   "id": "35113664",
-   "title": "Gut Microbiome and Neuroinflammation in Hypertension.",
-   "authors": [
-    "Richards EM",
-    "Li J",
-    "Stevens BR",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Circ Res",
-   "year": 2022,
-   "doi": "10.1161/CIRCRESAHA.121.319816"
-  },
-  {
    "id": "35106529",
    "title": "Evaluation of a Beta-Blocker-Edema-Loop Diuretic Prescribing Cascade: A Prescription Sequence Symmetry Analysis.",
    "authors": [
@@ -1372,32 +1358,6 @@
    "doi": "10.1371/journal.pone.0248080"
   },
   {
-   "id": "33439735",
-   "title": "Butyrate Regulates COVID-19-Relevant Genes in Gut Epithelial Organoids From Normotensive Rats.",
-   "authors": [
-    "Li J",
-    "Richards EM",
-    "Handberg EM",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Hypertension",
-   "year": 2021,
-   "doi": "10.1161/HYPERTENSIONAHA.120.16647"
-  },
-  {
-   "id": "33394733",
-   "title": "Gut-brain-bone marrow axis in hypertension.",
-   "authors": [
-    "Li J",
-    "Raizada MK",
-    "Richards EM"
-   ],
-   "journal": "Curr Opin Nephrol Hypertens",
-   "year": 2021,
-   "doi": "10.1097/MNH.0000000000000678"
-  },
-  {
    "id": "33231878",
    "title": "U.S. trends in prescription nonsteroidal anti-inflammatory drug use among patients with cardiovascular disease, 1988-2016.",
    "authors": [
@@ -1507,24 +1467,6 @@
    "doi": "10.1093/ajh/hpaa120"
   },
   {
-   "id": "32783758",
-   "title": "ACE2 (Angiotensin-Converting Enzyme 2) in Cardiopulmonary Diseases: Ramifications for the Control of SARS-CoV-2.",
-   "authors": [
-    "Sharma RK",
-    "Stevens BR",
-    "Obukhov AG",
-    "Grant MB",
-    "Oudit GY",
-    "Li Q",
-    "Richards EM",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Hypertension",
-   "year": 2020,
-   "doi": "10.1161/HYPERTENSIONAHA.120.15595"
-  },
-  {
    "id": "32768247",
    "title": "Comparative Effectiveness and Safety of Direct-acting Oral Anticoagulants and Warfarin in Patients with Venous Thromboembolism and Active Cancer: An Observational Analysis.",
    "authors": [
@@ -1539,30 +1481,6 @@
    "doi": "10.1016/j.clinthera.2020.06.022"
   },
   {
-   "id": "32418496",
-   "title": "Gut Pathology and Its Rescue by ACE2 (Angiotensin-Converting Enzyme 2) in Hypoxia-Induced Pulmonary Hypertension.",
-   "authors": [
-    "Sharma RK",
-    "Oliveira AC",
-    "Yang T",
-    "Karas MM",
-    "Li J",
-    "Lobaton GO",
-    "Aquino VP",
-    "Robles-Vera I",
-    "de Kloet AD",
-    "Krause EG",
-    "Bryant AJ",
-    "Verma A",
-    "Li Q",
-    "Richards EM",
-    "Raizada MK"
-   ],
-   "journal": "Hypertension",
-   "year": 2020,
-   "doi": "10.1161/HYPERTENSIONAHA.120.14931"
-  },
-  {
    "id": "32349997",
    "title": "SGLT2 inhibitors and kidney outcomes in the real world.",
    "authors": [
@@ -1571,20 +1489,6 @@
    "journal": "BMJ",
    "year": 2020,
    "doi": "10.1136/bmj.m1584"
-  },
-  {
-   "id": "32200676",
-   "title": "Maternal Treatment With Captopril Persistently Alters Gut-Brain Communication and Attenuates Hypertension of Male Offspring.",
-   "authors": [
-    "Li HB",
-    "Yang T",
-    "Richards EM",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Hypertension",
-   "year": 2020,
-   "doi": "10.1161/HYPERTENSIONAHA.120.14736"
   },
   {
    "id": "32130152",
@@ -1756,38 +1660,6 @@
    "doi": "10.1177/1060028019835166"
   },
   {
-   "id": "30755073",
-   "title": "Sustained Captopril-Induced Reduction in Blood Pressure Is Associated With Alterations in Gut-Brain Axis in the Spontaneously Hypertensive Rat.",
-   "authors": [
-    "Yang T",
-    "Aquino V",
-    "Lobaton GO",
-    "Li H",
-    "Colon-Perez L",
-    "Goel R",
-    "Qi Y",
-    "Zubcevic J",
-    "Febo M",
-    "Richards EM",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "J Am Heart Assoc",
-   "year": 2019,
-   "doi": "10.1161/JAHA.118.010721"
-  },
-  {
-   "id": "30684452",
-   "title": "Heart Failure With Preserved Ejection Fraction: Is Ischemia Due to Coronary Microvascular Dysfunction a Mechanistic Factor?",
-   "authors": [
-    "Elgendy IY",
-    "Pepine CJ"
-   ],
-   "journal": "Am J Med",
-   "year": 2019,
-   "doi": "10.1016/j.amjmed.2018.12.038"
-  },
-  {
    "id": "30633371",
    "title": "ARB Superiority Over ACE Inhibitors in Coronary Heart Disease: An Alternative Viewpoint.",
    "authors": [
@@ -1798,25 +1670,6 @@
    "journal": "Pharmacotherapy",
    "year": 2019,
    "doi": "10.1002/phar.2216"
-  },
-  {
-   "id": "30612527",
-   "title": "Microglial Cells Impact Gut Microbiota and Gut Pathology in Angiotensin II-Induced Hypertension.",
-   "authors": [
-    "Sharma RK",
-    "Yang T",
-    "Oliveira AC",
-    "Lobaton GO",
-    "Aquino V",
-    "Kim S",
-    "Richards EM",
-    "Pepine CJ",
-    "Sumners C",
-    "Raizada MK"
-   ],
-   "journal": "Circ Res",
-   "year": 2019,
-   "doi": "10.1161/CIRCRESAHA.118.313882"
   },
   {
    "id": "30240679",
@@ -1897,22 +1750,6 @@
    "doi": "10.1093/ajh/hpy118"
   },
   {
-   "id": "30049487",
-   "title": "Gut microbiota and serum metabolite differences in African Americans and White Americans with high blood pressure.",
-   "authors": [
-    "Walejko JM",
-    "Kim S",
-    "Goel R",
-    "Handberg EM",
-    "Richards EM",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Int J Cardiol",
-   "year": 2018,
-   "doi": "10.1016/j.ijcard.2018.04.074"
-  },
-  {
    "id": "30016946",
    "title": "Risk of heart failure hospitalization among users of dipeptidyl peptidase-4 inhibitors compared to glucagon-like peptide-1 receptor agonists.",
    "authors": [
@@ -1939,19 +1776,6 @@
    "doi": "10.1177/1060028018779774"
   },
   {
-   "id": "29760448",
-   "title": "The gut microbiota and the brain-gut-kidney axis in hypertension and chronic kidney disease.",
-   "authors": [
-    "Yang T",
-    "Richards EM",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Nat Rev Nephrol",
-   "year": 2018,
-   "doi": "10.1038/s41581-018-0018-2"
-  },
-  {
    "id": "29532983",
    "title": "Intensive blood pressure lowering reduces adverse cardiovascular outcomes among patients with high-normal glucose: An analysis from the Systolic Blood Pressure Intervention Trial database.",
    "authors": [
@@ -1964,26 +1788,6 @@
    "journal": "J Clin Hypertens (Greenwich)",
    "year": 2018,
    "doi": "10.1111/jch.13247"
-  },
-  {
-   "id": "29507058",
-   "title": "Imbalance of gut microbiome and intestinal epithelial barrier dysfunction in patients with high blood pressure.",
-   "authors": [
-    "Kim S",
-    "Goel R",
-    "Kumar A",
-    "Qi Y",
-    "Lobaton G",
-    "Hosaka K",
-    "Mohammed M",
-    "Handberg EM",
-    "Richards EM",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Clin Sci (Lond)",
-   "year": 2018,
-   "doi": "10.1042/CS20180087"
   },
   {
    "id": "29494332",
@@ -2005,26 +1809,6 @@
    "doi": "10.5888/pcd15.170332"
   },
   {
-   "id": "29360543",
-   "title": "Coupling corticotropin-releasing-hormone and angiotensin converting enzyme 2 dampens stress responsiveness in male mice.",
-   "authors": [
-    "Wang LA",
-    "de Kloet AD",
-    "Smeltzer MD",
-    "Cahill KM",
-    "Hiller H",
-    "Bruce EB",
-    "Pioquinto DJ",
-    "Ludin JA",
-    "Katovich MJ",
-    "Raizada MK",
-    "Krause EG"
-   ],
-   "journal": "Neuropharmacology",
-   "year": 2018,
-   "doi": "10.1016/j.neuropharm.2018.01.025"
-  },
-  {
    "id": "29338293",
    "title": "Betrixaban: A New Oral Factor Xa Inhibitor for Extended Venous Thromboembolism Prophylaxis in High-Risk Hospitalized Patients.",
    "authors": [
@@ -2036,23 +1820,6 @@
    "journal": "Ann Pharmacother",
    "year": 2018,
    "doi": "10.1177/1060028018754383"
-  },
-  {
-   "id": "29022233",
-   "title": "Unanticipated Cardiotoxicity Associated with Targeted Anticancer Therapy in Patients with Hematologic Malignancies Patients: Natural History and Risk Factors.",
-   "authors": [
-    "Shah C",
-    "Gong Y",
-    "Szady A",
-    "Sun Q",
-    "Pepine CJ",
-    "Langaee T",
-    "Lucas AR",
-    "Moreb JS"
-   ],
-   "journal": "Cardiovasc Toxicol",
-   "year": 2018,
-   "doi": "10.1007/s12012-017-9429-8"
   },
   {
    "id": "28938338",
@@ -2072,87 +1839,6 @@
    "doi": "10.1097/HJH.0000000000001559"
   },
   {
-   "id": "28814485",
-   "title": "Increased human intestinal barrier permeability plasma biomarkers zonulin and FABP2 correlated with plasma LPS and altered gut microbiome in anxiety or depression.",
-   "authors": [
-    "Stevens BR",
-    "Goel R",
-    "Seungbum K",
-    "Richards EM",
-    "Holbert RC",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Gut",
-   "year": 2018,
-   "doi": "10.1136/gutjnl-2017-314759"
-  },
-  {
-   "id": "28912720",
-   "title": "A Single Angiotensin II Hypertensive Stimulus Is Associated with Prolonged Neuronal and Immune System Activation in Wistar-Kyoto Rats.",
-   "authors": [
-    "Zubcevic J",
-    "Santisteban MM",
-    "Perez PD",
-    "Arocha R",
-    "Hiller H",
-    "Malphurs WL",
-    "Colon-Perez LM",
-    "Sharma RK",
-    "de Kloet A",
-    "Krause EG",
-    "Febo M",
-    "Raizada MK"
-   ],
-   "journal": "Front Physiol",
-   "year": 2017,
-   "doi": "10.3389/fphys.2017.00592"
-  },
-  {
-   "id": "28760940",
-   "title": "Report of the National Heart, Lung, and Blood Institute Working Group on the Role of Microbiota in Blood Pressure Regulation: Current Status and Future Directions.",
-   "authors": [
-    "Raizada MK",
-    "Joe B",
-    "Bryan NS",
-    "Chang EB",
-    "Dewhirst FE",
-    "Borisy GG",
-    "Galis ZS",
-    "Henderson W",
-    "Jose PA",
-    "Ketchum CJ",
-    "Lampe JW",
-    "Pepine CJ",
-    "Pluznick JL",
-    "Raj D",
-    "Seals DR",
-    "Gioscia-Ryan RA",
-    "Tang WHW",
-    "Oh YS"
-   ],
-   "journal": "Hypertension",
-   "year": 2017,
-   "doi": "10.1161/HYPERTENSIONAHA.117.09699"
-  },
-  {
-   "id": "28676292",
-   "title": "Intestinal Permeability Biomarker Zonulin is Elevated in Healthy Aging.",
-   "authors": [
-    "Qi Y",
-    "Goel R",
-    "Kim S",
-    "Richards EM",
-    "Carter CS",
-    "Pepine CJ",
-    "Raizada MK",
-    "Buford TW"
-   ],
-   "journal": "J Am Med Dir Assoc",
-   "year": 2017,
-   "doi": "10.1016/j.jamda.2017.05.018"
-  },
-  {
    "id": "28597403",
    "title": "Resistant Hypertension: Mechanisms and Treatment.",
    "authors": [
@@ -2164,58 +1850,6 @@
    "journal": "Curr Hypertens Rep",
    "year": 2017,
    "doi": "10.1007/s11906-017-0754-x"
-  },
-  {
-   "id": "28546357",
-   "title": "Gut Microbiota: Potential for a Unifying Hypothesis for Prevention and Treatment of Hypertension.",
-   "authors": [
-    "Qi Y",
-    "Kim S",
-    "Richards EM",
-    "Raizada MK",
-    "Pepine CJ"
-   ],
-   "journal": "Circ Res",
-   "year": 2017,
-   "doi": "10.1161/CIRCRESAHA.117.310734"
-  },
-  {
-   "id": "28446880",
-   "title": "Shifts in the Gut Microbiota Composition Due to Depleted Bone Marrow Beta Adrenergic Signaling Are Associated with Suppressed Inflammatory Transcriptional Networks in the Mouse Colon.",
-   "authors": [
-    "Yang T",
-    "Ahmari N",
-    "Schmidt JT",
-    "Redler T",
-    "Arocha R",
-    "Pacholec K",
-    "Magee KL",
-    "Malphurs W",
-    "Owen JL",
-    "Krane GA",
-    "Li E",
-    "Wang GP",
-    "Vickroy TW",
-    "Raizada MK",
-    "Martyniuk CJ",
-    "Zubcevic J"
-   ],
-   "journal": "Front Physiol",
-   "year": 2017,
-   "doi": "10.3389/fphys.2017.00220"
-  },
-  {
-   "id": "28444579",
-   "title": "The Gut, Its Microbiome, and Hypertension.",
-   "authors": [
-    "Richards EM",
-    "Pepine CJ",
-    "Raizada MK",
-    "Kim S"
-   ],
-   "journal": "Curr Hypertens Rep",
-   "year": 2017,
-   "doi": "10.1007/s11906-017-0734-1"
   },
   {
    "id": "28439946",
@@ -2233,30 +1867,6 @@
    "doi": "10.1111/jch.13011"
   },
   {
-   "id": "27799253",
-   "title": "Hypertension-Linked Pathophysiological Alterations in the Gut.",
-   "authors": [
-    "Santisteban MM",
-    "Qi Y",
-    "Zubcevic J",
-    "Kim S",
-    "Yang T",
-    "Shenoy V",
-    "Cole-Jeffrey CT",
-    "Lobaton GO",
-    "Stewart DC",
-    "Rubiano A",
-    "Simmons CS",
-    "Garcia-Pereira F",
-    "Johnson RD",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Circ Res",
-   "year": 2017,
-   "doi": "10.1161/CIRCRESAHA.116.309006"
-  },
-  {
    "id": "27777360",
    "title": "Trends in Antihypertensive Medication Use Among US Patients With Resistant Hypertension, 2008 to 2014.",
    "authors": [
@@ -2267,23 +1877,6 @@
    "journal": "Hypertension",
    "year": 2016,
    "doi": "10.1161/HYPERTENSIONAHA.116.08128"
-  },
-  {
-   "id": "27567964",
-   "title": "Hypertension-linked mechanical changes of rat gut.",
-   "authors": [
-    "Stewart DC",
-    "Rubiano A",
-    "Santisteban MM",
-    "Shenoy V",
-    "Qi Y",
-    "Pepine CJ",
-    "Raizada MK",
-    "Simmons CS"
-   ],
-   "journal": "Acta Biomater",
-   "year": 2016,
-   "doi": "10.1016/j.actbio.2016.08.045"
   },
   {
    "id": "27251646",
@@ -2323,19 +1916,6 @@
    "doi": "10.1089/jwh.2015.5609"
   },
   {
-   "id": "27081113",
-   "title": "Brain-Gut-Bone Marrow Axis: Implications for Hypertension and Related Therapeutics.",
-   "authors": [
-    "Santisteban MM",
-    "Kim S",
-    "Pepine CJ",
-    "Raizada MK"
-   ],
-   "journal": "Circ Res",
-   "year": 2016,
-   "doi": "10.1161/CIRCRESAHA.116.307709"
-  },
-  {
    "id": "26852290",
    "title": "Physician-pharmacist collaboration versus usual care for treatment-resistant hypertension.",
    "authors": [
@@ -2351,22 +1931,6 @@
    "journal": "J Am Soc Hypertens",
    "year": 2016,
    "doi": "10.1016/j.jash.2016.01.010"
-  },
-  {
-   "id": "26781279",
-   "title": "Angiotensin II Regulation of Proliferation, Differentiation, and Engraftment of Hematopoietic Stem Cells.",
-   "authors": [
-    "Kim S",
-    "Zingler M",
-    "Harrison JK",
-    "Scott EW",
-    "Cogle CR",
-    "Luo D",
-    "Raizada MK"
-   ],
-   "journal": "Hypertension",
-   "year": 2016,
-   "doi": "10.1161/HYPERTENSIONAHA.115.06474"
   },
   {
    "id": "26435037",
