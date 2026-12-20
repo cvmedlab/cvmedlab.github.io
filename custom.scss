@@ -63,3 +63,19 @@ $navbar-hl: #16469d;
   'GRAD' 0,
   'opsz' 48
 }
+
+
+// Research project pages
+.lab-project .project-facts {
+  margin: 1.4rem 0 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--lab-paper);
+  border-left: 3px solid var(--lab-accent);
+  font-size: .95rem;
+  overflow-wrap: anywhere;
+}
+.lab-project .project-facts p { margin: 0; }
+.lab-project .project-facts p + p { margin-top: .45rem; }
+.lab-project .project-facts strong { color: var(--lab-blue); }
+.lab-project .project-return { border-top: 1px solid var(--lab-rule); margin-top: 2rem; padding-top: 1rem; }
+.navbar .dropdown-item[href*="all_of_us"] { white-space: normal; max-width: min(19rem, 80vw); }

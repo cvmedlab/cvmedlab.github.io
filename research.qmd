@@ -16,7 +16,7 @@ We study these questions through clinical trials and analyses of electronic heal
 ::: {.g-col-12 .g-col-md-6}
 ### [BP Track](projects/bp_track/index.qmd)
 
-How are blood pressure control and hypertension treatment changing across US health systems? BP Track provides common definitions so researchers can compare trends across sites and over time.
+We track hypertension care and outcomes across US health systems, from home monitoring and treatment changes to follow-up visits and blood pressure control.
 :::
 
 ::: {.g-col-12 .g-col-md-6}
@@ -40,15 +40,15 @@ Could changes in gut microbes help explain how minocycline affects blood pressur
 
 ## Collaborations and other studies
 
-### [Hypertension in All of Us](projects/all_of_us/index.qmd)
+### [Apparent Treatment-Resistant Hypertension in All of Us](projects/all_of_us/index.qmd)
 
-We work with Caitrin McDonough’s team to identify people with apparent treatment-resistant hypertension in electronic health records and study who may develop hypertension.
+Which people with hypertension are most likely to develop apparent treatment resistance or experience a cardiovascular event? We study early warning signs with Caitrin McDonough’s team.
 
 ### [Personalized Hypertension Care](projects/personal_htn_care/index.qmd)
 
 Can a patient’s clinical history help predict which blood pressure medication will work best for them?
 
-### [WARRIOR trial](https://warrior.medicine.ufl.edu/)
+### [WARRIOR Trial](projects/warrior/index.qmd)
 
 The WARRIOR trial studied intensive medical therapy for women with suspected ischemia and no obstructive coronary artery disease. Steven Smith served as the trial’s pharmacy lead.
 

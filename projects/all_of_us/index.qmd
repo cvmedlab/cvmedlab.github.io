@@ -1,23 +1,35 @@
 ---
-title: Hypertension in All of Us
-subtitle: Predicting hypertension and identifying apparent treatment resistance
+title: "Apparent Treatment-Resistant Hypertension in All of Us"
+subtitle: "Can we identify people at risk for treatment resistance and cardiovascular events earlier?"
 toc: false
+editor: source
 ---
 
-Which patients are likely to develop hypertension? Among those already taking medication, whose blood pressure appears difficult to control?
+::: {.lab-project}
+::: {.project-facts}
+**Principal investigator** · Caitrin McDonough
 
-We work with Caitrin McDonough’s team to develop and validate ways to answer these questions using electronic health records from the [All of Us Research Program](https://allofus.nih.gov/).
+**Co-investigator** · Steven Smith
 
-## Why “apparent” resistance?
+**Funding** · National Heart, Lung, and Blood Institute · R03 HL172123
+:::
 
-Blood pressure readings and medication records can suggest that treatment is falling short. A prescription alone cannot tell us whether a patient took the medication as prescribed. The word *apparent* reflects that uncertainty.
+## Overview
 
-## Related publication
+Some people need four or more medications to control their blood pressure. Others still have high blood pressure while taking three or more. We call this pattern *apparent treatment-resistant hypertension* (aTRH) when we cannot rule out other explanations, such as missed doses or blood pressure that rises in the clinic but is lower at home.
+
+People with aTRH face a higher risk of cardiovascular events than those with controlled hypertension. We use existing data in the [All of Us Researcher Workbench](https://www.researchallofus.org/) to look for early signs of both aTRH and events such as heart attack, stroke and heart failure among people who already have hypertension.
+
+## Research aims
+
+1. **Describe where risk differs.** We apply validated algorithms to electronic health records collected over time to estimate how often aTRH and cardiovascular events occur. We compare results across health care institutions, urban and rural communities, and geographic regions.
+2. **Identify early warning signs.** We combine clinical history and laboratory results with genomic data, participant surveys and wearable device measurements. We use multivariable regression and machine learning to examine which factors predict each outcome and whether those predictors differ across the same settings.
+
+## Publications
 
 Alshahawey M, Jafari E, Smith SM, McDonough CW. [Characterizing apparent treatment resistant hypertension in the United States: insights from the All of Us Research Program](https://pubmed.ncbi.nlm.nih.gov/39181122/). *Journal of the American Medical Informatics Association*. 2024.
 
-## Project team and funding
-
-Caitrin McDonough leads the project, with Steven Smith as co-investigator. The National Heart, Lung, and Blood Institute supported the work through award R03 HL172123.
-
-[Explore all research](../../research.qmd)
+::: {.project-return}
+[← Explore all research](../../research.qmd)
+:::
+:::

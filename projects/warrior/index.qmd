@@ -1,0 +1,43 @@
+---
+title: "WARRIOR Trial"
+subtitle: "Women’s Ischemia Trial to Reduce Events in Nonobstructive Coronary Artery Disease"
+toc: false
+editor: source
+---
+
+::: {.lab-project}
+::: {.project-facts}
+**Study design** · Randomized trial · 2,476 women at 71 US sites
+
+**Pharmacy lead** · Steven Smith
+
+**Support** · US Department of Defense · W81XWH-17-2-0030
+
+**Trial registration** · [NCT03417388](https://clinicaltrials.gov/study/NCT03417388)
+:::
+
+## Overview
+
+Women can experience angina or signs of reduced blood flow to the heart even when testing shows no major blockage in the coronary arteries. WARRIOR asked whether intensive medical therapy could reduce cardiovascular events in these women compared with usual care.
+
+## What the trial compared
+
+Investigators randomly assigned participants to usual care or a strategy combining a high-intensity statin, an ACE inhibitor or angiotensin receptor blocker, and low-dose aspirin. Participants and clinicians knew the assigned treatment. Reviewers who evaluated outcomes did not.
+
+The primary outcome was the time to the first of several events, including death from any cause, heart attack, stroke or transient ischemic attack, or hospitalization for angina or heart failure.
+
+## What the trial found
+
+The investigators recorded 421 first events, 221 in the intensive therapy group and 200 in usual care. Hospitalizations for angina accounted for the largest share. The difference between groups was **not statistically significant** (hazard ratio 1.13, 95% confidence interval 0.94–1.37, *p* = 0.20).
+
+The trial enrolled fewer participants and observed fewer events than planned. Some women assigned to intensive therapy did not take the full regimen, while some receiving usual care took the same medications. These factors limited the trial’s ability to detect a benefit. The results do not establish that the strategies are equivalent.
+
+## Publications
+
+1. Pepine CJ, Handberg E, Cooper-DeHoff R, et al. [WARRIOR randomized trial results](https://doi.org/10.1136/openhrt-2026-004115). *Open Heart*. 2026, 13, e004115.
+2. Handberg EM, Bairey Merz CN, Cooper-DeHoff RM, et al. [Rationale and design of the WARRIOR trial](https://doi.org/10.1016/j.ahj.2021.03.011). *American Heart Journal*. 2021, 237, 90–103.
+
+::: {.project-return}
+[← Explore all research](../../research.qmd)
+:::
+:::

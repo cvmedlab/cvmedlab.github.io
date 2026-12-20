@@ -1,21 +1,38 @@
 ---
-title: BP Track
-subtitle: Tracking hypertension treatment and blood pressure control across US health systems
+title: "BP Track"
+subtitle: "Surveillance of hypertension care and blood pressure outcomes across US health systems"
 toc: false
+editor: source
 ---
 
-BP Track gives researchers a common way to measure blood pressure care using electronic health records. Visit the project site for the full metric definitions, code lists and calculation methods.
+::: {.lab-project}
+::: {.project-facts}
+**Data source** · Electronic health records
+
+**Scope** · 43 metrics spanning patients, visits and blood pressure measurements
+:::
+
+## Overview
+
+When a patient has a high blood pressure reading, what happens next? BP Track follows patterns of care across health systems over time. We study how often clinicians repeat measurements, adjust medications and see patients again, and how blood pressure changes afterward.
 
 [Visit bptrack.org →](https://bptrack.org/){.btn .btn-primary .btn-lg}
 
-## What counts as blood pressure control?
+## What we track
 
-Imagine two clinics with the same blood pressure readings. One reports control only among patients with a recent measurement. The other includes everyone with hypertension, even those without a recent reading. Their reported control rates can differ because they count different groups of patients.
+- **Patients and blood pressure outcomes.** We describe the population receiving care, including conditions such as diabetes and heart failure. We track blood pressure distributions and the proportion of patients below 140/90 and 130/80 mm Hg.
+- **Medication use and response.** We monitor prescriptions for blood pressure medications, use of fixed-dose combinations, treatment intensification and changes in systolic blood pressure after intensification.
+- **Follow-up care.** We measure how often patients have a repeat reading during a visit and how often they return within four weeks after an uncontrolled reading.
+- **Telehealth.** We track which visits take place remotely, whether a blood pressure reading is available and how often clinicians intensify treatment during those visits.
+- **Home monitoring.** We distinguish readings that patients report from readings that devices transmit directly. We also look for home readings in the 28 days after a visit with uncontrolled blood pressure.
 
-BP Track makes those choices explicit. For each measure, researchers can check who qualifies, which observations count and how the result is calculated.
+## Comparing care across health systems
 
-## How we use the measures
+Two clinics can have similar control rates but very different follow-up practices. Looking at several measures together helps us see where care differs, how those differences change over time and which patient groups experience them.
 
-At CVmedLab, we study how treatment and control change over time and where differences emerge between patient groups. Our [BP Telehealth study](../bp_telehealth/index.qmd) asks how changes in the way clinics deliver care affect blood pressure control.
+The [BP Track metric catalog](https://bptrack.org/) documents who counts in each measure and how to calculate it. Our [BP Telehealth study](../bp_telehealth/index.qmd) uses these measures to investigate changes in care delivery and blood pressure control.
 
-[Explore all research](../../research.qmd)
+::: {.project-return}
+[← Explore all research](../../research.qmd)
+:::
+:::

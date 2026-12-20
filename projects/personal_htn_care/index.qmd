@@ -1,33 +1,30 @@
 ---
-format: 
-  html:
-    include-in-header: 
-      - ../../include/icons.html
+title: "Personalized Hypertension Care"
+subtitle: "Can a patient’s clinical history help predict which blood pressure medication will work best?"
+toc: false
+editor: source
 ---
 
-## [Personalized Hypertension Care]{style="color: #1E354B"}
+::: {.lab-project}
+::: {.project-facts}
+**Principal investigator** · Steven Smith
 
-#### Funder
+**Funding** · [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/) · K01 HL138172
 
-[National Heart, Lung and Blood Institute](https://nhlbi.nih.gov/)
+**Grant period** · July 2018 – June 2023
+:::
 
-#### Award
+## Overview
 
-K01 HL138172
+Patients can respond differently to the same blood pressure medication. We use electronic health records from the OneFlorida Data Trust to study how clinicians choose an initial treatment and how patients respond to it.
 
-#### PI(s)
+## Research aims
 
-Steven Smith
+1. Describe which blood pressure medications clinicians prescribe and which patient characteristics influence their choices.
+2. Identify factors that change the relative effectiveness and safety of two commonly used drug classes, ACE inhibitors and thiazide diuretics.
+3. Develop models to predict an individual patient’s blood pressure response to each class.
 
-#### Funding Period
-
-July 2018 - June 2023
-
-#### Overview
-
-The current hypertension (HTN) treatment paradigm of trial-and-error drug selection has remained essentially unchanged for nearly half a century. Personalizing care has been challenging because patients and clinicians too often lack adequate evidence to inform individual care decisions. But, broad electronic health record (EHR) adoption has created opportunities for using routinely-collected clinical data to inform evidence. Applying principles of causal inference, such data can be used to identify clinical factors that influence observed variation in treatment response and, in turn, incorporate these factors into statistical models for predicting future treatment response for individuals. The overall objective with this project is to better understand real world use of antihypertensive drugs and factors that influence response to such drugs, with the goal of creating prediction models for use in clinical decision support tools to make personalized HTN management recommendations. The specific research aims include characterizing real world antihypertensive drug prescribing patterns and their determinants (**Aim 1**), identifying treatment effect modifiers for both effectiveness and safety of two common antihypertensive classes, angiotensin-converting enzyme inhibitors (ACE-Is) and thiazide diuretics (**Aim 2**) and, developing models for predicting response to ACE-Is and thiazide diuretics to maximize antihypertensive efficacy (**Aim 3**). This work will leverage observational research methodologies with the OneFlorida Data Trust, a statewide repository of longitudinal EHR data on \>8 million Floridians.
-
-#### Associated Manuscripts
+## Publications
 
 1.  Smith KM, et al. Initial antihypertensive prescribing in relation to blood pressure among Florida Medicaid and Medicare recipients in the OneFlorida+ Research Consortium. Hypertension 2024;81(2):e7-e9. doi: [10.1161/HYPERTENSIONAHA.123.21901](https://doi.org/10.1161/hypertensionaha.123.21901). PubMed PMID: [38232142](https://pubmed.ncbi.nlm.nih.gov/38232142/).
 
@@ -40,3 +37,8 @@ The current hypertension (HTN) treatment paradigm of trial-and-error drug select
 5.  Derington CG, et al. Angiotensin II receptor blocker or angiotensin-converting enzyme inhibitor use and COVID-19-related outcomes among US Veterans. PLoS One 2021;16(4):e0248080. doi: [10.1371/journal.pone.0248080](https://doi.org/10.1371/journal.pone.0248080). PubMed PMID: [33891615](https://pubmed.ncbi.nlm.nih.gov/33891615/).
 
 6.  McDonough CW, et al. Optimizing Antihypertensive Medication Classification in Electronic Health Record-Based Data: Classification System Development and Methodological Comparison. JMIR Med Inform 2020;8(2):e14777. doi: [10.2196/14777](https://doi.org/10.2196/14777). PubMed PMID: [32130152](https://pubmed.ncbi.nlm.nih.gov/32130152/).
+
+::: {.project-return}
+[← Explore all research](../../research.qmd)
+:::
+:::
