@@ -54,4 +54,6 @@ The WARRIOR trial studied intensive medical therapy for women with suspected isc
 
 ## Publications
 
+[Search publications by title, author or journal](publications.qmd)
+
 [Browse the lab’s bibliography on PubMed](https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/) · [Google Scholar](https://scholar.google.com/citations?user=3MKlN-EAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0201-839X)

@@ -1,0 +1,31 @@
+---
+pagetitle: Publications
+description: "Search research publications by Steven Smith and colleagues by author, title, journal or year."
+page-layout: full
+toc: false
+editor: source
+format:
+  html:
+    css: publications.css
+---
+
+```{=html}
+<div class="lab-pubs">
+<div class="pub-top">
+<div><small>CVmedLab · Research</small><h1>Publications</h1>
+<p>Search PubMed records from Steven Smith’s NCBI bibliography and recent author matches.</p></div>
+<aside><a href="https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/">NCBI bibliography ↗</a>
+<a href="https://scholar.google.com/citations?user=3MKlN-EAAAAJ&amp;hl=en">Google Scholar ↗</a>
+<a href="https://orcid.org/0000-0002-0201-839X">ORCID ↗</a></aside>
+</div>
+<div class="pub-tools" hidden>
+<label>Search publications<input type="search" id="paper-search" placeholder="Title, author, journal, PMID or DOI"></label>
+<label>Publication year<select id="paper-year"><option value="">All years</option></select></label>
+<button type="button" id="paper-reset">Clear filters</button>
+</div>
+<div class="pub-meta"><strong role="status" id="paper-count"></strong><span id="paper-date"></span></div>
+<div id="paper-list"><p><a href="https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/">Browse publications on NCBI ↗</a></p></div>
+<button type="button" hidden id="paper-more">Show more publications</button>
+</div>
+<script defer src="assets/cvmedlab/publications.js"></script>
+```

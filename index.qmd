@@ -47,10 +47,10 @@ format:
 
 
 <section class="feature" id="papers"><div class="wrap">
-<div><small>Selected publications</small><h2>Measuring progress in blood pressure care</h2>
-<p>What counts as a controlled reading? And what happens when clinicians scale back treatment?</p>
-<a class="link" href="https://www.ncbi.nlm.nih.gov/myncbi/steven.smith.4/bibliography/public/">Browse the bibliography</a></div>
-<div>
+<div><small>Publications</small><h2>Recent papers</h2>
+<p>Explore our research on cardiovascular medications, blood pressure and patient outcomes.</p>
+<a class="link" href="publications.html">Browse publications</a></div>
+<div id="recent-papers">
 <article>
 <small>Research · November 2026</small><h3><a href="https://pubmed.ncbi.nlm.nih.gov/42762428/">The impact of antihypertensive de-escalation in SPRINT ↗</a></h3>
 </article>
@@ -76,4 +76,5 @@ format:
 
 <section class="join" id="join"><div class="wrap lab-row"><div><small>Join the lab</small><h2>Bring your research question.</h2><p>Interested in cardiovascular medicine, epidemiology or computing? Learn about working with our team at the University of Florida.</p></div><a class="button" href="about.html">Training opportunities</a></div></section>
 </div>
+<script defer src="assets/cvmedlab/publications.js"></script>
 ```

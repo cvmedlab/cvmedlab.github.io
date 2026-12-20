@@ -1,0 +1,40 @@
+name: Refresh PubMed publications
+on:
+  schedule:
+    - cron: '37 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: cvmedlab-publications
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve and validate publications
+        run: |
+          set -euo pipefail
+          git ls-remote --heads origin refs/heads/publication-data > "$RUNNER_TEMP/remote"
+          if test -s "$RUNNER_TEMP/remote"; then
+            git fetch --depth=1 origin refs/heads/publication-data
+            git show FETCH_HEAD:publications.json > publications.json
+          else
+            cp assets/cvmedlab/publications.json publications.json
+          fi
+          python3 _publications/refresh.py publications.json
+      - name: Publish only the validated JSON to publication-data
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          blob=$(git hash-object -w publications.json)
+          tree=$(printf '100644 blob %s\tpublications.json\n' "$blob" | git mktree)
+          parents=()
+          if test -s "$RUNNER_TEMP/remote"; then
+            if test "$tree" = "$(git rev-parse 'FETCH_HEAD^{tree}')"; then exit 0; fi
+            parents=(-p "$(git rev-parse FETCH_HEAD)")
+          fi
+          commit=$(git commit-tree "$tree" "${parents[@]}" -m "Refresh PubMed bibliography")
+          git push origin "$commit:refs/heads/publication-data"

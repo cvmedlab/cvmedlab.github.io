@@ -39,7 +39,7 @@ website:
       - text: People
         href: people.qmd
       - text: Publications
-        href: index.qmd#papers
+        href: publications.qmd
       - text: Resources
         menu:
           - text: Tools and teaching
