@@ -33,7 +33,7 @@ format:
 </article>
 </div>
 </section>
-<section class="res-row" id="programming"><h2>Statistical programming</h2><div>
+<section class="res-row" id="programming"><h2>Statistical Programming Tutorials</h2><div>
 <a href="labdocs/table1_gtsummary.html"><h3>Build a Table 1 in R</h3><p>Use gtsummary to summarize a cohort’s baseline characteristics and label the results for a manuscript.</p></a>
 <a href="labdocs/cumulative_incidence.html"><h3>Plot cumulative incidence curves</h3><p>Compare time to first and second follow-up visits using survival and survminer.</p></a>
 <a href="labdocs/forest_plot.html"><h3>Create a forest plot</h3><p>Align subgroup estimates and confidence intervals with a results table using forestploter.</p></a>
@@ -46,7 +46,6 @@ format:
 <section class="res-row" id="lab"><h2>Lab resources</h2><div>
 <a href="https://labmanual.cvmedlab.org/"><h3>CVmedLab manual</h3><p>Get to know our research culture, expectations and day-to-day practices.</p></a>
 <a href="https://labmanual.cvmedlab.org/onboarding.html"><h3>Onboarding</h3><p>Start here if you’re joining the lab.</p></a>
-<a href="https://github.com/cvmedlab"><h3>CVmedLab on GitHub</h3><p>Browse the lab’s public repositories.</p></a>
 </div></section>
 </div>
 ```

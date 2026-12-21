@@ -95,13 +95,13 @@ format:
 <small>Doctoral graduate · 2026</small><h3>Asinamai Ndai</h3>
 <div class="degree">MS, PhD</div>
 <p><em>Prescribing Practices and The Use of High-Risk Medications in Older Adults with Atrial Fibrillation</em></p>
-<p>Alex Coutelis Award Winner · 2023</p>
+<p>Alec Courtelis Award Winner · 2023</p>
 </div></article><article class="p8"><div class="pic"><img alt="" src="assets/earl_morris.jpg" loading="lazy"></div>
 <div class="info">
 <small>Doctoral graduate · 2023</small><h3>Earl Morris</h3>
 <div class="degree">PharmD, MPH, PhD</div>
 <p><em>Treatment Patterns and Cardiorenal Outcomes Associated with Xanthine Oxidase Inhibitor Use in Older Adults</em></p>
-AHA predoctoral fellow</p>
+<p>AHA predoctoral fellow</p>
 </div></article><article class="p9"><div class="pic"><img alt="" src="assets/marta-profile-photo.jpg" loading="lazy"></div>
 <div class="info">
 <small>Data analyst · 2021–2023</small><h3>Marta Walsh</h3>
