@@ -79,27 +79,29 @@ format:
 <div class="group">
 <article class="p18"><div class="pic"><img alt="" loading="lazy" src="assets/cvmedlab/wenxi-huang.webp"></div>
 <div class="info">
-<small>Doctoral student</small><h3>Wenxi Huang</h3>
+<small>Doctoral graduate · 2026</small><h3>Wenxi Huang</h3>
 <div class="degree">PhD</div>
 <p><em>The Impact of Glucagon-Like Peptide-1 Receptor Agonists in Real-World Populations</em></p>
 <p>Co-supervised by Serena Guo and Steven Smith.</p>
 <a href="https://pharmacy.ufl.edu/2025/07/08/wenxi-huang-selected-to-afpes-pre-doctoral-fellowship-in-health-outcome-disparities/">AFPE Pre-Doctoral Fellowship in Health Outcome Disparities ↗</a>
 </div></article><article class="p19"><div class="pic"><img alt="" loading="lazy" src="assets/cvmedlab/william-chen.webp"></div>
 <div class="info">
-<small>Doctoral student</small><h3>Wei-Han (William) Chen</h3>
+<small>Doctoral graduate · 2026</small><h3>Wei-Han (William) Chen</h3>
 <div class="degree">PhD, MS</div>
 <p><em>Towards Better Care for Alzheimer’s Disease and Related Dementia: A Dual Lens on Outcome Predictions and Control</em></p>
 <p>Co-supervised by Serena Guo and Steven Smith.</p>
 </div></article><article class="p2"><div class="pic"><img alt="" src="assets/asinamai_ndai.jpg" loading="lazy"></div>
 <div class="info">
-<small>Doctoral student · 2026</small><h3>Asinamai Ndai</h3>
+<small>Doctoral graduate · 2026</small><h3>Asinamai Ndai</h3>
 <div class="degree">MS, PhD</div>
-<p>Hypertension and HIV.</p>
+<p><em>Prescribing Practices and The Use of High-Risk Medications in Older Adults with Atrial Fibrillation</em></p>
+<p>Alex Coutelis Award Winner · 2023</p>
 </div></article><article class="p8"><div class="pic"><img alt="" src="assets/earl_morris.jpg" loading="lazy"></div>
 <div class="info">
-<small>Doctoral student</small><h3>Earl Morris</h3>
+<small>Doctoral graduate · 2023</small><h3>Earl Morris</h3>
 <div class="degree">PharmD, MPH, PhD</div>
-<p>AHA predoctoral fellow studying xanthine oxidase inhibitors and cardiovascular outcomes.</p>
+<p><em>Treatment Patterns and Cardiorenal Outcomes Associated with Xanthine Oxidase Inhibitor Use in Older Adults</em></p>
+AHA predoctoral fellow</p>
 </div></article><article class="p9"><div class="pic"><img alt="" src="assets/marta-profile-photo.jpg" loading="lazy"></div>
 <div class="info">
 <small>Data analyst · 2021–2023</small><h3>Marta Walsh</h3>
@@ -117,9 +119,9 @@ format:
 <p>Pharmacist-led transitions of care and continuous glucose monitoring.</p>
 </div></article><article class="p12"><div class="pic"><img alt="" src="assets/raj_desai.jpg" loading="lazy"></div>
 <div class="info">
-<small>Doctoral student</small><h3>Raj Desai</h3>
+<small>Doctoral graduate · 2022</small><h3>Raj Desai</h3>
 <div class="degree">PhD</div>
-<p>Compared cardiovascular outcomes among people taking complex blood pressure regimens.</p>
+<p><em>Optimization of Medication Regimen in Adults with Treated Hypertension: Polypharmacy, Effectiveness and Safety, and Potential Drug-Drug Interactions</em></p>
 </div></article><article class="p13"><div class="pic"><img alt="" src="assets/chris-piszczatoski.jpg" loading="lazy"></div>
 <div class="info">
 <small>Postdoc · 2019–2021</small><h3>Chris Piszczatoski</h3>
