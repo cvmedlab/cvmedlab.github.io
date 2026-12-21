@@ -1,0 +1,25 @@
+main.content:has(> .lab-join) { grid-column: screen-start / screen-end; margin: 0; padding: 0; min-width: 0; }
+.lab-join { width: min(1100px,89%); margin: 3.5rem auto; font: 1rem/1.6 Arial,sans-serif; color: #102c48; }
+.lab-join :is(h1,h2) { font: 400 2rem/1.14 Georgia,serif; border: 0; padding: 0; margin: 0; text-wrap: balance; }
+.lab-join h1 { font-size: clamp(3.2rem,6vw,5rem); letter-spacing: -.04em; margin: .65rem 0 1.1rem; }
+.lab-join small { font: bold .75rem Arial,sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #16469d; }
+.lab-join .join-intro > div small::before { content: ""; display: inline-block; width: 28px; height: 3px; background: #e95126; vertical-align: middle; margin-right: 10px; }
+.lab-join p { margin: 0 0 .85rem; color: #384e62; }
+.lab-join p:last-child { margin: 0; }
+.lab-join a { color: #16469d; text-underline-offset: .2em; }
+.lab-join a:hover { text-decoration-thickness: 2px; }
+.lab-join .join-intro { display: grid; grid-template-columns: 1fr 32%; gap: 7%; align-items: center; margin-bottom: 2.8rem; }
+.lab-join .join-intro h1 + p { font: 1.35rem/1.45 Georgia,serif; color: #102c48; }
+.lab-join .join-contact { padding: 1.7rem; background: #f1f6fa; border-top: 3px solid #16469d; font-size: .96rem; }
+.lab-join .join-contact h2 { margin: .7rem 0 .25rem; }
+.lab-join .join-mail { display: inline-block; margin-bottom: 1rem; font-size: 1.1rem; font-weight: bold; overflow-wrap: anywhere; }
+.lab-join section, .lab-join .join-links { border-top: 1px solid #cedce5; display: grid; grid-template-columns: 32% 1fr; gap: 5%; padding: 2.15rem 0; }
+.lab-join section div > a, .lab-join .join-links a { font-size: .95rem; font-weight: bold; }
+.lab-join .join-links div { display: flex; gap: 1rem 2rem; flex-wrap: wrap; align-items: center; }
+@media(max-width:850px) {
+  .lab-join { margin-top: 2rem; }
+  .lab-join .join-intro, .lab-join section, .lab-join .join-links { grid-template-columns: 1fr; gap: 1.1rem; }
+  .lab-join .join-intro { margin-bottom: 2rem; }
+  .lab-join section { padding: 1.65rem 0; }
+  .lab-join h2 { font-size: 1.75rem; }
+}
