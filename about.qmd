@@ -21,7 +21,7 @@ format:
 <div class="join-contact" role="complementary" aria-label="Lab contact">
 <small>Contact the lab</small>
 <h2>Steven Smith</h2>
-<p>Lab Director · PharmD, MPH</p>
+<p>PI</p>
 <a class="join-mail" href="mailto:ssmithm@ufl.edu?subject=CVmedLab%20research%20inquiry">ssmithm@ufl.edu ↗︎</a>
 <p>Tell me what you’re studying and which research question you’d like to explore.</p>
 </div>
@@ -29,7 +29,7 @@ format:
 
 <section>
 <h2>Current UF students</h2>
-<div><p>If you’re a UF graduate or pharmacy student, <a href="mailto:ssmithm@ufl.edu?subject=CVmedLab%20student%20research">email Dr. Smith</a> to discuss a project. You might compare the effects of two medications or investigate how missing blood pressure readings affect a study’s conclusions.</p>
+<div><p>If you’re a UF graduate or pharmacy student, <a href="mailto:ssmithm@ufl.edu?subject=CVmedLab%20student%20research">email Dr. Smith</a> to discuss a project. Our group focuses primarily on comparative effectiveness research for cardiometabolic drugs, in particular antihypertensives, as well as methods related to use of EHR data in epidemiologic research. But we’re happy to explore new collaborations.</p>
 <a href="research.html">Explore our projects →</a></div>
 </section>
 
@@ -44,6 +44,11 @@ format:
 <h2>Prospective postdoctoral fellows</h2>
 <div><p>Interested in pharmacoepidemiology or outcomes research? <a href="mailto:ssmithm@ufl.edu?subject=CVmedLab%20postdoctoral%20inquiry">Send Dr. Smith your CV</a> and describe the research you’d like to pursue during a fellowship.</p>
 <a href="publications.html">Browse our publications →</a></div>
+</section>
+
+<section>
+<h2>Faculty candidates</h2>
+<div><p>Interested in a faculty position in UF’s Department of Pharmaceutical Outcomes and Policy (POP)? We typically post openings on <a href="https://jobs.ufl.edu/">UF Careers</a>. Even if you don’t see a current opening, feel free to <a href="mailto:ssmithm@ufl.edu?subject=CVmedLab%20faculty%20inquiry">send Dr. Smith your CV</a> and ask about opportunities that may open up soon.</p></div>
 </section>
 
 <div class="join-links"><h2>Life in the lab</h2>
