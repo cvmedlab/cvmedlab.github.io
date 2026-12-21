@@ -1,0 +1,39 @@
+.news-intro { margin: 2.5rem 0 1.75rem; max-width: 43rem; }
+.news-intro .news-label { color: #16469d; font: bold .76rem Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.news-intro .news-label::before { content: ""; display: inline-block; width: 28px; height: 3px; background: #e95126; vertical-align: middle; margin-right: .65rem; }
+.news-intro h1 { font: 400 clamp(3rem,6vw,5rem)/1.1 Georgia,serif; letter-spacing: -.04em; margin: .6rem 0; }
+.news-intro p { font-size: 1.15rem; color: #45596c; margin: .6rem 0; }
+#listing-lab-news .listing-actions-group { justify-content: flex-start; margin: 0 0 1.4rem; }
+#listing-lab-news .quarto-listing-filter { width: min(100%,24rem); }
+#listing-lab-news .quarto-post {
+  display: grid; grid-template-columns: 8rem minmax(0,1fr) 7.5rem;
+  gap: 1.5rem; padding: 1.65rem 0; margin: 0; border: 0; border-top: 1px solid #cedce5;
+  align-items: start;
+}
+#listing-lab-news .quarto-post[data-index="0"] { background: #f1f6fa; border-top: 3px solid #16469d; padding: 1.7rem; grid-template-columns: minmax(0,1fr) 27%; gap: .45rem 2rem; }
+#listing-lab-news .quarto-post > div { width: auto; max-width: none; padding: 0; margin: 0; }
+#listing-lab-news .metadata { grid-area: 1/1; font-size: .92rem; color: #45596c; }
+#listing-lab-news .body { grid-area: 1/2; display: flex; flex-direction: column; }
+#listing-lab-news .thumbnail { grid-area: 1/3; }
+#listing-lab-news [data-index="0"] .body { grid-area: 2/1; }
+#listing-lab-news [data-index="0"] .thumbnail { grid-area: 1/2/3/3; align-self: center; }
+#listing-lab-news .thumbnail img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%; border-radius: 4px; }
+#listing-lab-news .thumbnail img[src$=".svg"] { object-fit: contain; }
+#listing-lab-news .listing-title { margin: 0; font: 400 1.5rem/1.2 Georgia,serif; text-wrap: balance; }
+#listing-lab-news .listing-title a { color: #102c48; text-decoration: none; }
+#listing-lab-news .listing-title a:hover { color: #16469d; text-decoration: underline; }
+#listing-lab-news [data-index="0"] .listing-title { font-size: clamp(1.6rem,3vw,2.3rem); }
+#listing-lab-news .listing-description { color: #45596c; font-size: .96rem; margin-top: .55rem; }
+#listing-lab-news p { margin: 0; }
+#listing-lab-news .listing-categories { order: -1; margin: 0 0 .45rem; }
+#listing-lab-news .listing-category { border: 0; margin: 0; padding: 0; font: bold .73rem Arial,sans-serif; color: #16469d; text-transform: uppercase; letter-spacing: .09em; }
+@media (max-width: 760px) {
+  #listing-lab-news .quarto-post, #listing-lab-news .quarto-post[data-index="0"] { grid-template-columns: minmax(0,1fr) 22%; gap: .5rem 1rem; }
+  #listing-lab-news .quarto-post[data-index="0"] { padding: 1.1rem; }
+  #listing-lab-news .quarto-post .body { grid-area: 2/1/3/3; }
+  #listing-lab-news .quarto-post .thumbnail, #listing-lab-news [data-index="0"] .thumbnail { grid-area: 1/2; justify-self: end; width: 100%; max-width: 72px; }
+  #listing-lab-news .metadata { align-self: center; }
+}
+#listing-lab-news .quarto-listing-filter { margin-left: 0; margin-right: auto; }
+#quarto-margin-sidebar .quarto-listing-category .category { text-transform: capitalize; }
+.news-intro { margin-top: 1rem; }

@@ -1,0 +1,15 @@
+---
+title: "Steven Smith contributes to National Academies report on maternal heart health"
+date: "2026-04-21"
+categories: [news]
+description: "The report examines opportunities to prevent cardiovascular disease before, during and after pregnancy."
+image: "report.svg"
+---
+
+The National Academies of Sciences, Engineering, and Medicine published *Protecting Maternal Heart Health: Prevention and Care Before, During, and After Pregnancy*. Steven Smith served on the committee that prepared the report.
+
+The work follows [his appointment to the committee](../smith-nam-consensus-study-cvd-pregnancy/index.qmd) in 2025. The committee examined where preventive care could help reduce pregnancy-related cardiovascular deaths in the United States.
+
+[Read the report](https://doi.org/10.17226/29425) · [Read the UF center’s announcement](https://cicmd.center.ufl.edu/2026/04/21/national-academies-of-sciences-engineering-and-medicine-report-identifies-opportunities-to-prevent-pregnancy-related-cardiovascular-disease-and-maternal-mortality/)
+
+[← All news](../../index.qmd)

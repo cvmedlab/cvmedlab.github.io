@@ -1,0 +1,15 @@
+---
+title: "WARRIOR trial results published in Open Heart"
+date: "2026-04-03"
+categories: [paper]
+image: "../../../assets/cvmedlab/heart.svg"
+description: "The trial compared intensive medical therapy with usual care in 2,476 women at 71 US sites."
+---
+
+The [WARRIOR trial](../../../projects/warrior/index.qmd) studied women with suspected angina or ischemia who had no obstructive coronary artery disease. Steven Smith served as the pharmacy lead.
+
+Investigators found no statistically significant difference between the two groups in time to a first major cardiovascular event. Hospitalizations for angina accounted for the largest share of events. Lower enrollment and fewer events than planned limited the trial’s ability to detect a benefit.
+
+[Read the results in *Open Heart*](https://doi.org/10.1136/openhrt-2026-004115)
+
+[← All news](../../index.qmd)

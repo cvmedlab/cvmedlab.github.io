@@ -1,0 +1,15 @@
+---
+title: "Shu Niu wins American Heart Association predoctoral fellowship"
+date: "2026-01-16"
+categories: [awards]
+description: "Shu’s research examines the cardiovascular risks of cancer immunotherapy and ways to protect heart health in cancer survivors."
+image: "../../../assets/shu-niu.png"
+---
+
+[Shu Niu](../../../people.qmd#students) received an American Heart Association predoctoral fellowship to study how cancer treatments affect the heart.
+
+Her research focuses on immune checkpoint inhibitors, a group of medications that help the immune system target cancer cells. The fellowship supports training to investigate cardiovascular risks associated with these treatments and potential strategies to protect cancer survivors.
+
+[Read the UF College of Pharmacy announcement](https://pharmacy.ufl.edu/2026/01/16/shu-niu-wins-an-american-heart-association-predoctoral-fellowship/)
+
+[← All news](../../index.qmd)

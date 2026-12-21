@@ -1,0 +1,15 @@
+---
+title: "Steven Smith receives the 2026 Exemplary Faculty Mentoring Award"
+date: "2026-06-18"
+categories: [awards]
+description: "The UF College of Pharmacy recognized CVmedLab director Steven Smith at its annual faculty and staff awards ceremony."
+image: "../../../assets/steve_profile.jpg"
+---
+
+The University of Florida College of Pharmacy presented its 2026 Exemplary Faculty Mentoring Award to [Steven Smith](../../../people.qmd#leaders), director of CVmedLab and chair of the Department of Pharmaceutical Outcomes & Policy.
+
+Faculty and staff gathered for the ceremony on June 17 in the HPNP Auditorium.
+
+[Read the College of Pharmacy announcement and see the full list of award recipients](https://pharmacy.ufl.edu/2026/06/18/uf-pharmacy-honors-faculty-and-staff-award-winners-during-award-ceremony/)
+
+[← All news](../../index.qmd)

@@ -1,0 +1,15 @@
+---
+title: "Pareeta Kotecha receives PhRMA Foundation fellowship"
+date: "2026-04-08"
+categories: [awards]
+description: "Pareeta studies how children and adolescents with obesity or type 2 diabetes use GLP-1 receptor agonists."
+image: "../../../assets/cvmedlab/pareeta-kotecha.jpg"
+---
+
+The PhRMA Foundation selected [Pareeta Kotecha](../../../people.qmd#students) for a 2026 Predoctoral Fellowship in Value Assessment and Health Outcomes Research.
+
+Her project examines how consistently children and adolescents with obesity or type 2 diabetes take GLP-1 receptor agonists and how their patterns of use relate to health outcomes. Serena Guo and Steven Smith jointly supervise her doctoral research.
+
+[Read the UF College of Pharmacy announcement](https://pharmacy.ufl.edu/2026/04/08/pareeta-kotecha-wins-a-phrma-foundation-award/) · [Explore the fellowship project](https://www.phrmafoundation.org/grants-fellowships/award-recipients/pareeta-kotecha/)
+
+[← All news](../../index.qmd)

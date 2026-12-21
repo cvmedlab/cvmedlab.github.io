@@ -1,0 +1,15 @@
+---
+title: "Wenxi Huang receives AFPE fellowship in health outcome disparities"
+date: "2025-07-08"
+categories: [awards]
+description: "Wenxi investigates how social and economic factors shape access to treatment for heart failure."
+image: "../../../assets/cvmedlab/wenxi-huang.webp"
+---
+
+The American Foundation for Pharmaceutical Education selected [Wenxi Huang](../../../people.qmd#alumni) for its Pre-Doctoral Fellowship in Health Outcome Disparities.
+
+Her project examines how social and economic barriers affect access to care and clinical outcomes for people with heart failure. The fellowship supports doctoral students whose research addresses disparities in underserved populations.
+
+[Read the UF College of Pharmacy announcement](https://pharmacy.ufl.edu/2025/07/08/wenxi-huang-selected-to-afpes-pre-doctoral-fellowship-in-health-outcome-disparities/)
+
+[← All news](../../index.qmd)

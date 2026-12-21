@@ -6,7 +6,7 @@ categories: [awards]
 image: "image.jpeg"
 ---
 
-![](Image.jpeg)
+![](image.jpeg)
 
 More good news this week for our 2nd year graduate student [Kayla Smith](https://pop.pharmacy.ufl.edu/people/students/kayla-smith/), who was selected as the **2024 POPStar award winner**, which recognizes the excellence in service and leadership to the POP graduate program. The POPStar award is generally recognized as the 'top award' for our graduate program. This is a highly competitive award, and Kayla was one of two recipients this year. Congratulations, Kayla!
 
