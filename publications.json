@@ -1,0 +1,2336 @@
+{
+ "updated": "2026-12-19",
+ "papers": [
+  {
+   "id": "42858041",
+   "title": "Guideline-Directed Treatment Eligibility and Burden of Untreated Stage-1 Hypertension Under the 2025 American College of Cardiology/American Heart Association Hypertension Guideline: Insights From NHANES 2015 to 2020.",
+   "authors": [
+    "Jian Q",
+    "Chen Y",
+    "Ruzieh M",
+    "Pepine CJ",
+    "Smith S",
+    "Jiao T"
+   ],
+   "journal": "J Am Heart Assoc",
+   "year": 2026,
+   "doi": "10.1161/JAHA.125.049525"
+  },
+  {
+   "id": "42762428",
+   "title": "The Impact of Antihypertensive De-escalation: A Secondary Analysis of Systolic Blood Pressure Intervention Trial (SPRINT).",
+   "authors": [
+    "Du F",
+    "Smith SM",
+    "Coulombe J",
+    "Segal MS",
+    "Bress AP",
+    "Jiao T"
+   ],
+   "journal": "High Blood Press Cardiovasc Prev",
+   "year": 2026,
+   "doi": "10.1007/s40292-026-00822-4"
+  },
+  {
+   "id": "42755139",
+   "title": "Real-World Adherence Trajectories of GLP-1 Receptor Agonists Among Adults and Paediatric Patients With Obesity.",
+   "authors": [
+    "Huang W",
+    "Kotecha P",
+    "Kimmel SE",
+    "Segal R",
+    "Gonzalvo JD",
+    "Pecoski AM",
+    "Wright D",
+    "Bian J",
+    "Smith SM",
+    "Guo J"
+   ],
+   "journal": "Diabetes Obes Metab",
+   "year": 2026,
+   "doi": "10.1111/dom.71299"
+  },
+  {
+   "id": "42578724",
+   "title": "Response to \"Prepregnancy GLP-1 Receptor Agonist Use: Unaccounted Pretreatment BMI May Distort Obstetric Outcome Signals in Real-World Studies\".",
+   "authors": [
+    "Lemas DJ",
+    "Zapata R",
+    "Loy I",
+    "Mahadevan A",
+    "Wen T",
+    "Mkuu R",
+    "Louis-Jaques A",
+    "Hall J",
+    "Harrall KK",
+    "Strath L",
+    "Sheer A",
+    "Shenkman E",
+    "Guo S",
+    "Cardel MI",
+    "Smith S"
+   ],
+   "journal": "Obesity (Silver Spring)",
+   "year": 2026,
+   "doi": "10.1002/oby.70287"
+  },
+  {
+   "id": "42501250",
+   "title": "Comparative Effectiveness of Sacubitril/Valsartan Versus Sodium-Glucose Cotransporter 2 Inhibitors among Patients with Heart Failure with Reduced Ejection Fraction with or without Diabetes: A Cohort Study.",
+   "authors": [
+    "Riaz M",
+    "Smith SM",
+    "Winchester DE",
+    "Dietrich EA",
+    "Park H"
+   ],
+   "journal": "Am J Cardiovasc Drugs",
+   "year": 2026,
+   "doi": "10.1007/s40256-026-00819-3"
+  },
+  {
+   "id": "42377905",
+   "title": "Hepatitis C Virus Cascade of Care in Florida Emergency Departments.",
+   "authors": [
+    "Hernandez-Con P",
+    "Jang SC",
+    "Smith SM",
+    "Jenjai C",
+    "Guirgis F",
+    "Petrauskis MC",
+    "Gage C",
+    "Park H"
+   ],
+   "journal": "Med Care",
+   "year": 2026,
+   "doi": "10.1097/MLR.0000000000002354"
+  },
+  {
+   "id": "42260184",
+   "title": "Correction: Estimating the Hawthorne Effect in Real-World Blood Pressure Control Trials: An Analysis of the BP Home Trial.",
+   "authors": [
+    "Rosen M",
+    "Fontil V",
+    "Modrow MF",
+    "Smith SM",
+    "Carton TW",
+    "Chamberlain AM",
+    "O'Brien EC",
+    "Park S",
+    "Orozco J",
+    "Cooper DeHoff RM",
+    "Wozniak G",
+    "Rakotz M",
+    "McCulloch CE",
+    "Pletcher MJ"
+   ],
+   "journal": "J Gen Intern Med",
+   "year": 2026,
+   "doi": "10.1007/s11606-026-10519-y"
+  },
+  {
+   "id": "42238427",
+   "title": "Dihydropyridine Calcium Channel Blocker-induced Prescribing Cascades: Signal Detection using High-throughput Sequence Symmetry Analysis.",
+   "authors": [
+    "Kulkarni PJ",
+    "Ndai A",
+    "Keshwani S",
+    "Smith KM",
+    "Choi J",
+    "Luvera M",
+    "Hunter J",
+    "Wright S",
+    "Hetzel J",
+    "Pepine CJ",
+    "Schmidt S",
+    "Morris EJ",
+    "Smith SM"
+   ],
+   "journal": "medRxiv",
+   "year": 2026,
+   "doi": "10.64898/2026.05.15.26353346"
+  },
+  {
+   "id": "42223927",
+   "title": "Hazards of Incentivizing Repeating Until Normal as a Strategy for Blood Pressure Control.",
+   "authors": [
+    "Smith SM",
+    "Fontil V",
+    "Pletcher MJ"
+   ],
+   "journal": "JAMA Intern Med",
+   "year": 2026,
+   "doi": "10.1001/jamainternmed.2026.1645"
+  },
+  {
+   "id": "42120704",
+   "title": "Prepregnancy GLP-1RA Exposure and Risk of Hypertensive Disorders of Pregnancy Among Women With Obesity and Diabetes.",
+   "authors": [
+    "Lemas DJ",
+    "Zapata R",
+    "Loy I",
+    "Mahadevan A",
+    "Wen T",
+    "Mkuu R",
+    "Louis-Jaques A",
+    "Hall J",
+    "Harrall KK",
+    "Strath L",
+    "Sheer A",
+    "Shenkman E",
+    "Guo S",
+    "Cardel MI",
+    "Smith S"
+   ],
+   "journal": "Obesity (Silver Spring)",
+   "year": 2026,
+   "doi": "10.1002/oby.70221"
+  },
+  {
+   "id": "42086337",
+   "title": "Beta Blocker Use and Total Knee Arthroplasty Among United States Medicare Beneficiaries.",
+   "authors": [
+    "Keshwani S",
+    "Park H",
+    "Lo-Ciganic WH",
+    "Fillingim RB",
+    "Smith SM"
+   ],
+   "journal": "Pharmacoepidemiol Drug Saf",
+   "year": 2026,
+   "doi": "10.1002/pds.70387"
+  },
+  {
+   "id": "41944158",
+   "title": "Trends in Blood Pressure Control During the COVID-19 Pandemic: A Study of 17 US Health Systems in the National Patient-Centered Clinical Research Network Blood Pressure Control Laboratory.",
+   "authors": [
+    "Chamberlain AM",
+    "Cooper-DeHoff RM",
+    "Fontil V",
+    "Park S",
+    "Shaw KM",
+    "Smith M",
+    "Carton T",
+    "O'Brien EC",
+    "Faulkner Modrow M",
+    "Wozniak G",
+    "Rakotz M",
+    "Smith SM",
+    "Kappelman MD",
+    "Ford DE",
+    "Williams DA",
+    "Reynolds Geary C",
+    "Litvin C",
+    "VanWormer JJ",
+    "Mosa ASM",
+    "Cowell LG",
+    "Taylor BW",
+    "Chrischilles EA",
+    "Pletcher MJ"
+   ],
+   "journal": "J Am Heart Assoc",
+   "year": 2026,
+   "doi": "10.1161/JAHA.125.045694"
+  },
+  {
+   "id": "41932694",
+   "title": "Women's IschemiA TRial to Reduce Events In Non-ObstRuctive CAD (WARRIOR): a randomised controlled trial.",
+   "authors": [
+    "Pepine CJ",
+    "Handberg E",
+    "Cooper-DeHoff R",
+    "Cook-Wiens G",
+    "Diniz MA",
+    "Frayne S",
+    "Lo MC",
+    "Smith SM",
+    "Harris B",
+    "Wei J",
+    "Chaitman BR",
+    "Spertus JA",
+    "Berry C",
+    "Weintraub W",
+    "Bairey Merz CN"
+   ],
+   "journal": "Open Heart",
+   "year": 2026,
+   "doi": "10.1136/openhrt-2026-004115"
+  },
+  {
+   "id": "41833532",
+   "title": "Association Between Different Analgesic Use and Hypertension Among Medicare Beneficiaries With Osteoarthritis.",
+   "authors": [
+    "Keshwani S",
+    "Park H",
+    "Lo-Ciganic WH",
+    "Fillingim RB",
+    "Morris EJ",
+    "Smith SM"
+   ],
+   "journal": "J Am Geriatr Soc",
+   "year": 2026,
+   "doi": "10.1111/jgs.70380"
+  },
+  {
+   "id": "41820738",
+   "title": "Estimating the Hawthorne Effect in Real-World Blood Pressure Control Trials: An Analysis of the BP Home Trial.",
+   "authors": [
+    "Rosen M",
+    "Fontil V",
+    "Faulkner Modrow M",
+    "Smith SM",
+    "Carton TW",
+    "Chamberlain AM",
+    "O'Brien EC",
+    "Park S",
+    "Orozco J",
+    "Cooper DeHoff RM",
+    "Wozniak G",
+    "Rakotz M",
+    "McCulloch CE",
+    "Pletcher MJ"
+   ],
+   "journal": "J Gen Intern Med",
+   "year": 2026,
+   "doi": "10.1007/s11606-026-10249-1"
+  },
+  {
+   "id": "41362151",
+   "title": "Characterizing Alzheimer's Disease and Related Dementia in a Hypertension Population Within the State of Florida Using Electronic Health Record-Based Data.",
+   "authors": [
+    "Jafari EA",
+    "Alshahawey M",
+    "Zaman MA",
+    "Smith SM",
+    "Gong Y",
+    "Smith GE",
+    "McDonough CW"
+   ],
+   "journal": "Clin Pharmacol Ther",
+   "year": 2026,
+   "doi": "10.1002/cpt.70150"
+  },
+  {
+   "id": "41233982",
+   "title": "Hypertension in Young Adults: Social Determinants of Prevalence, Awareness, Treatment, and Control.",
+   "authors": [
+    "Alexander TJ",
+    "Gauen AM",
+    "Petito LC",
+    "Kohli-Lynch CN",
+    "Carton TW",
+    "Smith SM",
+    "Merritt G",
+    "Ahmad FS",
+    "Allen NB"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2026,
+   "doi": "10.1093/ajh/hpaf203"
+  },
+  {
+   "id": "41329488",
+   "title": "Continuous Glucose Monitoring in Insulin-Treated Older Adults With Diabetes and Alzheimer Disease and Related Dementias.",
+   "authors": [
+    "Kotecha P",
+    "Smith SM",
+    "Donahoo WT",
+    "DeKosky ST",
+    "Bian J",
+    "Guo J"
+   ],
+   "journal": "JAMA Netw Open",
+   "year": 2025,
+   "doi": "10.1001/jamanetworkopen.2025.41939"
+  },
+  {
+   "id": "41292652",
+   "title": "Risk of Suicidal Ideation and Behaviors, Depression, and Anxiety with GLP-1 Receptor Agonist Use in Children and Adolescents: A Target Trial Emulation Study.",
+   "authors": [
+    "Kotecha P",
+    "Lee YA",
+    "Bernier AV",
+    "Westen SC",
+    "Smith SM",
+    "Zhang P",
+    "Hannon TS",
+    "Bian J",
+    "Guo J"
+   ],
+   "journal": "medRxiv",
+   "year": 2025,
+   "doi": "10.1101/2025.11.11.25339931"
+  },
+  {
+   "id": "41250252",
+   "title": "Real-world analysis of cardiovascular adverse events and risk factors after immune checkpoint inhibitor therapy.",
+   "authors": [
+    "Wang Y",
+    "Niu S",
+    "Doonan BP",
+    "Guha A",
+    "Fradley M",
+    "Wu Y",
+    "Smith SM",
+    "Gong Y",
+    "Song Q"
+   ],
+   "journal": "Cardiooncology",
+   "year": 2025,
+   "doi": "10.1186/s40959-025-00406-6"
+  },
+  {
+   "id": "41117512",
+   "title": "High-Throughput Screening for Prescribing Cascades Among Real-World Angiotensin-II Receptor Blockers (ARBs) Initiators.",
+   "authors": [
+    "Ndai AM",
+    "Smith K",
+    "Keshwani S",
+    "Choi J",
+    "Luvera M",
+    "Beachy T",
+    "Calvet M",
+    "Pepine CJ",
+    "Schmidt S",
+    "Vouri SM",
+    "Morris EJ",
+    "Smith SM"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2025,
+   "doi": "10.1002/phar.70068"
+  },
+  {
+   "id": "40952752",
+   "title": "Efficacy and Safety of GLP-1 RAs in Children and Adolescents With Obesity or Type 2 Diabetes: A Systematic Review and Meta-Analysis.",
+   "authors": [
+    "Kotecha P",
+    "Huang W",
+    "Yeh YY",
+    "Narvaez VM",
+    "Adirika D",
+    "Tang H",
+    "Bernier AV",
+    "Westen SC",
+    "Smith SM",
+    "Bian J",
+    "Guo J"
+   ],
+   "journal": "JAMA Pediatr",
+   "year": 2025,
+   "doi": "10.1001/jamapediatrics.2025.3243"
+  },
+  {
+   "id": "40854305",
+   "title": "External Exposome Factors and Adverse Heart Failure Outcomes in the OneFlorida+ Network: Retrospective Cohort Study.",
+   "authors": [
+    "Huang W",
+    "Kimmel SE",
+    "Ahmed M",
+    "Smith SM",
+    "Lee YA",
+    "Yang L",
+    "Hernandez I",
+    "Bian J",
+    "Guo J"
+   ],
+   "journal": "JMIR Form Res",
+   "year": 2025,
+   "doi": "10.2196/71595"
+  },
+  {
+   "id": "40632742",
+   "title": "Unsupervised learning using EHR and census data to identify distinct subphenotypes of newly diagnosed hypertension patients.",
+   "authors": [
+    "Hall JM",
+    "Xu J",
+    "Walsh MG",
+    "Cho HD",
+    "Harrell G",
+    "Keshwani SA",
+    "Smith SM",
+    "Staras SAS"
+   ],
+   "journal": "PLoS One",
+   "year": 2025,
+   "doi": "10.1371/journal.pone.0326776"
+  },
+  {
+   "id": "40579056",
+   "title": "Neighborhood Deprivation and Racial Disparities in Heart Failure Outcomes: A Counterfactual Approach.",
+   "authors": [
+    "Huang W",
+    "Zhu Y",
+    "Kimmel SE",
+    "Ahmed MM",
+    "Smith SM",
+    "Lee YA",
+    "Yang C",
+    "Bian J",
+    "Chen Y",
+    "Guo J"
+   ],
+   "journal": "JACC Adv",
+   "year": 2025,
+   "doi": "10.1016/j.jacadv.2025.101808"
+  },
+  {
+   "id": "40259567",
+   "title": "Disparities in Initial Antihypertensive Intensity by Sex, Race and Ethnicity in Newly Treated Patients With Hypertension.",
+   "authors": [
+    "Keshwani S",
+    "Smith KM",
+    "Winterstein AG",
+    "Gurka MJ",
+    "Walsh MG",
+    "Libby A",
+    "Hogan W",
+    "Pepine CJ",
+    "Cooper-DeHoff RM",
+    "Smith SM"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2025,
+   "doi": "10.1093/ajh/hpaf060"
+  },
+  {
+   "id": "40202855",
+   "title": "AI in Hypertensive Disorders of Pregnancy: Review.",
+   "authors": [
+    "Zapata RD",
+    "Tolani T",
+    "Reich R",
+    "Beneteau S",
+    "Ali H",
+    "Kolli T",
+    "Rechdan M",
+    "Brinkley L",
+    "Himadi M",
+    "Louis-Jacques A",
+    "Modave F",
+    "Smith SM",
+    "Wen T",
+    "Shenkman E",
+    "Lemas DJ"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2025,
+   "doi": "10.1093/ajh/hpaf052"
+  },
+  {
+   "id": "40162241",
+   "title": "High-Throughput Screening for Prescribing Cascades Among Real-World Angiotensin-II Receptor Blockers (ARBs) Initiators.",
+   "authors": [
+    "Ndai AM",
+    "Smith K",
+    "Keshwani S",
+    "Choi J",
+    "Luvera M",
+    "Beachy T",
+    "Calvet M",
+    "Pepine CJ",
+    "Schmidt S",
+    "Vouri SM",
+    "Morris EJ",
+    "Smith SM"
+   ],
+   "journal": "medRxiv",
+   "year": 2025,
+   "doi": "10.1101/2025.03.10.25323711"
+  },
+  {
+   "id": "40135579",
+   "title": "Patient Predictors of Combination Therapy as Initial Hypertension Treatment: The AOURP (All of Us Research Program) Registry.",
+   "authors": [
+    "Yu JK",
+    "Gauen AM",
+    "Zmora R",
+    "Petito LC",
+    "Kho AN",
+    "Smith SM",
+    "Allen NB"
+   ],
+   "journal": "J Am Heart Assoc",
+   "year": 2025,
+   "doi": "10.1161/JAHA.124.037626"
+  },
+  {
+   "id": "40098294",
+   "title": "High-Throughput Screening for Prescribing Cascades Among Real-World Angiotensin-Converting Enzyme Inhibitor Initiators.",
+   "authors": [
+    "Ndai AM",
+    "Smith K",
+    "Keshwani S",
+    "Choi J",
+    "Luvera M",
+    "Hunter J",
+    "Galvan R",
+    "Beachy T",
+    "Molk M",
+    "Wright S",
+    "Calvet M",
+    "Pepine CJ",
+    "Schmidt S",
+    "Vouri SM",
+    "Morris EJ",
+    "Smith SM"
+   ],
+   "journal": "Pharmacoepidemiol Drug Saf",
+   "year": 2025,
+   "doi": "10.1002/pds.70132"
+  },
+  {
+   "id": "39995515",
+   "title": "QUIET WARRIOR - Rationale and design: An ancillary study to the Women's IschemiA TRial to Reduce Events in Nonobstructive CAD (WARRIOR).",
+   "authors": [
+    "Dasa O",
+    "Handberg E",
+    "Dey D",
+    "Sarder P",
+    "Lo MC",
+    "Tamarappoo BK",
+    "Smith SM",
+    "Shaw LJ",
+    "Merz CNB",
+    "Pepine CJ"
+   ],
+   "journal": "Am Heart J Plus",
+   "year": 2025,
+   "doi": "10.1016/j.ahjo.2025.100508"
+  },
+  {
+   "id": "39761027",
+   "title": "Cardiovascular Safety of Anti-CGRP Monoclonal Antibodies in Older Adults or Adults With Disability With Migraine.",
+   "authors": [
+    "Yang S",
+    "Orlova Y",
+    "Park H",
+    "Smith SM",
+    "Guo Y",
+    "Chapin BA",
+    "Wilson DL",
+    "Lo-Ciganic WH"
+   ],
+   "journal": "JAMA Neurol",
+   "year": 2025,
+   "doi": "10.1001/jamaneurol.2024.4537"
+  },
+  {
+   "id": "39723481",
+   "title": "Assessing the benefit-risk profile of newer glucose-lowering drugs: A systematic review and network meta-analysis of randomized outcome trials.",
+   "authors": [
+    "Tang H",
+    "Zhang B",
+    "Lu Y",
+    "Donahoo WT",
+    "Singh Ospina N",
+    "Kotecha P",
+    "Lu Y",
+    "Tong J",
+    "Smith SM",
+    "Rosenberg EI",
+    "Kimmel SE",
+    "Bian J",
+    "Guo J",
+    "Chen Y"
+   ],
+   "journal": "Diabetes Obes Metab",
+   "year": 2025,
+   "doi": "10.1111/dom.16147"
+  },
+  {
+   "id": "39471265",
+   "title": "Social determinants of health and newer glucose-lowering drugs adoption among US Medicare beneficiaries with type 2 diabetes.",
+   "authors": [
+    "Chen WH",
+    "Li Y",
+    "Chen A",
+    "Allen JM",
+    "Guo Y",
+    "Bilello L",
+    "Smith SM",
+    "Yang L",
+    "Goodin AJ",
+    "Bian J",
+    "Guo J"
+   ],
+   "journal": "J Manag Care Spec Pharm",
+   "year": 2024,
+   "doi": "10.18553/jmcp.2024.30.11.1298"
+  },
+  {
+   "id": "39181122",
+   "title": "Characterizing apparent treatment resistant hypertension in the United States: insights from the All of Us Research Program.",
+   "authors": [
+    "Alshahawey M",
+    "Jafari E",
+    "Smith SM",
+    "McDonough CW"
+   ],
+   "journal": "J Am Med Inform Assoc",
+   "year": 2024,
+   "doi": "10.1093/jamia/ocae227"
+  },
+  {
+   "id": "39129974",
+   "title": "Trajectories of Sacubitril/Valsartan Adherence Among Medicare Beneficiaries With Heart Failure.",
+   "authors": [
+    "Huang W",
+    "Ahmed MM",
+    "Morris EJ",
+    "Yang L",
+    "O'Neal L",
+    "Hernandez I",
+    "Bian J",
+    "Kimmel SE",
+    "Smith S",
+    "Guo J"
+   ],
+   "journal": "JACC Adv",
+   "year": 2024,
+   "doi": "10.1016/j.jacadv.2024.100958"
+  },
+  {
+   "id": "38747311",
+   "title": "Integrated metabolomics analysis reveals mechanistic insights into variability in blood pressure response to thiazide diuretics and beta blockers.",
+   "authors": [
+    "Mehanna M",
+    "McDonough CW",
+    "Smith SM",
+    "Gong Y",
+    "Gums JG",
+    "Chapman AB",
+    "Johnson JA",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Clin Transl Sci",
+   "year": 2024,
+   "doi": "10.1111/cts.13816"
+  },
+  {
+   "id": "38691312",
+   "title": "Comparative Genitourinary Safety of In-class Sodium-Glucose Cotransporter-2 Inhibitors among Patients with Heart Failure with Preserved Ejection Fraction: A Cohort Study.",
+   "authors": [
+    "Riaz M",
+    "Guo J",
+    "Smith SM",
+    "Dietrich EA",
+    "Winchester DE",
+    "Park H"
+   ],
+   "journal": "Am J Cardiovasc Drugs",
+   "year": 2024,
+   "doi": "10.1007/s40256-024-00648-2"
+  },
+  {
+   "id": "38629679",
+   "title": "Comparative Safety of Long-Acting vs. Short-Acting Erythropoiesis-Stimulating Agents Among Patients Undergoing Hemodialysis.",
+   "authors": [
+    "Desai R",
+    "Unigwe I",
+    "Riaz M",
+    "Smith SM",
+    "Shukla AM",
+    "Mohandas R",
+    "Jeon N",
+    "Park H"
+   ],
+   "journal": "Clin Pharmacol Ther",
+   "year": 2024,
+   "doi": "10.1002/cpt.3271"
+  },
+  {
+   "id": "38427969",
+   "title": "Comparative effectiveness of sacubitril/valsartan versus angiotensin receptor blockers in patients with heart failure with preserved ejection fraction: A real-world study.",
+   "authors": [
+    "Riaz M",
+    "Smith SM",
+    "Dietrich EA",
+    "Winchester DE",
+    "Guo J",
+    "Park H"
+   ],
+   "journal": "Am J Health Syst Pharm",
+   "year": 2024,
+   "doi": "10.1093/ajhp/zxae053"
+  },
+  {
+   "id": "38285682",
+   "title": "Geographic variation and racial disparities in adoption of newer glucose-lowering drugs with cardiovascular benefits among US Medicare beneficiaries with type 2 diabetes.",
+   "authors": [
+    "Chen WH",
+    "Li Y",
+    "Yang L",
+    "Allen JM",
+    "Shao H",
+    "Donahoo WT",
+    "Billelo L",
+    "Hu X",
+    "Shenkman EA",
+    "Bian J",
+    "Smith SM",
+    "Guo J"
+   ],
+   "journal": "PLoS One",
+   "year": 2024,
+   "doi": "10.1371/journal.pone.0297208"
+  },
+  {
+   "id": "38232142",
+   "title": "Initial Antihypertensive Prescribing in Relation to Blood Pressure Among Florida Medicaid and Medicare Recipients in the OneFlorida+ Research Consortium.",
+   "authors": [
+    "Smith KM",
+    "Keshwani S",
+    "Walsh MG",
+    "Winterstein AG",
+    "Gurka MJ",
+    "Libby A",
+    "Hogan WR",
+    "Pepine CJ",
+    "Cooper-DeHoff RM",
+    "Smith SM"
+   ],
+   "journal": "Hypertension",
+   "year": 2024,
+   "doi": "10.1161/HYPERTENSIONAHA.123.21901"
+  },
+  {
+   "id": "38078408",
+   "title": "Risk of Fractures With Concomitant Use of Calcium Channel Blockers and Selective Serotonin Reuptake Inhibitors.",
+   "authors": [
+    "Desai R",
+    "Smith SM",
+    "Mohandas R",
+    "Brown J",
+    "Park H"
+   ],
+   "journal": "Ann Pharmacother",
+   "year": 2024,
+   "doi": "10.1177/10600280231218286"
+  },
+  {
+   "id": "38510191",
+   "title": "Trends in pharmacotherapy utilization among patients with heart failure with preserved ejection fraction.",
+   "authors": [
+    "Riaz M",
+    "Smith SM",
+    "Dietrich EA",
+    "Winchester DE",
+    "Guo J",
+    "Park H"
+   ],
+   "journal": "Am Heart J Plus",
+   "year": 2023,
+   "doi": "10.1016/j.ahjo.2023.100259"
+  },
+  {
+   "id": "38222308",
+   "title": "Reprograming of transcriptional profile of colonic organoids from patients with high blood pressure by minocycline.",
+   "authors": [
+    "Li J",
+    "Richards EM",
+    "Pepine CJ",
+    "Handberg EM",
+    "Smith SM",
+    "Alakrad E",
+    "Forsmark CE",
+    "Raizada MK"
+   ],
+   "journal": "Am Heart J Plus",
+   "year": 2023,
+   "doi": "10.1016/j.ahjo.2023.100343"
+  },
+  {
+   "id": "37771303",
+   "title": "Modifiable statin characteristics associated with potential statin-related prescribing cascades.",
+   "authors": [
+    "Wang GH",
+    "Morris E",
+    "Vouri SM",
+    "Keshwani S",
+    "Schmidt S",
+    "Pepine CJ",
+    "Smith SM"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2023,
+   "doi": "10.1002/phar.2883"
+  },
+  {
+   "id": "37471318",
+   "title": "Association of chronic neutrophil activation with risk of mortality.",
+   "authors": [
+    "Penn MS",
+    "MacRae C",
+    "Goldfaden RF",
+    "Choksi RR",
+    "Smith S",
+    "Wrenn D",
+    "Saghir MX",
+    "Klemes AB"
+   ],
+   "journal": "PLoS One",
+   "year": 2023,
+   "doi": "10.1371/journal.pone.0288712"
+  },
+  {
+   "id": "37459069",
+   "title": "Comparative effectiveness of sodium-glucose cotransporter-2 inhibitors among patients with heart failure with preserved ejection fraction.",
+   "authors": [
+    "Riaz M",
+    "Smith SM",
+    "Dietrich EA",
+    "Winchester DE",
+    "Guo J",
+    "Park H"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2023,
+   "doi": "10.1002/phar.2853"
+  },
+  {
+   "id": "37330160",
+   "title": "Trends in Prescribing of Non-steroidal Anti-inflammatory Medications in the US Ambulatory Care Setting From 2006 to 2016.",
+   "authors": [
+    "Keshwani S",
+    "Smith SM",
+    "Brown J",
+    "Lo-Ciganic WH",
+    "Yang S",
+    "Smolinski NE",
+    "Hincapie-Castillo JM"
+   ],
+   "journal": "J Pain",
+   "year": 2023,
+   "doi": "10.1016/j.jpain.2023.06.008"
+  },
+  {
+   "id": "37137641",
+   "title": "Disruption in Blood Pressure Control With the COVID-19 Pandemic: The PCORnet Blood Pressure Control Laboratory.",
+   "authors": [
+    "Chamberlain AM",
+    "Cooper-DeHoff RM",
+    "Fontil V",
+    "Nilles EK",
+    "Shaw KM",
+    "Smith M",
+    "Lin F",
+    "Vittinghoff E",
+    "Maeztu C",
+    "Todd JV",
+    "Carton T",
+    "O'Brien EC",
+    "Faulkner Modrow M",
+    "Wozniak G",
+    "Rakotz M",
+    "Sanchez E",
+    "Smith SM",
+    "Polonsky TS",
+    "Ahmad FS",
+    "Liu M",
+    "McClay JC",
+    "VanWormer JJ",
+    "Taylor BW",
+    "Chrischilles EA",
+    "Wu S",
+    "Viera AJ",
+    "Ford DE",
+    "Hwang W",
+    "Knowlton KU",
+    "Pletcher MJ"
+   ],
+   "journal": "Mayo Clin Proc",
+   "year": 2023,
+   "doi": "10.1016/j.mayocp.2022.12.024"
+  },
+  {
+   "id": "36880251",
+   "title": "High-throughput screening for prescribing cascades among real world statin initiators.",
+   "authors": [
+    "Vouri SM",
+    "Morris EJ",
+    "Walsh M",
+    "Agalliu J",
+    "Dempsey A",
+    "Hochleitner L",
+    "Muschett MR",
+    "Schmidt S",
+    "Pepine CJ",
+    "Smith SM"
+   ],
+   "journal": "Pharmacoepidemiol Drug Saf",
+   "year": 2023,
+   "doi": "10.1002/pds.5607"
+  },
+  {
+   "id": "36734419",
+   "title": "Medication Adherence-Still the Holy Grail.",
+   "authors": [
+    "Cooper-DeHoff RM",
+    "Smith SM"
+   ],
+   "journal": "J Am Heart Assoc",
+   "year": 2023,
+   "doi": "10.1161/JAHA.122.028688"
+  },
+  {
+   "id": "36565195",
+   "title": "Initial Antihypertensive Regimens in Newly Treated Patients: Real World Evidence From the OneFlorida+ Clinical Research Network.",
+   "authors": [
+    "Smith SM",
+    "Winterstein AG",
+    "Gurka MJ",
+    "Walsh MG",
+    "Keshwani S",
+    "Libby AM",
+    "Hogan WR",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "J Am Heart Assoc",
+   "year": 2023,
+   "doi": "10.1161/JAHA.122.026652"
+  },
+  {
+   "id": "36289555",
+   "title": "Continued potassium supplementation use following loop diuretic discontinuation in older adults: An evaluation of a prescribing cascade relic.",
+   "authors": [
+    "Wang GH",
+    "Morris EJ",
+    "Smith SM",
+    "Hallas J",
+    "Vouri SM"
+   ],
+   "journal": "J Am Geriatr Soc",
+   "year": 2023,
+   "doi": "10.1111/jgs.18103"
+  },
+  {
+   "id": "36154486",
+   "title": "Impact of Piperacillin-Tazobactam Dosing in Septic Shock Patients Using Real-World Evidence: An Observational, Retrospective Cohort Study.",
+   "authors": [
+    "Allen JM",
+    "Surajbali D",
+    "Q Nguyen D",
+    "Kuczek J",
+    "Tran M",
+    "Hachey B",
+    "Feild C",
+    "Shoulders BR",
+    "Smith SM",
+    "Voils SA"
+   ],
+   "journal": "Ann Pharmacother",
+   "year": 2023,
+   "doi": "10.1177/10600280221125919"
+  },
+  {
+   "id": "36206554",
+   "title": "Pharmacological considerations when treating hypertensive patients for osteoarthritis.",
+   "authors": [
+    "Piszczatoski CR",
+    "Smith SM"
+   ],
+   "journal": "Expert Opin Pharmacother",
+   "year": 2022,
+   "doi": "10.1080/14656566.2022.2133601"
+  },
+  {
+   "id": "36144188",
+   "title": "Influence of Genetic West African Ancestry on Metabolomics among Hypertensive Patients.",
+   "authors": [
+    "Mehanna M",
+    "McDonough CW",
+    "Smith SM",
+    "Gong Y",
+    "Gums JG",
+    "Chapman AB",
+    "Johnson JA",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Metabolites",
+   "year": 2022,
+   "doi": "10.3390/metabo12090783"
+  },
+  {
+   "id": "35880517",
+   "title": "Comparative Safety and Effectiveness of Aldosterone Antagonists Versus Beta-Blockers as Fourth Agents in Patients With Apparent Resistant Hypertension.",
+   "authors": [
+    "Desai R",
+    "Park H",
+    "Brown JD",
+    "Mohandas R",
+    "Pepine CJ",
+    "Smith SM"
+   ],
+   "journal": "Hypertension",
+   "year": 2022,
+   "doi": "10.1161/HYPERTENSIONAHA.122.19280"
+  },
+  {
+   "id": "35856295",
+   "title": "Racial and ethnic differences in blood pressure before and after the 2016 United States general election.",
+   "authors": [
+    "Hwang AY",
+    "Cardel MI",
+    "Smith SM"
+   ],
+   "journal": "Am J Hum Biol",
+   "year": 2022,
+   "doi": "10.1002/ajhb.23785"
+  },
+  {
+   "id": "35589388",
+   "title": "Medicare Bundled Payment Policy on Anemia Care, Major Adverse Cardiovascular Events, and Mortality among Adults Undergoing Hemodialysis.",
+   "authors": [
+    "Park H",
+    "Desai R",
+    "Liu X",
+    "Smith SM",
+    "Hincapie-Castillo J",
+    "Henry L",
+    "Goodin A",
+    "Gopal S",
+    "Pepine CJ",
+    "Mohandas R"
+   ],
+   "journal": "Clin J Am Soc Nephrol",
+   "year": 2022,
+   "doi": "10.2215/CJN.14361121"
+  },
+  {
+   "id": "35478186",
+   "title": "Norepinephrine reuptake inhibitors and risk of antihypertensive treatment intensification and major adverse cardiovascular events in patients with stable hypertension and depression.",
+   "authors": [
+    "Desai R",
+    "Park H",
+    "Brown JD",
+    "Mohandas R",
+    "Smith SM"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2022,
+   "doi": "10.1002/phar.2686"
+  },
+  {
+   "id": "35349656",
+   "title": "Comparable Cardiorenal Benefits of SGLT2 Inhibitors and GLP-1RAs in Asian and White Populations: An Updated Meta-analysis of Results From Randomized Outcome Trials.",
+   "authors": [
+    "Tang H",
+    "Kimmel SE",
+    "Smith SM",
+    "Cusi K",
+    "Shi W",
+    "Gurka M",
+    "Winterstein AG",
+    "Guo J"
+   ],
+   "journal": "Diabetes Care",
+   "year": 2022,
+   "doi": "10.2337/dc21-1722"
+  },
+  {
+   "id": "35252907",
+   "title": "Angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, and COVID-19-related outcomes: A patient-level analysis of the PCORnet blood pressure control lab.",
+   "authors": [
+    "Smith SM",
+    "Desai RA",
+    "Walsh MG",
+    "Nilles EK",
+    "Shaw K",
+    "Smith M",
+    "Chamberlain AM",
+    "Derington CG",
+    "Bress AP",
+    "Chuang CH",
+    "Ford DE",
+    "Taylor BW",
+    "Chandaka S",
+    "Patel LP",
+    "McClay J",
+    "Priest E",
+    "Fuloria J",
+    "Doshi K",
+    "Ahmad FS",
+    "Viera AJ",
+    "Faulkner M",
+    "O'Brien EC",
+    "Pletcher MJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Am Heart J Plus",
+   "year": 2022,
+   "doi": "10.1016/j.ahjo.2022.100112"
+  },
+  {
+   "id": "35130051",
+   "title": "Acetaminophen-Induced Hypertension: Where Have All the \"Safe\" Analgesics Gone?",
+   "authors": [
+    "Smith SM",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Circulation",
+   "year": 2022,
+   "doi": "10.1161/CIRCULATIONAHA.121.058068"
+  },
+  {
+   "id": "35106529",
+   "title": "Evaluation of a Beta-Blocker-Edema-Loop Diuretic Prescribing Cascade: A Prescription Sequence Symmetry Analysis.",
+   "authors": [
+    "Vouri SM",
+    "Morris EJ",
+    "Jiang X",
+    "Hofer AK",
+    "Schmidt S",
+    "Pepine C",
+    "Winterstein AG",
+    "Smith SM"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2022,
+   "doi": "10.1093/ajh/hpac013"
+  },
+  {
+   "id": "34472689",
+   "title": "Are novel glucose-lowering agents' cardiorenal benefits generalizable to individuals of Black race? A meta-trial sequential analysis to address disparities in cardiovascular and renal outcome trials enrolment.",
+   "authors": [
+    "Tang H",
+    "Kimmel SE",
+    "Hernandez I",
+    "Brooks MM",
+    "Cusi K",
+    "Smith SM",
+    "Shi W",
+    "Winterstein AG",
+    "Magnani JW",
+    "Guo J"
+   ],
+   "journal": "Diabetes Obes Metab",
+   "year": 2022,
+   "doi": "10.1111/dom.14540"
+  },
+  {
+   "id": "38560412",
+   "title": "Antihypertensive medication adherence trends by sex and drug class: A pilot study.",
+   "authors": [
+    "Holmes HR",
+    "Li Q",
+    "Xu K",
+    "Kim S",
+    "Richards EM",
+    "Keeley EC",
+    "Handberg EM",
+    "Smith SM",
+    "Raizada MK",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Am Heart J Plus",
+   "year": 2021,
+   "doi": "10.1016/j.ahjo.2021.100023"
+  },
+  {
+   "id": "34564461",
+   "title": "Metabolomics Signature of Plasma Renin Activity and Linkage with Blood Pressure Response to Beta Blockers and Thiazide Diuretics in Hypertensive European American Patients.",
+   "authors": [
+    "Mehanna M",
+    "McDonough CW",
+    "Smith SM",
+    "Gong Y",
+    "Gums JG",
+    "Chapman AB",
+    "Johnson JA",
+    "McIntyre L",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Metabolites",
+   "year": 2021,
+   "doi": "10.3390/metabo11090645"
+  },
+  {
+   "id": "34348841",
+   "title": "Potential of Minocycline for Treatment of Resistant Hypertension.",
+   "authors": [
+    "Pepine CJ",
+    "Thiel A",
+    "Kim S",
+    "Handberg EM",
+    "Richards EM",
+    "Dasa O",
+    "Mohammed M",
+    "Smith SM",
+    "Cooper-DeHoff RM",
+    "Raizada MK"
+   ],
+   "journal": "Am J Cardiol",
+   "year": 2021,
+   "doi": "10.1016/j.amjcard.2021.07.004"
+  },
+  {
+   "id": "34170559",
+   "title": "Effectiveness of sacubitril/valsartan versus aldosterone antagonists in heart failure with reduced ejection fraction: A retrospective cohort study.",
+   "authors": [
+    "Riaz M",
+    "Smith SM",
+    "Dietrich EA",
+    "Pepine CJ",
+    "Park H"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2021,
+   "doi": "10.1002/phar.2610"
+  },
+  {
+   "id": "33975861",
+   "title": "Newer drug treatments for type 2 diabetes.",
+   "authors": [
+    "Guo J",
+    "Smith SM"
+   ],
+   "journal": "BMJ",
+   "year": 2021,
+   "doi": "10.1136/bmj.n1171"
+  },
+  {
+   "id": "33938788",
+   "title": "Fixed-dose combination amlodipine-celecoxib for treatment of hypertension and osteoarthritis pain: an up-to-date evaluation.",
+   "authors": [
+    "Piszczatoski CR",
+    "Smith SM"
+   ],
+   "journal": "Expert Opin Pharmacother",
+   "year": 2021,
+   "doi": "10.1080/14656566.2021.1915289"
+  },
+  {
+   "id": "33914047",
+   "title": "Association of 1-Year Blood Pressure Variability With Long-term Mortality Among Adults With Coronary Artery Disease: A Post Hoc Analysis of a Randomized Clinical Trial.",
+   "authors": [
+    "Dasa O",
+    "Smith SM",
+    "Howard G",
+    "Cooper-DeHoff RM",
+    "Gong Y",
+    "Handberg E",
+    "Pepine CJ"
+   ],
+   "journal": "JAMA Netw Open",
+   "year": 2021,
+   "doi": "10.1001/jamanetworkopen.2021.8418"
+  },
+  {
+   "id": "33891615",
+   "title": "Angiotensin II receptor blocker or angiotensin-converting enzyme inhibitor use and COVID-19-related outcomes among US Veterans.",
+   "authors": [
+    "Derington CG",
+    "Cohen JB",
+    "Mohanty AF",
+    "Greene TH",
+    "Cook J",
+    "Ying J",
+    "Wei G",
+    "Herrick JS",
+    "Stevens VW",
+    "Jones BE",
+    "Wang L",
+    "Zheutlin AR",
+    "South AM",
+    "Hanff TC",
+    "Smith SM",
+    "Cooper-DeHoff RM",
+    "King JB",
+    "Alexander GC",
+    "Berlowitz DR",
+    "Ahmad FS",
+    "Penrod MJ",
+    "Hess R",
+    "Conroy MB",
+    "Fang JC",
+    "Rubin MA",
+    "Beddhu S",
+    "Cheung AK",
+    "Xian W",
+    "Weintraub WS",
+    "Bress AP"
+   ],
+   "journal": "PLoS One",
+   "year": 2021,
+   "doi": "10.1371/journal.pone.0248080"
+  },
+  {
+   "id": "33231878",
+   "title": "U.S. trends in prescription nonsteroidal anti-inflammatory drug use among patients with cardiovascular disease, 1988-2016.",
+   "authors": [
+    "Hwang AY",
+    "Smith SM"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2021,
+   "doi": "10.1002/phar.2488"
+  },
+  {
+   "id": "33142006",
+   "title": "Optimizing Precision of Hypertension Care to Maximize Blood Pressure Control: A Pilot Study Utilizing a Smartphone App to Incorporate Plasma Renin Activity Testing.",
+   "authors": [
+    "Mehanna M",
+    "Chen YE",
+    "Gong Y",
+    "Handberg E",
+    "Roth B",
+    "De Leon J",
+    "Smith SM",
+    "Harrell JG",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Clin Transl Sci",
+   "year": 2021,
+   "doi": "10.1111/cts.12922"
+  },
+  {
+   "id": "32686818",
+   "title": "Experiences of Discrimination Are Associated With Worse Metabolic Syndrome Severity Among African Americans in the Jackson Heart Study.",
+   "authors": [
+    "Cardel MI",
+    "Chi X",
+    "Min YI",
+    "Sims M",
+    "Musani SK",
+    "Dulin A",
+    "Gravlee CC",
+    "Smith SM",
+    "DeBoer MD",
+    "Gurka MJ"
+   ],
+   "journal": "Ann Behav Med",
+   "year": 2021,
+   "doi": "10.1093/abm/kaaa050"
+  },
+  {
+   "id": "33817619",
+   "title": "Optimal systolic blood pressure and reduced long-term mortality in older hypertensive women with prior coronary events - An analysis from INVEST☆.",
+   "authors": [
+    "Sava RI",
+    "Smith SM",
+    "Chen Y",
+    "Taha Y",
+    "Gong Y",
+    "Keeley EC",
+    "Cooper-Dehoff RM",
+    "Pepine CJ",
+    "Handberg EM"
+   ],
+   "journal": "Int J Cardiol Hypertens",
+   "year": 2020,
+   "doi": "10.1016/j.ijchy.2020.100052"
+  },
+  {
+   "id": "33447762",
+   "title": "Trends in ambulatory blood pressure monitoring use for confirmation or monitoring of hypertension and resistant hypertension among the commercially insured in the U.S., 2008-2017.",
+   "authors": [
+    "Desai R",
+    "Park H",
+    "Dietrich EA",
+    "Smith SM"
+   ],
+   "journal": "Int J Cardiol Hypertens",
+   "year": 2020,
+   "doi": "10.1016/j.ijchy.2020.100033"
+  },
+  {
+   "id": "32951360",
+   "title": "Attended vs unattended systolic blood pressure measurement: A randomized comparison in patients with cardiovascular disease.",
+   "authors": [
+    "Keeley EC",
+    "Villanueva M",
+    "Chen YE",
+    "Gong Y",
+    "Handberg EM",
+    "Smith SM",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2020,
+   "doi": "10.1111/jch.14037"
+  },
+  {
+   "id": "32930343",
+   "title": "Out-of-Pocket Payment for Ambulatory Blood Pressure Monitoring Among Commercially Insured in the United States.",
+   "authors": [
+    "Desai R",
+    "Dietrich EA",
+    "Park H",
+    "Smith SM"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2020,
+   "doi": "10.1093/ajh/hpaa120"
+  },
+  {
+   "id": "32768247",
+   "title": "Comparative Effectiveness and Safety of Direct-acting Oral Anticoagulants and Warfarin in Patients with Venous Thromboembolism and Active Cancer: An Observational Analysis.",
+   "authors": [
+    "Dawwas GK",
+    "Dietrich E",
+    "Smith SM",
+    "Davis K",
+    "Park H"
+   ],
+   "journal": "Clin Ther",
+   "year": 2020,
+   "doi": "10.1016/j.clinthera.2020.06.022"
+  },
+  {
+   "id": "32349997",
+   "title": "SGLT2 inhibitors and kidney outcomes in the real world.",
+   "authors": [
+    "Smith SM"
+   ],
+   "journal": "BMJ",
+   "year": 2020,
+   "doi": "10.1136/bmj.m1584"
+  },
+  {
+   "id": "32130152",
+   "title": "Optimizing Antihypertensive Medication Classification in Electronic Health Record-Based Data: Classification System Development and Methodological Comparison.",
+   "authors": [
+    "McDonough CW",
+    "Smith SM",
+    "Cooper-DeHoff RM",
+    "Hogan WR"
+   ],
+   "journal": "JMIR Med Inform",
+   "year": 2020,
+   "doi": "10.2196/14777"
+  },
+  {
+   "id": "32008437",
+   "title": "Thiazide Exposure and Cardiovascular Risk in Type 2 Diabetes Mellitus: A Point of Clarification.",
+   "authors": [
+    "Smith SM",
+    "Winterstein AG",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Hypertension",
+   "year": 2020,
+   "doi": "10.1161/HYPERTENSIONAHA.119.14447"
+  },
+  {
+   "id": "32008359",
+   "title": "Redefining Resistant Hypertension: A Comparison of Cardiovascular Risk Associated With the 2018 Versus 2008 American Heart Association Definitions for Resistant Hypertension.",
+   "authors": [
+    "Smith SM",
+    "Gurka MJ",
+    "Winterstein AG",
+    "Handberg E",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Circ Cardiovasc Qual Outcomes",
+   "year": 2020,
+   "doi": "10.1161/CIRCOUTCOMES.119.005979"
+  },
+  {
+   "id": "31974557",
+   "title": "Comparative effectiveness and safety of apixaban versus warfarin in patients with venous thromboembolism.",
+   "authors": [
+    "Dawwas GK",
+    "Smith SM",
+    "Dietrich E",
+    "Lo-Ciganic WH",
+    "Park H"
+   ],
+   "journal": "Am J Health Syst Pharm",
+   "year": 2020,
+   "doi": "10.1093/ajhp/zxz307"
+  },
+  {
+   "id": "31903713",
+   "title": "Twelve-year trends in pharmacologic treatment of type 2 diabetes among patients with heart failure in the United States.",
+   "authors": [
+    "Dawwas GK",
+    "Leonard CE",
+    "Garg M",
+    "Vouri SM",
+    "Smith SM",
+    "Flory JH",
+    "Genuardi MV",
+    "Park H"
+   ],
+   "journal": "Diabetes Obes Metab",
+   "year": 2020,
+   "doi": "10.1111/dom.13949"
+  },
+  {
+   "id": "31873973",
+   "title": "Reimbursement of ambulatory blood pressure monitoring in the US commercial insurance marketplace.",
+   "authors": [
+    "Dietrich E",
+    "Desai R",
+    "Garg M",
+    "Park H",
+    "Smith SM"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2020,
+   "doi": "10.1111/jch.13772"
+  },
+  {
+   "id": "31403360",
+   "title": "Risk and Blood Pressure Control Rates Across the Spectrum of Coronary Artery Disease in Hypertensive Women: An Analysis from The INternational VErapamil SR-Trandolapril STudy (INVEST).",
+   "authors": [
+    "Sava RI",
+    "Chen YE",
+    "Smith SM",
+    "Gong Y",
+    "Cooper-DeHoff RM",
+    "Keeley EC",
+    "Pepine CJ",
+    "Handberg EM"
+   ],
+   "journal": "J Womens Health (Larchmt)",
+   "year": 2020,
+   "doi": "10.1089/jwh.2018.7235"
+  },
+  {
+   "id": "31070702",
+   "title": "Comparative Effects of Angiotensin-Converting Enzyme Inhibitors and Angiotensin Receptor Blockers on Response to a Physical Activity Intervention in Older Adults: Results From the Lifestyle Interventions and Independence for Elders Study.",
+   "authors": [
+    "Brown JD",
+    "Smith SM",
+    "Strotmeyer ES",
+    "Kritchevsky SB",
+    "Gill TM",
+    "Blair SN",
+    "Fielding RA",
+    "Buford TW",
+    "Pahor M",
+    "Manini TM"
+   ],
+   "journal": "J Gerontol A Biol Sci Med Sci",
+   "year": 2020,
+   "doi": "10.1093/gerona/glz120"
+  },
+  {
+   "id": "31711389",
+   "title": "Partnering With Pharmacists to Reduce Cardiovascular Risk in Outpatient Settings.",
+   "authors": [
+    "Hwang AY",
+    "Smith SM"
+   ],
+   "journal": "J Am Heart Assoc",
+   "year": 2019,
+   "doi": "10.1161/JAHA.119.014705"
+  },
+  {
+   "id": "31400796",
+   "title": "The Reply.",
+   "authors": [
+    "Smith SM"
+   ],
+   "journal": "Am J Med",
+   "year": 2019,
+   "doi": "10.1016/j.amjmed.2019.03.031"
+  },
+  {
+   "id": "31066177",
+   "title": "Incidence, prevalence, and predictors of treatment-resistant hypertension with intensive blood pressure lowering.",
+   "authors": [
+    "Smith SM",
+    "Gurka MJ",
+    "Winterstein AG",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2019,
+   "doi": "10.1111/jch.13550"
+  },
+  {
+   "id": "30813769",
+   "title": "Erenumab: A First-in-Class Monoclonal Antibody for Migraine Prevention.",
+   "authors": [
+    "Garland SG",
+    "Smith SM",
+    "Gums JG"
+   ],
+   "journal": "Ann Pharmacother",
+   "year": 2019,
+   "doi": "10.1177/1060028019835166"
+  },
+  {
+   "id": "30633371",
+   "title": "ARB Superiority Over ACE Inhibitors in Coronary Heart Disease: An Alternative Viewpoint.",
+   "authors": [
+    "Smith SM",
+    "Lee J",
+    "Lee S"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2019,
+   "doi": "10.1002/phar.2216"
+  },
+  {
+   "id": "30240679",
+   "title": "Fixed-Dose Combination Amlodipine/Celecoxib (Consensi) for Hypertension and Osteoarthritis.",
+   "authors": [
+    "Smith SM",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Am J Med",
+   "year": 2019,
+   "doi": "10.1016/j.amjmed.2018.08.027"
+  },
+  {
+   "id": "30039524",
+   "title": "Cardiovascular outcomes of sodium glucose cotransporter-2 inhibitors in patients with type 2 diabetes.",
+   "authors": [
+    "Dawwas GK",
+    "Smith SM",
+    "Park H"
+   ],
+   "journal": "Diabetes Obes Metab",
+   "year": 2019,
+   "doi": "10.1111/dom.13477"
+  },
+  {
+   "id": "30354828",
+   "title": "Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement From the American Heart Association.",
+   "authors": [
+    "Carey RM",
+    "Calhoun DA",
+    "Bakris GL",
+    "Brook RD",
+    "Daugherty SL",
+    "Dennison-Himmelfarb CR",
+    "Egan BM",
+    "Flack JM",
+    "Gidding SS",
+    "Judd E",
+    "Lackland DT",
+    "Laffer CL",
+    "Newton-Cheh C",
+    "Smith SM",
+    "Taler SJ",
+    "Textor SC",
+    "Turan TN",
+    "White WB",
+    "American Heart Association Professional/Public Education and Publications Committee of the Council on Hypertension; Council on Cardiovascular and Stroke Nursing; Council on Clinical Cardiology; Council on Genomic and Precision Medicine; Council on Peripheral Vascular Disease; Council on Quality of Care and Outcomes Research; and Stroke Council"
+   ],
+   "journal": "Hypertension",
+   "year": 2018,
+   "doi": "10.1161/HYP.0000000000000084"
+  },
+  {
+   "id": "30142317",
+   "title": "Optimal Systolic Blood Pressure Target in Resistant and Non-Resistant Hypertension: A Pooled Analysis of Patient-Level Data from SPRINT and ACCORD.",
+   "authors": [
+    "Smith SM",
+    "Gurka MJ",
+    "Calhoun DA",
+    "Gong Y",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Am J Med",
+   "year": 2018,
+   "doi": "10.1016/j.amjmed.2018.08.005"
+  },
+  {
+   "id": "30052747",
+   "title": "Use of Prescription Medications That Potentially Interfere With Blood Pressure Control in New-Onset Hypertension and Treatment-Resistant Hypertension.",
+   "authors": [
+    "Hwang AY",
+    "Dave CV",
+    "Smith SM"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2018,
+   "doi": "10.1093/ajh/hpy118"
+  },
+  {
+   "id": "30016946",
+   "title": "Risk of heart failure hospitalization among users of dipeptidyl peptidase-4 inhibitors compared to glucagon-like peptide-1 receptor agonists.",
+   "authors": [
+    "Dawwas GK",
+    "Smith SM",
+    "Park H"
+   ],
+   "journal": "Cardiovasc Diabetol",
+   "year": 2018,
+   "doi": "10.1186/s12933-018-0746-4"
+  },
+  {
+   "id": "29857777",
+   "title": "Evaluation of SAMe-TT2R2 Score on Predicting Success With Extended-Interval Warfarin Monitoring.",
+   "authors": [
+    "Hwang AY",
+    "Carris NW",
+    "Dietrich EA",
+    "Gums JG",
+    "Smith SM"
+   ],
+   "journal": "Ann Pharmacother",
+   "year": 2018,
+   "doi": "10.1177/1060028018779774"
+  },
+  {
+   "id": "29532983",
+   "title": "Intensive blood pressure lowering reduces adverse cardiovascular outcomes among patients with high-normal glucose: An analysis from the Systolic Blood Pressure Intervention Trial database.",
+   "authors": [
+    "Gong Y",
+    "Smith SM",
+    "Handberg EM",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2018,
+   "doi": "10.1111/jch.13247"
+  },
+  {
+   "id": "29494332",
+   "title": "Hypertension in Florida: Data From the OneFlorida Clinical Data Research Network.",
+   "authors": [
+    "Smith SM",
+    "McAuliffe K",
+    "Hall JM",
+    "McDonough CW",
+    "Gurka MJ",
+    "Robinson TO",
+    "Sacco RL",
+    "Pepine C",
+    "Shenkman E",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Prev Chronic Dis",
+   "year": 2018,
+   "doi": "10.5888/pcd15.170332"
+  },
+  {
+   "id": "29338293",
+   "title": "Betrixaban: A New Oral Factor Xa Inhibitor for Extended Venous Thromboembolism Prophylaxis in High-Risk Hospitalized Patients.",
+   "authors": [
+    "Garland SG",
+    "DeRemer CE",
+    "Smith SM",
+    "Gums JG"
+   ],
+   "journal": "Ann Pharmacother",
+   "year": 2018,
+   "doi": "10.1177/1060028018754383"
+  },
+  {
+   "id": "28938338",
+   "title": "Mortality implications of lower DBP with lower achieved systolic pressures in coronary artery disease: long-term mortality results from the INternational VErapamil-trandolapril STudy US cohort.",
+   "authors": [
+    "Wokhlu A",
+    "Smith SM",
+    "Gong Y",
+    "Handberg EM",
+    "Elgendy IY",
+    "Bavry AA",
+    "Cooper-DeHoff RM",
+    "Pepine CJ"
+   ],
+   "journal": "J Hypertens",
+   "year": 2018,
+   "doi": "10.1097/HJH.0000000000001559"
+  },
+  {
+   "id": "28597403",
+   "title": "Resistant Hypertension: Mechanisms and Treatment.",
+   "authors": [
+    "Hwang AY",
+    "Dietrich E",
+    "Pepine CJ",
+    "Smith SM"
+   ],
+   "journal": "Curr Hypertens Rep",
+   "year": 2017,
+   "doi": "10.1007/s11906-017-0754-x"
+  },
+  {
+   "id": "28439946",
+   "title": "Efficacy and safety of twice- vs once-daily dosing of lisinopril for hypertension.",
+   "authors": [
+    "Tsai T",
+    "Kroehl ME",
+    "Smith SM",
+    "Thompson AM",
+    "Dai IY",
+    "Trinkley KE"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2017,
+   "doi": "10.1111/jch.13011"
+  },
+  {
+   "id": "27777360",
+   "title": "Trends in Antihypertensive Medication Use Among US Patients With Resistant Hypertension, 2008 to 2014.",
+   "authors": [
+    "Hwang AY",
+    "Dave C",
+    "Smith SM"
+   ],
+   "journal": "Hypertension",
+   "year": 2016,
+   "doi": "10.1161/HYPERTENSIONAHA.116.08128"
+  },
+  {
+   "id": "27251646",
+   "title": "Patient satisfaction with extended-interval warfarin monitoring.",
+   "authors": [
+    "Carris NW",
+    "Hwang AY",
+    "Smith SM",
+    "Taylor JR",
+    "Sando K",
+    "Powell J",
+    "Rosenberg EI",
+    "Zumberg MS",
+    "Gums JG",
+    "Dietrich EA",
+    "Anderson KV"
+   ],
+   "journal": "J Thromb Thrombolysis",
+   "year": 2016,
+   "doi": "10.1007/s11239-016-1385-9"
+  },
+  {
+   "id": "27224417",
+   "title": "Mortality Risk Associated With Resistant Hypertension Among Women: Analysis from Three Prospective Cohorts Encompassing the Spectrum of Women's Heart Disease.",
+   "authors": [
+    "Smith SM",
+    "Huo T",
+    "Gong Y",
+    "Handberg E",
+    "Gulati M",
+    "Merz CN",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "J Womens Health (Larchmt)",
+   "year": 2016,
+   "doi": "10.1089/jwh.2015.5609"
+  },
+  {
+   "id": "26852290",
+   "title": "Physician-pharmacist collaboration versus usual care for treatment-resistant hypertension.",
+   "authors": [
+    "Smith SM",
+    "Carris NW",
+    "Dietrich E",
+    "Gums JG",
+    "Uribe L",
+    "Coffey CS",
+    "Gums TH",
+    "Carter BL"
+   ],
+   "journal": "J Am Soc Hypertens",
+   "year": 2016,
+   "doi": "10.1016/j.jash.2016.01.010"
+  },
+  {
+   "id": "26435037",
+   "title": "Resistant Hypertension and Susceptible Outcomes: Exploring the Benefits of Aggressive Blood Pressure Control.",
+   "authors": [
+    "Smith SM"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2016,
+   "doi": "10.1111/jch.12677"
+  },
+  {
+   "id": "26084656",
+   "title": "Health-related quality of life in persons with apparent treatment-resistant hypertension on at least four antihypertensives.",
+   "authors": [
+    "Carris NW",
+    "Ghushchyan V",
+    "Libby AM",
+    "Smith SM"
+   ],
+   "journal": "J Hum Hypertens",
+   "year": 2016,
+   "doi": "10.1038/jhh.2015.61"
+  },
+  {
+   "id": "26115629",
+   "title": "Quality of Life in Treatment-Resistant Hypertension.",
+   "authors": [
+    "Carris NW",
+    "Smith SM"
+   ],
+   "journal": "Curr Hypertens Rep",
+   "year": 2015,
+   "doi": "10.1007/s11906-015-0578-5"
+  },
+  {
+   "id": "26032586",
+   "title": "Physician Acceptance of a Physician-Pharmacist Collaborative Treatment Model for Hypertension Management in Primary Care.",
+   "authors": [
+    "Smith SM",
+    "Hasan M",
+    "Huebschmann AG",
+    "Penaloza R",
+    "Schorr-Ratzlaff W",
+    "Sieja A",
+    "Roscoe N",
+    "Trinkley KE"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2015,
+   "doi": "10.1111/jch.12575"
+  },
+  {
+   "id": "25786578",
+   "title": "Feasibility of Extended-interval Follow-up for Patients Receiving Warfarin.",
+   "authors": [
+    "Carris NW",
+    "Spinelli A",
+    "Pierini D",
+    "Taylor JR",
+    "Anderson KV",
+    "Sando K",
+    "Powell J",
+    "Rosenberg EI",
+    "Zumberg MS",
+    "Smith SM",
+    "Gums JG",
+    "Dietrich E"
+   ],
+   "journal": "Cardiovasc Ther",
+   "year": 2015,
+   "doi": "10.1111/1755-5922.12115"
+  },
+  {
+   "id": "25587130",
+   "title": "Home blood pressure monitoring with patient-initiated drug titration reduces blood pressure in high-risk patients with hypertension.",
+   "authors": [
+    "Smith SM",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "Evid Based Med",
+   "year": 2015,
+   "doi": "10.1136/ebmed-2014-110109"
+  },
+  {
+   "id": "25294655",
+   "title": "A systematic review of the efficacy of venlafaxine for the treatment of fibromyalgia.",
+   "authors": [
+    "VanderWeide LA",
+    "Smith SM",
+    "Trinkley KE"
+   ],
+   "journal": "J Clin Pharm Ther",
+   "year": 2015,
+   "doi": "10.1111/jcpt.12216"
+  },
+  {
+   "id": "24984184",
+   "title": "Reply to 'Resistant hypertension revisited: definition and true prevalence'.",
+   "authors": [
+    "Smith SM",
+    "Pepine CJ",
+    "Cooper-DeHoff RM"
+   ],
+   "journal": "J Hypertens",
+   "year": 2014,
+   "doi": "10.1097/HJH.0000000000000220"
+  },
+  {
+   "id": "24629400",
+   "title": "Baseline predictors of central aortic blood pressure: a PEAR substudy.",
+   "authors": [
+    "Rosenwasser RF",
+    "Shah NK",
+    "Smith SM",
+    "Wen X",
+    "Gong Y",
+    "Gums JG",
+    "Nichols WW",
+    "Chapman AB",
+    "Boerwinkle E",
+    "Johnson J",
+    "Epstein B"
+   ],
+   "journal": "J Am Soc Hypertens",
+   "year": 2014,
+   "doi": "10.1016/j.jash.2013.12.008"
+  },
+  {
+   "id": "24584740",
+   "title": "Cardiovascular and mortality risk of apparent resistant hypertension in women with suspected myocardial ischemia: a report from the NHLBI-sponsored WISE Study.",
+   "authors": [
+    "Smith SM",
+    "Huo T",
+    "Delia Johnson B",
+    "Bittner V",
+    "Kelsey SF",
+    "Vido Thompson D",
+    "Noel Bairey Merz C",
+    "Pepine CJ",
+    "Cooper-Dehoff RM"
+   ],
+   "journal": "J Am Heart Assoc",
+   "year": 2014,
+   "doi": "10.1161/JAHA.113.000660"
+  },
+  {
+   "id": "24299915",
+   "title": "Predictors and outcomes of resistant hypertension among patients with coronary artery disease and hypertension.",
+   "authors": [
+    "Smith SM",
+    "Gong Y",
+    "Handberg E",
+    "Messerli FH",
+    "Bakris GL",
+    "Ahmed A",
+    "Bavry AA",
+    "Pepine CJ",
+    "Cooper-Dehoff RM"
+   ],
+   "journal": "J Hypertens",
+   "year": 2014,
+   "doi": "10.1097/HJH.0000000000000051"
+  },
+  {
+   "id": "24048147",
+   "title": "Cost-effectiveness of renin-guided treatment of hypertension.",
+   "authors": [
+    "Smith SM",
+    "Campbell JD"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2013,
+   "doi": "10.1093/ajh/hpt099"
+  },
+  {
+   "id": "23730989",
+   "title": "Similar blood pressure values across racial and economic groups: baseline data from a group randomized clinical trial.",
+   "authors": [
+    "Carter BL",
+    "Coffey CS",
+    "Uribe L",
+    "James PA",
+    "Egan BM",
+    "Ardery G",
+    "Chrischilles EA",
+    "Ecklund D",
+    "Vander Weg M",
+    "Vaughn T",
+    "Collaboration Among Pharmacists and Physicians to Improve Outcomes Now (CAPTION) trial investigators"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2013,
+   "doi": "10.1111/jch.12091"
+  },
+  {
+   "id": "23722533",
+   "title": "Epidemiology, prognosis, and treatment of resistant hypertension.",
+   "authors": [
+    "Smith SM"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2013,
+   "doi": "10.1002/phar.1297"
+  },
+  {
+   "id": "23680247",
+   "title": "A novel endocrinology-based wellness program to reduce medication expenditures and improve glycemic outcomes.",
+   "authors": [
+    "Evans JG",
+    "Sutton DR",
+    "Dajani LH",
+    "Magee JS",
+    "Silva RA",
+    "Roura MF",
+    "Wadud K",
+    "Purcell JA",
+    "Travaglini S",
+    "Segel SA",
+    "Sultan S",
+    "Roffman MS",
+    "Ayad SS",
+    "Borja-Hart NL",
+    "Smith SM"
+   ],
+   "journal": "Diabetes Metab Syndr",
+   "year": 2013,
+   "doi": "10.1016/j.dsx.2013.02.016"
+  },
+  {
+   "id": "23571622",
+   "title": "Integrating virtual reality to expand the public health role of community pharmacists.",
+   "authors": [
+    "Nuffer W",
+    "Smith SM",
+    "Trinkley K"
+   ],
+   "journal": "J Am Pharm Assoc (2003)",
+   "year": 2013,
+   "doi": "10.1331/JAPhA.2013.12200"
+  },
+  {
+   "id": "23482732",
+   "title": "Phentermine/topiramate for the treatment of obesity.",
+   "authors": [
+    "Smith SM",
+    "Meyer M",
+    "Trinkley KE"
+   ],
+   "journal": "Ann Pharmacother",
+   "year": 2013,
+   "doi": "10.1345/aph.1R501"
+  },
+  {
+   "id": "22089105",
+   "title": "Blood pressure responses and metabolic effects of hydrochlorothiazide and atenolol.",
+   "authors": [
+    "Smith SM",
+    "Gong Y",
+    "Turner ST",
+    "Cooper-DeHoff RM",
+    "Beitelshees AL",
+    "Chapman AB",
+    "Boerwinkle E",
+    "Bailey K",
+    "Johnson JA",
+    "Gums JG"
+   ],
+   "journal": "Am J Hypertens",
+   "year": 2012,
+   "doi": "10.1038/ajh.2011.215"
+  },
+  {
+   "id": "21964972",
+   "title": "Potential benefits of warfarin monitoring by a clinical pharmacist in a long term care facility.",
+   "authors": [
+    "Motycka C",
+    "Kesgen C",
+    "Smith SM",
+    "Alvarez E",
+    "Jones K"
+   ],
+   "journal": "J Thromb Thrombolysis",
+   "year": 2012,
+   "doi": "10.1007/s11239-011-0642-1"
+  },
+  {
+   "id": "22142351",
+   "title": "Carvedilol reduces aortic wave reflection and improves left ventricular/vascular coupling: a comparison with atenolol (CENTRAL Study).",
+   "authors": [
+    "Shah NK",
+    "Smith SM",
+    "Nichols WW",
+    "Lo MC",
+    "Ashfaq U",
+    "Satish P",
+    "Johnson JA",
+    "Epstein BJ"
+   ],
+   "journal": "J Clin Hypertens (Greenwich)",
+   "year": 2011,
+   "doi": "10.1111/j.1751-7176.2011.00549.x"
+  },
+  {
+   "id": "21540406",
+   "title": "Dabigatran etexilate: a novel oral thrombin inhibitor for thromboembolic disease.",
+   "authors": [
+    "Bovio JA",
+    "Smith SM",
+    "Gums JG"
+   ],
+   "journal": "Ann Pharmacother",
+   "year": 2011,
+   "doi": "10.1345/aph.1P644"
+  },
+  {
+   "id": "20799758",
+   "title": "Antivirals for influenza: strategies for use in pediatrics.",
+   "authors": [
+    "Smith SM",
+    "Gums JG"
+   ],
+   "journal": "Paediatr Drugs",
+   "year": 2010,
+   "doi": "10.2165/11532530-000000000-00000"
+  },
+  {
+   "id": "20647575",
+   "title": "A cluster-randomized effectiveness trial of a physician-pharmacist collaborative model to improve blood pressure control.",
+   "authors": [
+    "Carter BL",
+    "Clarke W",
+    "Ardery G",
+    "Weber CA",
+    "James PA",
+    "Vander Weg M",
+    "Chrischilles EA",
+    "Vaughn T",
+    "Egan BM",
+    "Collaboration Among Pharmacists Physicians To Improve Outcomes Now (CAPTION) Trial Investigators"
+   ],
+   "journal": "Circ Cardiovasc Qual Outcomes",
+   "year": 2010,
+   "doi": "10.1161/CIRCOUTCOMES.109.908038"
+  },
+  {
+   "id": "20187262",
+   "title": "Thiazide diuretics.",
+   "authors": [
+    "Smith SM"
+   ],
+   "journal": "N Engl J Med",
+   "year": 2010,
+   "doi": ""
+  },
+  {
+   "id": "19900020",
+   "title": "Recent changes in the landscape of combination RAS blockade.",
+   "authors": [
+    "Epstein BJ",
+    "Smith SM",
+    "Choksi R"
+   ],
+   "journal": "Expert Rev Cardiovasc Ther",
+   "year": 2009,
+   "doi": "10.1586/erc.09.127"
+  },
+  {
+   "id": "19792989",
+   "title": "Lack of correlation between thiazide-induced hyperglycemia and hypokalemia: subgroup analysis of results from the pharmacogenomic evaluation of antihypertensive responses (PEAR) study.",
+   "authors": [
+    "Smith SM",
+    "Anderson SD",
+    "Wen S",
+    "Gong Y",
+    "Turner ST",
+    "Cooper-Dehoff RM",
+    "Schwartz GL",
+    "Bailey K",
+    "Chapman A",
+    "Hall KL",
+    "Feng H",
+    "Boerwinkle E",
+    "Johnson JA",
+    "Gums JG"
+   ],
+   "journal": "Pharmacotherapy",
+   "year": 2009,
+   "doi": "10.1592/phco.29.10.1157"
+  },
+  {
+   "id": "19545214",
+   "title": "Fexofenadine: biochemical, pharmacokinetic and pharmacodynamic properties and its unique role in allergic disorders.",
+   "authors": [
+    "Smith SM",
+    "Gums JG"
+   ],
+   "journal": "Expert Opin Drug Metab Toxicol",
+   "year": 2009,
+   "doi": "10.1517/17425250903044967"
+  }
+ ]
+}
