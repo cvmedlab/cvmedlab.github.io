@@ -2,7 +2,7 @@
 title: "Kayla Smith wins 2024 POPStar Award"
 author: "Steven M. Smith"
 date: "2024-02-04"
-categories: [awards]
+categories: [honors]
 image: "image.jpeg"
 ---
 

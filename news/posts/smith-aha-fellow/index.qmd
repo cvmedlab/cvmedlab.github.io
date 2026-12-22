@@ -2,7 +2,7 @@
 title: "Dr. Smith elected as AHA Fellow"
 author: "Steven M. Smith"
 date: "2023-04-16"
-categories: [news]
+categories: [honors]
 image: "Steve-Smith.jpg"
 ---
 

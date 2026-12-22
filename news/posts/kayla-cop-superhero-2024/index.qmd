@@ -2,7 +2,7 @@
 title: "Kayla Smith wins 2023-24 COP Superhero Award"
 author: "Steven M. Smith"
 date: "2024-04-04"
-categories: [awards]
+categories: [honors]
 image: "thumbnail_image001.png"
 ---
 

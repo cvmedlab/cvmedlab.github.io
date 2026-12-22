@@ -1,6 +1,6 @@
 ---
 pagetitle: People
-description: "Meet the lab directors, graduate students, staff and alumni of the University of Florida Cardiovascular Medications Lab."
+description: "Meet the members and alumni of the UF CVmedLab."
 page-layout: full
 toc: false
 editor: source
@@ -31,7 +31,7 @@ format:
 <div class="info">
 <small>Assistant Director</small><h3>Shailina Keshwani</h3>
 <div class="degree">PhD</div>
-<p>Shailina oversees day-to-day work in the lab. A research assistant professor in Pharmaceutical Outcomes &amp; Policy, she studies how people with cardiovascular disease use pain medications.</p>
+<p>Shailina oversees day-to-day work in the lab. A research assistant professor in Pharmaceutical Outcomes &amp; Policy, she also studies how people with cardiovascular disease use pain medications.</p>
 <a href="https://directory.ufhealth.org/keshwani-shailina/">UF faculty profile ↗</a>
 </div></article>
 </div></section><section id="students"><h2>Graduate students</h2>
@@ -55,7 +55,7 @@ format:
 <p>Tram studies the use, effectiveness and safety of medications for cardiometabolic diseases.</p>
 </div></article><article class="p17"><div class="pic"><img alt="" src="assets/cvmedlab/pareeta-kotecha.jpg" loading="lazy"></div>
 <div class="info">
-<small>PhD candidate</small><h3>Pareeta Kotecha</h3>
+<small>PhD student</small><h3>Pareeta Kotecha</h3>
 <div class="degree">PharmD, MS</div>
 <p>Pareeta studies how children and adolescents with obesity or type 2 diabetes use GLP-1 receptor agonists and how treatment affects their health. Serena Guo and Steven Smith jointly supervise her research.</p>
 <a href="https://pharmacy.ufl.edu/2026/04/08/pareeta-kotecha-wins-a-phrma-foundation-award/">PhRMA Foundation predoctoral fellowship ↗</a>
@@ -64,9 +64,9 @@ format:
 <div class="group">
 <article class="p6"><div class="pic"><img alt="" src="assets/veronica-profile.jpg" loading="lazy"></div>
 <div class="info">
-<small>Research coordination</small><h3>Hipatia (Veronica) Donoso</h3>
+<small>Research coordinator & CICMD Manager</small><h3>Hipatia (Veronica) Donoso</h3>
 <div class="degree"></div>
-<p>Veronica supports study coordination in the lab and serves as assistant director of the UF Center for Integrative Cardiovascular and Metabolic Disease.</p>
+<p>Veronica supports study coordination in the lab and serves as Research Programs and Strategic Initiatives Manager of the UF Center for Integrative Cardiovascular and Metabolic Disease.</p>
 <a href="https://cicmd.center.ufl.edu/">Visit the center ↗</a>
 </div></article><article class="p7"><div class="pic"><img alt="" src="assets/david-smith.jpg" loading="lazy"></div>
 <div class="info">

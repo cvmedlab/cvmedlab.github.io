@@ -33,7 +33,7 @@ format:
 </article>
 </div>
 </section>
-<section class="res-row" id="programming"><h2>Statistical Programming Tutorials</h2><div>
+<section class="res-row" id="programming"><h2>Data and Statistical Programming Tutorials</h2><div>
 <a href="labdocs/table1_gtsummary.html"><h3>Build a Table 1 in R</h3><p>Use gtsummary to summarize a cohort’s baseline characteristics and label the results for a manuscript.</p></a>
 <a href="labdocs/cumulative_incidence.html"><h3>Plot cumulative incidence curves</h3><p>Compare time to first and second follow-up visits using survival and survminer.</p></a>
 <a href="labdocs/forest_plot.html"><h3>Create a forest plot</h3><p>Align subgroup estimates and confidence intervals with a results table using forestploter.</p></a>
