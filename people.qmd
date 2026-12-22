@@ -92,11 +92,11 @@ format:
 <p>Co-supervised by Serena Guo and Steven Smith.</p>
 </div></article><article class="p2"><div class="pic"><img alt="" src="assets/asinamai_ndai.jpg" loading="lazy"></div>
 <div class="info">
-<small>PhD Class of 2026</small><h3>Asinamai Ndai</h3>
+<small>Doctoral graduate · 2026</small><h3>Asinamai Ndai</h3>
 <div class="degree">MS, PhD</div>
 <p><em>Prescribing Practices and The Use of High-Risk Medications in Older Adults with Atrial Fibrillation</em></p>
 <p>Alec Courtelis Award Winner · 2023</p>
-<a href="news/posts/asinamai-ndai-graduates/index.html">December 2025 hooding ceremony →</a>
+<a href="news/posts/asinamai-ndai-graduates/index.html">Graduation announcement →</a>
 </div></article><article class="p8"><div class="pic"><img alt="" src="assets/earl_morris.jpg" loading="lazy"></div>
 <div class="info">
 <small>Doctoral graduate · 2023</small><h3>Earl Morris</h3>
