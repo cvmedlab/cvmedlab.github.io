@@ -3,6 +3,8 @@ project:
   output-dir: docs
   resources:
     - CNAME
+    - labdocs/output/table1_output.docx
+    - labdocs/output/table1_output_alt.docx
     - assets/cvmedlab/
     - "!_local-data/**"
 

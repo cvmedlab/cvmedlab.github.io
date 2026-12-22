@@ -64,6 +64,8 @@ jobs:
         if: steps.cache.outputs.full == 'true'
         run: |
           set -euo pipefail
+          trap 'echo "::error::Release check failed on line $LINENO for ${html:-${file:-docs/CNAME}} ($BASH_COMMAND)"' ERR
+          set -x
           grep -Fxq cvmedlab.org docs/CNAME
           for file in news/index.html search.json labdocs/output/table1_output{,_alt}.docx; do
             test -s "docs/$file"
@@ -75,6 +77,7 @@ jobs:
             grep -q 'Steven M. Smith' "$html"
           done
           for page in labdocs/{cumulative_incidence,forest_plot,table1_gtsummary,table1_table1} lab_pubs/initial_antihypertensive_prescribing_onefl; do
+            html="docs/$page.html"
             grep -Eq 'cell-output|<table[ >]|<img [^>]*class="img-fluid' "docs/$page.html"
           done
       - uses: actions/upload-artifact@v4
