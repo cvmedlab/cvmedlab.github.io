@@ -317,4 +317,4 @@ t1flex(tbl1) %>%
   save_as_docx(path="./output/table1_output.docx")
 ```
 
-Voila - here's the [output](labdocs/output/table1_output.docx).
+Voila - here's the [output](output/table1_output.docx).

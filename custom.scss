@@ -66,6 +66,7 @@ $navbar-hl: #16469d;
 
 
 // Research project pages
+.lab-project a { overflow-wrap: anywhere; }
 .lab-project .project-facts {
   margin: 1.4rem 0 2rem;
   padding: 1rem 1.25rem;

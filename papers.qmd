@@ -1,8 +1,12 @@
 ---
-title: "Lab Publications"
-listing: 
-  type: default
-  contents: "lab_pubs/*.qmd"
-format: html
-page-layout: full
+title: "Publications"
+search: false
+format:
+  html:
+    include-in-header:
+      text: |
+        <link rel="canonical" href="https://cvmedlab.org/publications.html">
+        <meta http-equiv="refresh" content="0; url=publications.html">
 ---
+
+[Continue to the searchable publications list](publications.qmd).

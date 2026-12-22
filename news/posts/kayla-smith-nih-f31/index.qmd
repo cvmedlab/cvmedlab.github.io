@@ -3,7 +3,7 @@ title: "Kayla Smith earns NIH predoctoral fellowship"
 date: "2026-09-23"
 categories: [awards]
 description: "Kayla will link prescriptions, insurance claims and pharmacy fills to study how people use GLP-1 receptor agonists."
-image: "../../../assets/kayla_smith.jpg"
+image: "../../../assets/kayla_smith.webp"
 ---
 
 A prescription tells researchers what a clinician ordered. Did the patient fill it? And did they continue treatment? Those questions are harder to answer when each data source captures only part of the story.

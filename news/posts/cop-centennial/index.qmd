@@ -3,10 +3,10 @@ title: "UF COP turns 100!"
 author: "Steven M. Smith"
 date: "2023-02-10"
 categories: [news]
-image: "centennial_kickoff.jpg"
+image: "centennial_kickoff.webp"
 ---
 
-![](centennial_kickoff.jpg)
+![](centennial_kickoff.webp)
 
 This year, 2023, marks [100 years](https://history.pharmacy.ufl.edu/) since the College of Pharmacy opened its doors at the University of Florida. The [Florida Pharmacy Association](https://www.floridapharmacy.org/) first recommended the state establish a school of Pharmacy back in 1895, but it took 28 years for that to happen, with UF enrolling the first class, 45 students, in 1923. Since that time, the [UF COP](https://pharmacy.ufl.edu/) has had a lot of firsts: the first UF college to offer the PhD (1930); graduated the first woman with a masters degree from UF (1932); the first co-ed college at UF (1935); and, graduating UF's first African-American PhD (Ira Robinson; 1966).
 

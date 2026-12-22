@@ -3,14 +3,14 @@ title: "2023 COP Research Showcase"
 author: "Steven M. Smith"
 date: "2023-02-12"
 categories: [meetings]
-image: "shailina_poster_cop_rs2023.jpg"
+image: "shailina_poster_cop_rs2023.webp"
 ---
 
 Our lab had a great showing at the 2023 COP Research Showcase, with posters by each of our graduate students.
 
 ## Predictors of initial antihypertensive intensity in newly-treated hypertensive patients
 
-![](shailina_poster_cop_rs2023.jpg)
+![](shailina_poster_cop_rs2023.webp)
 
 Shailina presented on our work in the Personalized Hypertension Care project, funded by NHLBI. Her poster focused on sex and race disparities in initial antihypertensive prescribing, and whether such disparities are explained by differences in clinical factors between these populations.
 
@@ -32,7 +32,7 @@ His poster is here:
 
 ## Initial antihypertensive prescribing among Medicaid and Medicare recipients
 
-![](kayla_poster_cop_rs2023.jpg)
+![](kayla_poster_cop_rs2023.webp)
 
 Kayla presented additional data from our Personalized Hypertension Care project. Her poster focused on initial antihypertensives prescribed in Medicaid and Medicare patients, stratified by baseline blood pressure.
 
@@ -44,4 +44,4 @@ Her poster is here:
 
 ## Dr. Smith also participated in the judging
 
-![](steve_judging_cop_rs2023.jpg)
+![](steve_judging_cop_rs2023.webp)

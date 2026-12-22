@@ -270,6 +270,6 @@ tab1 |>
 
 ```
 
-Voila! [This output](labdocs/output/table1_output_alt.docx) is pretty darn close to final output! Just needs a bit of freshening up, e.g., with bolding of column headers.
+Voila! [This output](output/table1_output_alt.docx) is pretty darn close to final output! Just needs a bit of freshening up, e.g., with bolding of column headers.
 
 [← All resources](../resources.qmd)

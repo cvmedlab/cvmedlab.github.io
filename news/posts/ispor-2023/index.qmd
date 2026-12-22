@@ -3,14 +3,14 @@ title: "Research Presentation: 2023 ISPOR Meeting"
 author: "Steven M. Smith"
 date: "2023-05-15"
 categories: [meetings]
-image: "IMG_2686.png"
+image: "IMG_2686.webp"
 ---
 
 We had a great showing at the 2023 International Society for Pharmacoeconomics and Outcomes Research (ISPOR) in Boston, MA. Three students presented work from our lab. Special thanks to the [UF CICMD](https://cicmd.center.ufl.edu/) for travel support of all 3 students. 
 
 ## Asinamai Ndai
 
-![](IMG_2694.png)
+![](IMG_2694.webp)
 
 [Asinamai Ndai](https://pop.pharmacy.ufl.edu/people/students/asinamai-ndai/) had an oral podium presentation for his work on anticoagulant utilization comparing outpatient clinics with and without specialized anticoagulation services. He [ended up winning best student podium presentation](../asinamai-ndai-ispor-2023/) for this presentation! For those interested, here's the presentation:
 
@@ -18,7 +18,7 @@ We had a great showing at the 2023 International Society for Pharmacoeconomics a
 
 ## Shailina Keshwani 
 
-![](IMG_2686.png)
+![](IMG_2686.webp)
 
 [Shailina Keshwani](https://pop.pharmacy.ufl.edu/people/students/shailina-keshwani/) presented her work on predictors of initial antihypertensive regimen intensity, funded by the NHLBI. Find her poster below. 
 

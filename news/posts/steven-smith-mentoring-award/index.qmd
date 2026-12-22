@@ -3,7 +3,7 @@ title: "Steven Smith receives the 2026 Exemplary Faculty Mentoring Award"
 date: "2026-06-18"
 categories: [honors]
 description: "The UF College of Pharmacy recognized Dr. Smith at its annual faculty and staff awards ceremony."
-image: "../../../assets/steve_profile.jpg"
+image: "../../../assets/steve_profile.webp"
 ---
 
 The University of Florida College of Pharmacy presented its 2026 Exemplary Faculty Mentoring Award to [Steven Smith](../../../people.qmd#leaders), associate professor and chair of the Department of Pharmaceutical Outcomes & Policy.
