@@ -1,10 +1,11 @@
 ---
 title: "Antihypertensive Pharmacology"
+author: Steven M. Smith
+date: "2022-12-20"
+date-format: "MMMM D, YYYY"
 format: 
   html:
     embed-resources: true  
-author: Steven M. Smith
-date: last-modified
 fig-cap-location: bottom
 tbl-cap-location: top
 toc: true

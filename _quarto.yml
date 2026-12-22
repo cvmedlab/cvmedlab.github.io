@@ -6,6 +6,10 @@ project:
     - assets/cvmedlab/
     - "!_local-data/**"
 
+# Reuse local R output in full-site renders, including GitHub Actions.
+execute:
+  freeze: auto
+
 website:
   title: CVmedLab
   site-url: https://cvmedlab.org/

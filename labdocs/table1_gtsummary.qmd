@@ -1,10 +1,11 @@
 ---
 title: "Baseline Characteristics Table {R}"
+author: Steven M. Smith
+date: "2022-11-30"
+date-format: "MMMM D, YYYY"
 format: 
   html:
     embed-resources: true  
-author: Steven M. Smith
-date: last-modified
 editor: visual
 code-copy: true
 code-overflow: scroll

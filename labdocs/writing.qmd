@@ -1,7 +1,8 @@
 ---
 title: "Manuscript Writing"
 author: Steven M. Smith
-date: last-modified
+date: "2022-11-29"
+date-format: "MMMM D, YYYY"
 format: html
 toc: true
 toc-depth: 1

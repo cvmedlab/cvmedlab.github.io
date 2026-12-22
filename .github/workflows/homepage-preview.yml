@@ -1,29 +1,107 @@
-name: Check Quarto homepage
+name: Build and publish CVmedLab
 on:
   push:
-    branches: [design/homepage-concepts]
+    branches: [design/homepage-concepts, main]
+  workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
-  preview:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+    outputs:
+      full: ${{ steps.cache.outputs.full }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - uses: quarto-dev/quarto-actions/setup@v2
-      - name: Render the homepage and representative internal pages
+        with:
+          version: '1.8.27'
+      - name: Check for locally rendered R results
+        id: cache
         run: |
-          quarto render index.qmd --no-execute
-          quarto render about.qmd --no-execute
-          quarto render research.qmd --no-execute
-          quarto render people.qmd --no-execute
-          test -s docs/assets/cvmedlab/heart.svg
+          set -euo pipefail
+          full=true
+          for page in labdocs/{cumulative_incidence,forest_plot,interactive_forest_plot,table1_gtsummary,table1_table1} lab_pubs/initial_antihypertensive_prescribing_onefl; do
+            if [[ ! -s "_freeze/$page/execute-results/html.json" ]]; then
+              echo "::warning::Missing frozen results for $page.qmd"
+              full=false
+            fi
+          done
+          echo "full=$full" >> "$GITHUB_OUTPUT"
+          if [[ "$full" == false && "$GITHUB_REF" == refs/heads/main ]]; then
+            echo "::error::Render locally and commit the reviewed Quarto freeze results before deployment."
+            exit 1
+          fi
+      - name: Build from source in the runner's clean checkout
+        env:
+          FULL: ${{ steps.cache.outputs.full }}
+        run: |
+          set -euo pipefail
+          # Never package a previous site's tracked output.
+          rm -rf -- docs
+          if [[ "$FULL" == true ]]; then
+            quarto render
+          else
+            echo "Partial preview only. Awaiting local R results." >> "$GITHUB_STEP_SUMMARY"
+            for page in index about research people resources publications papers; do
+              quarto render "$page.qmd" --no-execute
+            done
+          fi
           grep -q 'lab-home' docs/index.html
           grep -q 'nav-footer' docs/people.html
+          grep -q 'url=publications.html' docs/papers.html
+          test -s docs/assets/cvmedlab/heart.svg
+          test -s docs/assets/cvmedlab/publications.json
+          if find docs \( -name _local-data -o -name _freeze -o -name aim1cohort.rda -o -name tfu_visualization.csv \) -print -quit | grep -q .; then
+            echo "::error::Unexpected research input or cache in site output"
+            exit 1
+          fi
+      - name: Verify full site before release
+        if: steps.cache.outputs.full == 'true'
+        run: |
+          set -euo pipefail
+          grep -Fxq cvmedlab.org docs/CNAME
+          for file in news/index.html search.json labdocs/output/table1_output{,_alt}.docx; do
+            test -s "docs/$file"
+          done
+          for page in labdocs/*.qmd; do
+            [[ "$page" == labdocs/index.qmd ]] && continue
+            html="docs/${page%.qmd}.html"
+            grep -q 'name="dcterms.date"' "$html"
+            grep -q 'Steven M. Smith' "$html"
+          done
+          for page in labdocs/{cumulative_incidence,forest_plot,table1_gtsummary,table1_table1} lab_pubs/initial_antihypertensive_prescribing_onefl; do
+            grep -Eq 'cell-output|<table[ >]|<img [^>]*class="img-fluid' "docs/$page.html"
+          done
       - uses: actions/upload-artifact@v4
+        if: github.ref != 'refs/heads/main'
         with:
-          name: cvmedlab-preview
+          name: cvmedlab-preview-full-${{ steps.cache.outputs.full }}
           path: docs/
           retention-days: 7
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main' && steps.cache.outputs.full == 'true'
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.full == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

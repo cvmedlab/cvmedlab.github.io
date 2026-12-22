@@ -1,5 +1,8 @@
 ---
 title: "Forest Plot"
+author: Steven M. Smith
+date: "2022-12-16"
+date-format: "MMMM D, YYYY"
 code-copy: true
 code-overflow: scroll
 ---

@@ -1,5 +1,8 @@
 ---
 title: "Baseline Characteristics Table"
+author: Steven M. Smith
+date: "2022-11-27"
+date-format: "MMMM D, YYYY"
 format: 
   html:
     embed-resources: true  

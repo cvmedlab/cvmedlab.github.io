@@ -1,5 +1,8 @@
 ---
 title: "Interactive Forest Plot"
+author: Steven M. Smith
+date: "2022-12-16"
+date-format: "MMMM D, YYYY"
 ---
 
 Ok, this may be a complete bust, but I'm going to try to create an interactive Forest Plot with Observable JS in Quarto. Here goes.
