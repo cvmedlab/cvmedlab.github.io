@@ -1,0 +1,20 @@
+---
+title: "Sebastian Jugl receives an American Heart Association Career Development Award"
+author: Steven M. Smith
+date: "2026-05-01"
+categories: [awards]
+description: "A three-year award supports Seby Jugl’s research on cardiovascular risks associated with medical cannabis use."
+image: "seby-jugl.webp"
+---
+
+Congratulations to Dr. Sebastian “Seby” Jugl, a research assistant professor in UF’s Department of Pharmaceutical Outcomes and Policy, on receiving a three-year American Heart Association Career Development Award.
+
+![Sebastian Jugl, PhD](seby-jugl.webp){width=45%}
+
+Seby will study the cardiovascular safety of medical cannabis and investigate which patients may face greater risks. Dr. Steven Smith is part of the team mentoring him through the award.
+
+This is the first AHA Career Development Award for a researcher mentored in our lab. It follows AHA predoctoral fellowships for Earl Morris and [Shu Niu](../shu-niu-aha/index.qmd).
+
+[Read the department’s announcement](https://pop.pharmacy.ufl.edu/2026/05/12/sebastian-jugl-wins-an-american-heart-association-career-development-award/)
+
+[← All news](../../index.qmd)

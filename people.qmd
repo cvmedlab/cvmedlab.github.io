@@ -42,7 +42,7 @@ format:
 <div class="degree">PharmD</div>
 <p>Kayla combines health records, insurance claims and pharmacy data to study how people use GLP-1 receptor agonists.</p>
 <a href="https://pharmacy.ufl.edu/2026/09/23/kayla-smith-awarded-prestigious-nih-predoctoral-fellowship/">NIH F31 fellowship ↗</a>
-</div></article><article class="p4"><div class="pic"><img alt="" src="assets/shu-niu.png" loading="lazy"></div>
+</div></article><article class="p4"><div class="pic"><img alt="" src="assets/cvmedlab/shu-niu.webp" loading="lazy"></div>
 <div class="info">
 <small>PhD student</small><h3>Shu Niu</h3>
 <div class="degree">MS</div>
@@ -92,10 +92,11 @@ format:
 <p>Co-supervised by Serena Guo and Steven Smith.</p>
 </div></article><article class="p2"><div class="pic"><img alt="" src="assets/asinamai_ndai.jpg" loading="lazy"></div>
 <div class="info">
-<small>Doctoral graduate · 2026</small><h3>Asinamai Ndai</h3>
+<small>PhD Class of 2026</small><h3>Asinamai Ndai</h3>
 <div class="degree">MS, PhD</div>
 <p><em>Prescribing Practices and The Use of High-Risk Medications in Older Adults with Atrial Fibrillation</em></p>
 <p>Alec Courtelis Award Winner · 2023</p>
+<a href="news/posts/asinamai-ndai-graduates/index.html">December 2025 hooding ceremony →</a>
 </div></article><article class="p8"><div class="pic"><img alt="" src="assets/earl_morris.jpg" loading="lazy"></div>
 <div class="info">
 <small>Doctoral graduate · 2023</small><h3>Earl Morris</h3>
