@@ -116,7 +116,7 @@ We summarized baseline characteristics using mean and standard deviation for con
 
 We identified a total of 143,054 patients with newly-treated hypertension, with approximately similar numbers of Medicaid (n=71,774; 50.1% of total cohort) and Medicare (n=71,280; 49.8% of total cohort) recipients ([Figure S2](initial_antihypertensive_prescribing_onefl_suppl.pdf){target="_blank"}). Baseline characteristics of the cohort are summarized in @tbl-1. Briefly, patients were aged 59 years on average (Medicaid, 47 years vs. Medicare, 72 years) and 57% were women. A plurality of patients self-reported as White (49% overall; Medicaid, 35% vs. Medicare, 63%), 24% (Medicaid, 31%; Medicare, 17%) as Black or African American, and 12% had missing race information; 16% (Medicaid, 18%; Medicare, 14%) were Hispanic. The most common comorbidities were diabetes (21%) and depression (18%), and nearly one-quarter were current smokers. Chronic kidney disease and ASCVD were considerably more common in the Medicare versus Medicaid population.
 
-```{r table-1}
+```{r}
 #| label: tbl-1
 #| tbl-cap: Baseline characteristics of new antihypertensive users. 
 #| echo: false
