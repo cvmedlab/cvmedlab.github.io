@@ -78,7 +78,7 @@ format:
 </div></div></section>
 
 
-<section class="join" id="join"><div class="wrap lab-row"><div><small>Join the lab</small><h2>Bring your research question.</h2><p>Interested in cardiovascular medicine, epidemiology or computing? Learn about working with our team at the University of Florida.</p></div><a class="button" href="about.html">Training opportunities</a></div></section>
+<section class="join" id="join"><div class="wrap lab-row"><div><small>Join the lab</small><h2>Bring your research question.</h2><p>Interested in cardiovascular medicine and epidemiology? Learn about working with our team at the University of Florida.</p></div><a class="button" href="about.html">Training opportunities</a></div></section>
 </div>
 <script defer src="assets/cvmedlab/publications.js"></script>
 ```
