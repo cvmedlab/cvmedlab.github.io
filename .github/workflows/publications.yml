@@ -1,5 +1,10 @@
 name: Refresh PubMed publications
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publications.yml'
+      - '_publications/**'
   schedule:
     - cron: '37 5 * * 1'
   workflow_dispatch:
