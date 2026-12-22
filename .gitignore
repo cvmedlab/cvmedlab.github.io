@@ -5,6 +5,7 @@
 .DS_Store
 
 /.quarto/
+**/*.quarto_ipynb
 
 # Quarto generates the website locally and in GitHub Actions.
 /docs/
