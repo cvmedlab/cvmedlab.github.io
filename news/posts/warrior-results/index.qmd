@@ -2,7 +2,7 @@
 title: "WARRIOR trial results published in Open Heart"
 date: "2026-04-03"
 categories: [paper]
-image: "../../../assets/cvmedlab/heart.svg"
+image: "warrior-pub-cover-page.png"
 description: "The trial compared intensive medical therapy with usual care in 2,476 women at 71 US sites."
 ---
 

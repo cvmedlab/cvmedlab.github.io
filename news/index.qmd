@@ -25,7 +25,7 @@ listing:
 
 # News {.unlisted .unnumbered}
 
-Fellowships, research findings and milestones from the Cardiovascular Medications Lab.
+Fellowships, research findings and milestones from the CVmedLab.
 :::
 
 ::: {#lab-news}

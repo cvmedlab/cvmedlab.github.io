@@ -23,7 +23,7 @@ format:
 <div class="group">
 <article class="p0"><div class="pic"><img alt="" src="assets/steve_profile.webp"></div>
 <div class="info">
-<small>Lab Director</small><h3>Steven Smith</h3>
+<small>Principal Investigator</small><h3>Steven Smith</h3>
 <div class="degree">PharmD, MPH</div>
 <p>Steven leads CVmedLab and chairs UF’s Department of Pharmaceutical Outcomes &amp; Policy. He uses clinical trials and health records to study how blood pressure medications work in everyday care.</p>
 <a href="https://pop.pharmacy.ufl.edu/profile/smith-steven-1/">UF faculty profile ↗</a>

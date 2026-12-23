@@ -1,6 +1,6 @@
 ---
 pagetitle: Publications
-description: "Search research publications by Steven Smith and colleagues by author, title, journal or year."
+description: "Search research publications by the CVmedLab by author, title, journal or year."
 page-layout: full
 toc: false
 editor: source

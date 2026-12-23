@@ -3,15 +3,15 @@ title: "Asinamai Ndai graduates with the PhD Class of 2026"
 author: Steven M. Smith
 date: "2026-05-13"
 categories: [news]
-description: "Steven Smith hooded Asinamai Ndai at UF’s doctoral commencement alongside fellow POP graduate Piaopiao Li."
+description: "Dr. Smith hooded Asinamai Ndai at UF’s doctoral commencement alongside fellow POP graduate Piaopiao Li."
 image: "graduates.webp"
 ---
 
-Congratulations to Dr. Asinamai Ndai! I had the pleasure of hooding Asinamai at the University of Florida’s doctoral commencement. He joins the UF College of Pharmacy’s PhD Class of 2026.
+Congratulations to Dr. Asinamai Ndai! Dr. Smith had the pleasure of hooding Asinamai at the University of Florida’s doctoral commencement. He joins the UF College of Pharmacy’s PhD Class of 2026.
 
 Asinamai came to the United States after working as a pharmacist in Nigeria. He earned his master’s degree at Notre Dame and began his PhD in UF’s Department of Pharmaceutical Outcomes and Policy (POP) in Dr. Scott Vouri’s lab. When Scott left UF, Asinamai joined us at CVmedLab.
 
-![Asinamai Ndai in blue doctoral regalia with Steven Smith after the hooding ceremony.](hooding.webp){width=80%}
+![Asinamai Ndai in blue doctoral regalia with Steven Smith after the hooding ceremony.](hooding.webp){width="80%"}
 
 Asinamai studied prescribing practices and the use of high-risk medications in older adults with atrial fibrillation. He’s accepted a consulting position with Boehringer Ingelheim. We’ll miss having him in the lab, and we wish him all the best!
 
